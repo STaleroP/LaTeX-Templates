@@ -1,0 +1,936 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{vanWeezel2009}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b66d3ed6a862d7383ed23900167938bc}{%
+           family={Weezel},
+           familyi={W\bibinitperiod},
+           given={Aldo},
+           giveni={A\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=a2667919c805c91b743127a8c5ce4117}{%
+           family={Benavides},
+           familyi={B\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{3acf41e20fa7fc96317d3fea9465c22d}
+      \strng{fullhash}{3acf41e20fa7fc96317d3fea9465c22d}
+      \strng{fullhashraw}{3acf41e20fa7fc96317d3fea9465c22d}
+      \strng{bibnamehash}{3acf41e20fa7fc96317d3fea9465c22d}
+      \strng{authorbibnamehash}{3acf41e20fa7fc96317d3fea9465c22d}
+      \strng{authornamehash}{3acf41e20fa7fc96317d3fea9465c22d}
+      \strng{authorfullhash}{3acf41e20fa7fc96317d3fea9465c22d}
+      \strng{authorfullhashraw}{3acf41e20fa7fc96317d3fea9465c22d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Cuadernos.Info}
+      \field{number}{25}
+      \field{title}{Uso de teléfonos móviles por los jóvenes}
+      \field{year}{2009}
+      \field{pages}{5\bibrangedash 14}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.7764/cdi.25.42
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.7764/cdi.25.42
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.7764/cdi.25.42
+      \endverb
+    \endentry
+    \entry{PilasColombia2023}{misc}{}{}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.pilascolombia.com/tipos}}
+      \field{note}{Consultado en abril de 2025}
+      \field{title}{Tipos de pilas}
+    \endentry
+    \entry{Dunn2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=a25005252958814634791362caec4957}{%
+           family={Dunn},
+           familyi={D\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=b16b8a7d3d124b5cc0ab724cf7d63c3d}{%
+           family={Kendall},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=36ca586a2ced11b9e480bb804d1b855c}{%
+           family={Slattery},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{4dbef3cf57d89edf777d980f3a659c2b}
+      \strng{fullhash}{32f3f24d78ce5b8f54ec5dc6945c30ea}
+      \strng{fullhashraw}{32f3f24d78ce5b8f54ec5dc6945c30ea}
+      \strng{bibnamehash}{32f3f24d78ce5b8f54ec5dc6945c30ea}
+      \strng{authorbibnamehash}{32f3f24d78ce5b8f54ec5dc6945c30ea}
+      \strng{authornamehash}{4dbef3cf57d89edf777d980f3a659c2b}
+      \strng{authorfullhash}{32f3f24d78ce5b8f54ec5dc6945c30ea}
+      \strng{authorfullhashraw}{32f3f24d78ce5b8f54ec5dc6945c30ea}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Resources, Conservation and Recycling}
+      \field{title}{Electric vehicle lithium-ion battery recycled content standards for the US – targets, costs, and environmental impacts}
+      \field{volume}{185}
+      \field{year}{2022}
+      \field{pages}{106488}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.resconrec.2022.106488
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.resconrec.2022.106488
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.resconrec.2022.106488
+      \endverb
+    \endentry
+    \entry{Arroyo2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=ba0b6f8ca408176320d56abc1df11d40}{%
+           family={Arroyo\bibnamedelima Cruzco},
+           familyi={A\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{ba0b6f8ca408176320d56abc1df11d40}
+      \strng{fullhash}{ba0b6f8ca408176320d56abc1df11d40}
+      \strng{fullhashraw}{ba0b6f8ca408176320d56abc1df11d40}
+      \strng{bibnamehash}{ba0b6f8ca408176320d56abc1df11d40}
+      \strng{authorbibnamehash}{ba0b6f8ca408176320d56abc1df11d40}
+      \strng{authornamehash}{ba0b6f8ca408176320d56abc1df11d40}
+      \strng{authorfullhash}{ba0b6f8ca408176320d56abc1df11d40}
+      \strng{authorfullhashraw}{ba0b6f8ca408176320d56abc1df11d40}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{http://hdl.handle.net/1992/68629}}
+      \field{note}{Trabajo de grado, Universidad de los Andes}
+      \field{title}{Factores influyentes en el consumo de energía de los buses eléctricos: El caso de Bogotá}
+      \field{year}{2023}
+    \endentry
+    \entry{TunCanto2014}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=3827a8196d36f32fa7e37f04a9c08d88}{%
+           family={Tun\bibnamedelima Canto},
+           familyi={T\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={Guadalupe\bibnamedelima Elizabeth},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{3827a8196d36f32fa7e37f04a9c08d88}
+      \strng{fullhash}{3827a8196d36f32fa7e37f04a9c08d88}
+      \strng{fullhashraw}{3827a8196d36f32fa7e37f04a9c08d88}
+      \strng{bibnamehash}{3827a8196d36f32fa7e37f04a9c08d88}
+      \strng{authorbibnamehash}{3827a8196d36f32fa7e37f04a9c08d88}
+      \strng{authornamehash}{3827a8196d36f32fa7e37f04a9c08d88}
+      \strng{authorfullhash}{3827a8196d36f32fa7e37f04a9c08d88}
+      \strng{authorfullhashraw}{3827a8196d36f32fa7e37f04a9c08d88}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Trabajo académico}
+      \field{title}{Contaminación del suelo por metales pesados debido a la lixiviación de las pilas y baterías}
+      \field{year}{2014}
+    \endentry
+    \entry{Ercan2015}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=8134d78af5c532c5b0204f073b779228}{%
+           family={Ercan},
+           familyi={E\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=ec98f1313b6f38a4d6abd2192c9b30f4}{%
+           family={Tatari},
+           familyi={T\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{fed7285949cba733a3ac2769a215cf94}
+      \strng{fullhash}{fed7285949cba733a3ac2769a215cf94}
+      \strng{fullhashraw}{fed7285949cba733a3ac2769a215cf94}
+      \strng{bibnamehash}{fed7285949cba733a3ac2769a215cf94}
+      \strng{authorbibnamehash}{fed7285949cba733a3ac2769a215cf94}
+      \strng{authornamehash}{fed7285949cba733a3ac2769a215cf94}
+      \strng{authorfullhash}{fed7285949cba733a3ac2769a215cf94}
+      \strng{authorfullhashraw}{fed7285949cba733a3ac2769a215cf94}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The International Journal of Life Cycle Assessment}
+      \field{number}{9}
+      \field{title}{A hybrid life cycle assessment of public transportation buses with alternative fuel options}
+      \field{volume}{20}
+      \field{year}{2015}
+      \field{pages}{1213\bibrangedash 1231}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1007/s11367-015-0927-2
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/s11367-015-0927-2
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/s11367-015-0927-2
+      \endverb
+    \endentry
+    \entry{Cantu2022}{inproceedings}{}{}
+      \name{author}{7}{}{%
+        {{hash=bddf0c11e93876d49e2aff6c83c33bca}{%
+           family={Cantú},
+           familyi={C\bibinitperiod},
+           given={V.\bibnamedelimi Z.},
+           giveni={V\bibinitperiod\bibinitdelim Z\bibinitperiod}}}%
+        {{hash=7d351a6f591ccc3956024dc11e7213ac}{%
+           family={Oliveira},
+           familyi={O\bibinitperiod},
+           given={A.\bibnamedelimi K.\bibnamedelimi V.},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim V\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{hash=d47da390298d83e9d422294d5e7b2d4b}{%
+           family={Braga},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=1de0364b53e741fafbcab1116cf148ad}{%
+           family={Hohmann},
+           familyi={H\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=ad34ef694928fbbbc32ca8ac46ae110d}{%
+           family={Gomes},
+           familyi={G\bibinitperiod},
+           given={A.\bibnamedelimi M.\bibnamedelimi F.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=e0418b279517f982506b3df7ff594e0a}{%
+           family={Santos},
+           familyi={S\bibinitperiod},
+           given={D.\bibnamedelimi O.},
+           giveni={D\bibinitperiod\bibinitdelim O\bibinitperiod},
+           prefix={dos},
+           prefixi={d\bibinitperiod}}}%
+        {{hash=581e1fc12788d41db858ffb066e3da03}{%
+           family={Rüther},
+           familyi={R\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{835c2af1161f07bf0fce66818ec72d5e}
+      \strng{fullhash}{deaabf44e175b52ad906e33fd106814d}
+      \strng{fullhashraw}{deaabf44e175b52ad906e33fd106814d}
+      \strng{bibnamehash}{835c2af1161f07bf0fce66818ec72d5e}
+      \strng{authorbibnamehash}{835c2af1161f07bf0fce66818ec72d5e}
+      \strng{authornamehash}{835c2af1161f07bf0fce66818ec72d5e}
+      \strng{authorfullhash}{deaabf44e175b52ad906e33fd106814d}
+      \strng{authorfullhashraw}{deaabf44e175b52ad906e33fd106814d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Anais Congresso Brasileiro de Energia Solar-CBENS}
+      \field{month}{8}
+      \field{title}{Comparativo técnico entre bancos de baterias de primeira e segunda vida para aplicação on-grid de porte comercial}
+      \field{year}{2022}
+      \field{pages}{1\bibrangedash 9}
+      \range{pages}{9}
+    \endentry
+    \entry{Ramirez2022}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=329f911fd0a1471a86f9a2d1596858ed}{%
+           family={Ramírez\bibnamedelima Arévalo},
+           familyi={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={N.\bibnamedelimi S.},
+           giveni={N\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{329f911fd0a1471a86f9a2d1596858ed}
+      \strng{fullhash}{329f911fd0a1471a86f9a2d1596858ed}
+      \strng{fullhashraw}{329f911fd0a1471a86f9a2d1596858ed}
+      \strng{bibnamehash}{329f911fd0a1471a86f9a2d1596858ed}
+      \strng{authorbibnamehash}{329f911fd0a1471a86f9a2d1596858ed}
+      \strng{authornamehash}{329f911fd0a1471a86f9a2d1596858ed}
+      \strng{authorfullhash}{329f911fd0a1471a86f9a2d1596858ed}
+      \strng{authorfullhashraw}{329f911fd0a1471a86f9a2d1596858ed}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Universidad Nacional Abierta y a Distancia}
+      \field{title}{Ciclo de vida y reaprovechamiento de baterías recargables en Bogotá}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/53036
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/53036
+      \endverb
+    \endentry
+    \entry{Espectador2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=7d1f8751825621b45b632c1c57692bd0}{%
+           family={{El Espectador}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{7d1f8751825621b45b632c1c57692bd0}
+      \strng{fullhash}{7d1f8751825621b45b632c1c57692bd0}
+      \strng{fullhashraw}{7d1f8751825621b45b632c1c57692bd0}
+      \strng{bibnamehash}{7d1f8751825621b45b632c1c57692bd0}
+      \strng{authorbibnamehash}{7d1f8751825621b45b632c1c57692bd0}
+      \strng{authornamehash}{7d1f8751825621b45b632c1c57692bd0}
+      \strng{authorfullhash}{7d1f8751825621b45b632c1c57692bd0}
+      \strng{authorfullhashraw}{7d1f8751825621b45b632c1c57692bd0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Se inicia piloto para aprovechar baterías de vehículos eléctricos en Colombia}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.elespectador.com/autos/se-inicia-piloto-para-aprovechar-baterias-de-vehiculos-electricos-en-colombia/
+      \endverb
+      \verb{url}
+      \verb https://www.elespectador.com/autos/se-inicia-piloto-para-aprovechar-baterias-de-vehiculos-electricos-en-colombia/
+      \endverb
+    \endentry
+    \entry{MobilityPortal2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=1b1210b6dc5a8a9846fc072aa81f6bf5}{%
+           family={LATAM},
+           familyi={L\bibinitperiod},
+           given={MobilityPortal},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{1b1210b6dc5a8a9846fc072aa81f6bf5}
+      \strng{fullhash}{1b1210b6dc5a8a9846fc072aa81f6bf5}
+      \strng{fullhashraw}{1b1210b6dc5a8a9846fc072aa81f6bf5}
+      \strng{bibnamehash}{1b1210b6dc5a8a9846fc072aa81f6bf5}
+      \strng{authorbibnamehash}{1b1210b6dc5a8a9846fc072aa81f6bf5}
+      \strng{authornamehash}{1b1210b6dc5a8a9846fc072aa81f6bf5}
+      \strng{authorfullhash}{1b1210b6dc5a8a9846fc072aa81f6bf5}
+      \strng{authorfullhashraw}{1b1210b6dc5a8a9846fc072aa81f6bf5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Colombia carece de regulación específica para baterías de vehículos eléctricos}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://mobilityportal.lat/reculacion-baterias-colombia/
+      \endverb
+      \verb{url}
+      \verb https://mobilityportal.lat/reculacion-baterias-colombia/
+      \endverb
+    \endentry
+    \entry{Autocrash2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=4012340c4118bbd0d04eb91c0f3b0a12}{%
+           family={{Revista Autocrash}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{4012340c4118bbd0d04eb91c0f3b0a12}
+      \strng{fullhash}{4012340c4118bbd0d04eb91c0f3b0a12}
+      \strng{fullhashraw}{4012340c4118bbd0d04eb91c0f3b0a12}
+      \strng{bibnamehash}{4012340c4118bbd0d04eb91c0f3b0a12}
+      \strng{authorbibnamehash}{4012340c4118bbd0d04eb91c0f3b0a12}
+      \strng{authornamehash}{4012340c4118bbd0d04eb91c0f3b0a12}
+      \strng{authorfullhash}{4012340c4118bbd0d04eb91c0f3b0a12}
+      \strng{authorfullhashraw}{4012340c4118bbd0d04eb91c0f3b0a12}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Disposición de baterías en vehículos eléctricos}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.revistaautocrash.com/disposicion-de-baterias-en-vehiculos-electricos/
+      \endverb
+      \verb{url}
+      \verb https://www.revistaautocrash.com/disposicion-de-baterias-en-vehiculos-electricos/
+      \endverb
+    \endentry
+    \entry{fueleconomyEVTech2008}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=7f6cd5b5b184ad5dcf66198edda1fe77}{%
+           family={{U.S. Department of Energy}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{7f6cd5b5b184ad5dcf66198edda1fe77}
+      \strng{fullhash}{7f6cd5b5b184ad5dcf66198edda1fe77}
+      \strng{fullhashraw}{7f6cd5b5b184ad5dcf66198edda1fe77}
+      \strng{bibnamehash}{7f6cd5b5b184ad5dcf66198edda1fe77}
+      \strng{authorbibnamehash}{7f6cd5b5b184ad5dcf66198edda1fe77}
+      \strng{authornamehash}{7f6cd5b5b184ad5dcf66198edda1fe77}
+      \strng{authorfullhash}{7f6cd5b5b184ad5dcf66198edda1fe77}
+      \strng{authorfullhashraw}{7f6cd5b5b184ad5dcf66198edda1fe77}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://web.archive.org/web/20080717034521/http://www.fueleconomy.gov/feg/evtech.shtml}}
+      \field{note}{Consultado desde Internet Archive}
+      \field{title}{Hybrid and Electric Vehicle Technologies}
+      \field{urlday}{26}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{year}{2008}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://web.archive.org/web/20080717034521/http://www.fueleconomy.gov/feg/evtech.shtml
+      \endverb
+      \verb{url}
+      \verb https://web.archive.org/web/20080717034521/http://www.fueleconomy.gov/feg/evtech.shtml
+      \endverb
+    \endentry
+    \entry{ANDIRecoenergy2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=39298c98110ba1e8b00cb7024e1241d3}{%
+           family={ANDI},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{39298c98110ba1e8b00cb7024e1241d3}
+      \strng{fullhash}{39298c98110ba1e8b00cb7024e1241d3}
+      \strng{fullhashraw}{39298c98110ba1e8b00cb7024e1241d3}
+      \strng{bibnamehash}{39298c98110ba1e8b00cb7024e1241d3}
+      \strng{authorbibnamehash}{39298c98110ba1e8b00cb7024e1241d3}
+      \strng{authornamehash}{39298c98110ba1e8b00cb7024e1241d3}
+      \strng{authorfullhash}{39298c98110ba1e8b00cb7024e1241d3}
+      \strng{authorfullhashraw}{39298c98110ba1e8b00cb7024e1241d3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 5 de abril de 2025}
+      \field{title}{Recoenergy, un modelo de economía circular}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.andi.com.co/Home/Noticia/17688-recoenergy-un-modelo-de-economia-circul
+      \endverb
+      \verb{url}
+      \verb https://www.andi.com.co/Home/Noticia/17688-recoenergy-un-modelo-de-economia-circul
+      \endverb
+    \endentry
+    \entry{MinAmbienteBaterias2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=e468998729de69d8128ee3d53bdf02e7}{%
+           family={Ambiente\bibnamedelimb y\bibnamedelimb Desarrollo\bibnamedelima Sostenible},
+           familyi={A\bibinitperiod\bibinitdelim y\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Ministerio},
+           giveni={M\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{e468998729de69d8128ee3d53bdf02e7}
+      \strng{fullhash}{e468998729de69d8128ee3d53bdf02e7}
+      \strng{fullhashraw}{e468998729de69d8128ee3d53bdf02e7}
+      \strng{bibnamehash}{e468998729de69d8128ee3d53bdf02e7}
+      \strng{authorbibnamehash}{e468998729de69d8128ee3d53bdf02e7}
+      \strng{authornamehash}{e468998729de69d8128ee3d53bdf02e7}
+      \strng{authorfullhash}{e468998729de69d8128ee3d53bdf02e7}
+      \strng{authorfullhashraw}{e468998729de69d8128ee3d53bdf02e7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 5 de abril de 2025}
+      \field{title}{Gestión ambiental de baterías usadas plomo ácido}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.minambiente.gov.co/asuntos-ambientales-sectorial-y-urbana/baterias-usadas-plomo-acido/
+      \endverb
+      \verb{url}
+      \verb https://www.minambiente.gov.co/asuntos-ambientales-sectorial-y-urbana/baterias-usadas-plomo-acido/
+      \endverb
+    \endentry
+    \entry{Resolucion1297}{misc}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Disponible en línea}
+      \field{note}{Consultado el 5 de abril de 2025}
+      \field{title}{Resolución 1297 de 2010 - Sistema de recolección y gestión ambiental de pilas y acumuladores en Colombia}
+      \field{year}{2010}
+      \verb{urlraw}
+      \verb https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=40019
+      \endverb
+      \verb{url}
+      \verb https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=40019
+      \endverb
+    \endentry
+    \entry{Auteco2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7945188b54ff3b2d54061c7791e100b}{%
+           family={Mobility},
+           familyi={M\bibinitperiod},
+           given={Auteco},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7945188b54ff3b2d54061c7791e100b}
+      \strng{fullhash}{f7945188b54ff3b2d54061c7791e100b}
+      \strng{fullhashraw}{f7945188b54ff3b2d54061c7791e100b}
+      \strng{bibnamehash}{f7945188b54ff3b2d54061c7791e100b}
+      \strng{authorbibnamehash}{f7945188b54ff3b2d54061c7791e100b}
+      \strng{authornamehash}{f7945188b54ff3b2d54061c7791e100b}
+      \strng{authorfullhash}{f7945188b54ff3b2d54061c7791e100b}
+      \strng{authorfullhashraw}{f7945188b54ff3b2d54061c7791e100b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 5 de abril de 2025}
+      \field{title}{Almacenamiento de energía con baterías de segunda vida}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.auteco.com.co/noticias/baterias-segunda-vida-estaciones
+      \endverb
+      \verb{url}
+      \verb https://www.auteco.com.co/noticias/baterias-segunda-vida-estaciones
+      \endverb
+    \endentry
+    \entry{caracol2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=fea14574ae897dcbbb1c9491a0fde46e}{%
+           family={{Caracol Radio}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{fea14574ae897dcbbb1c9491a0fde46e}
+      \strng{fullhash}{fea14574ae897dcbbb1c9491a0fde46e}
+      \strng{fullhashraw}{fea14574ae897dcbbb1c9491a0fde46e}
+      \strng{bibnamehash}{fea14574ae897dcbbb1c9491a0fde46e}
+      \strng{authorbibnamehash}{fea14574ae897dcbbb1c9491a0fde46e}
+      \strng{authornamehash}{fea14574ae897dcbbb1c9491a0fde46e}
+      \strng{authorfullhash}{fea14574ae897dcbbb1c9491a0fde46e}
+      \strng{authorfullhashraw}{fea14574ae897dcbbb1c9491a0fde46e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{La Universidad Distrital transforma su infraestructura}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://caracol.com.co/2024/12/16/la-universidad-distrital-francisco-jose-de-caldas-transforma-su-infraestructura-y-mas/
+      \endverb
+      \verb{url}
+      \verb https://caracol.com.co/2024/12/16/la-universidad-distrital-francisco-jose-de-caldas-transforma-su-infraestructura-y-mas/
+      \endverb
+    \endentry
+    \entry{bancoldex}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=9744a2619a5e328f5b36bdbe63e9e0b6}{%
+           family={Bancóldex},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{9744a2619a5e328f5b36bdbe63e9e0b6}
+      \strng{fullhash}{9744a2619a5e328f5b36bdbe63e9e0b6}
+      \strng{fullhashraw}{9744a2619a5e328f5b36bdbe63e9e0b6}
+      \strng{bibnamehash}{9744a2619a5e328f5b36bdbe63e9e0b6}
+      \strng{authorbibnamehash}{9744a2619a5e328f5b36bdbe63e9e0b6}
+      \strng{authornamehash}{9744a2619a5e328f5b36bdbe63e9e0b6}
+      \strng{authorfullhash}{9744a2619a5e328f5b36bdbe63e9e0b6}
+      \strng{authorfullhashraw}{9744a2619a5e328f5b36bdbe63e9e0b6}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{Línea de Crédito Eficiencia Energética - Bancóldex}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.bancoldex.com/es/soluciones-financieras/lineas-de-credito/linea-de-credito-eficiencia-energetica-y-energia-renovable-bid-bancoldex
+      \endverb
+      \verb{url}
+      \verb https://www.bancoldex.com/es/soluciones-financieras/lineas-de-credito/linea-de-credito-eficiencia-energetica-y-energia-renovable-bid-bancoldex
+      \endverb
+    \endentry
+    \entry{bancoagrario}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=c161ae24873f65cf81881ce54f66b87b}{%
+           family={Colombia},
+           familyi={C\bibinitperiod},
+           given={Banco\bibnamedelima Agrario},
+           giveni={B\bibinitperiod\bibinitdelim A\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{c161ae24873f65cf81881ce54f66b87b}
+      \strng{fullhash}{c161ae24873f65cf81881ce54f66b87b}
+      \strng{fullhashraw}{c161ae24873f65cf81881ce54f66b87b}
+      \strng{bibnamehash}{c161ae24873f65cf81881ce54f66b87b}
+      \strng{authorbibnamehash}{c161ae24873f65cf81881ce54f66b87b}
+      \strng{authornamehash}{c161ae24873f65cf81881ce54f66b87b}
+      \strng{authorfullhash}{c161ae24873f65cf81881ce54f66b87b}
+      \strng{authorfullhashraw}{c161ae24873f65cf81881ce54f66b87b}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{Crédito Verde - Banco Agrario}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.bancoagrario.gov.co/credito-verde
+      \endverb
+      \verb{url}
+      \verb https://www.bancoagrario.gov.co/credito-verde
+      \endverb
+    \endentry
+    \entry{bdBogota}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b4e8fc09c55c0e8a243b1446e371d6ec}{%
+           family={Bogotá},
+           familyi={B\bibinitperiod},
+           given={Banco},
+           giveni={B\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{b4e8fc09c55c0e8a243b1446e371d6ec}
+      \strng{fullhash}{b4e8fc09c55c0e8a243b1446e371d6ec}
+      \strng{fullhashraw}{b4e8fc09c55c0e8a243b1446e371d6ec}
+      \strng{bibnamehash}{b4e8fc09c55c0e8a243b1446e371d6ec}
+      \strng{authorbibnamehash}{b4e8fc09c55c0e8a243b1446e371d6ec}
+      \strng{authornamehash}{b4e8fc09c55c0e8a243b1446e371d6ec}
+      \strng{authorfullhash}{b4e8fc09c55c0e8a243b1446e371d6ec}
+      \strng{authorfullhashraw}{b4e8fc09c55c0e8a243b1446e371d6ec}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{Créditos sostenibles - Banco de Bogotá}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.bancodebogota.com/empresas/productos-de-credito/creditos-sostenibles/desarrollo-sostenible
+      \endverb
+      \verb{url}
+      \verb https://www.bancodebogota.com/empresas/productos-de-credito/creditos-sostenibles/desarrollo-sostenible
+      \endverb
+    \endentry
+    \entry{bancolombia}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=f73e6e8fd4fced48f253752c8570370d}{%
+           family={Bancolombia},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{f73e6e8fd4fced48f253752c8570370d}
+      \strng{fullhash}{f73e6e8fd4fced48f253752c8570370d}
+      \strng{fullhashraw}{f73e6e8fd4fced48f253752c8570370d}
+      \strng{bibnamehash}{f73e6e8fd4fced48f253752c8570370d}
+      \strng{authorbibnamehash}{f73e6e8fd4fced48f253752c8570370d}
+      \strng{authornamehash}{f73e6e8fd4fced48f253752c8570370d}
+      \strng{authorfullhash}{f73e6e8fd4fced48f253752c8570370d}
+      \strng{authorfullhashraw}{f73e6e8fd4fced48f253752c8570370d}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{Créditos Eco-Friendly - Bancolombia}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.larepublica.co/finanzas/esta-es-la-oferta-de-creditos-eco-friendly-que-hay-en-las-entidades-bancarias-colombianas-3923519
+      \endverb
+      \verb{url}
+      \verb https://www.larepublica.co/finanzas/esta-es-la-oferta-de-creditos-eco-friendly-que-hay-en-las-entidades-bancarias-colombianas-3923519
+      \endverb
+    \endentry
+    \entry{Kassar2024}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=1f9ffeb1e5579b23dbb0c6d72ca00aa2}{%
+           family={Kassar},
+           familyi={K\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=d2768530d3de23a068bb86538adecb82}{%
+           family={Al\bibnamedelima Takash},
+           familyi={A\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=48c8e9d7101da8d67c3e33ad0b0f4f64}{%
+           family={Faraj},
+           familyi={F\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=bcdce251cd24a3ce8c5c251dcc249b48}{%
+           family={Hammoud},
+           familyi={H\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=94443a5d03c7fa651e366bf59036c3da}{%
+           family={Khaled},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=badd905164de4ceedb8014a2ac857cab}{%
+           family={Ramadan},
+           familyi={R\bibinitperiod},
+           given={H.S.},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{69ff2430b2ff28619a63bb8860c2f659}
+      \strng{fullhash}{76b22cac85d2949d9b9b32665067f494}
+      \strng{fullhashraw}{76b22cac85d2949d9b9b32665067f494}
+      \strng{bibnamehash}{76b22cac85d2949d9b9b32665067f494}
+      \strng{authorbibnamehash}{76b22cac85d2949d9b9b32665067f494}
+      \strng{authornamehash}{69ff2430b2ff28619a63bb8860c2f659}
+      \strng{authorfullhash}{76b22cac85d2949d9b9b32665067f494}
+      \strng{authorfullhashraw}{76b22cac85d2949d9b9b32665067f494}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Avances recientes en la integración de la batería de iones de litio con sistemas de gestión térmica para vehículos eléctricos: Revisión resumida}
+      \field{year}{2024}
+      \true{nocite}
+    \endentry
+    \entry{Andersen2020}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=b2165efa3c766623cc7b1e7fd5b41de0}{%
+           family={Andersen},
+           familyi={A\bibinitperiod},
+           given={P.H.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=c47b04da9486250a66df5320441d3f8d}{%
+           family={Mathews},
+           familyi={M\bibinitperiod},
+           given={J.A.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4441fe19e72c5bf2a2de7370fb66e776}{%
+           family={Rask},
+           familyi={R\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{0712db8adcd1515023c6563994d00296}
+      \strng{fullhash}{c089c8575d62c391b6ced2741c284e53}
+      \strng{fullhashraw}{c089c8575d62c391b6ced2741c284e53}
+      \strng{bibnamehash}{c089c8575d62c391b6ced2741c284e53}
+      \strng{authorbibnamehash}{c089c8575d62c391b6ced2741c284e53}
+      \strng{authornamehash}{0712db8adcd1515023c6563994d00296}
+      \strng{authorfullhash}{c089c8575d62c391b6ced2741c284e53}
+      \strng{authorfullhashraw}{c089c8575d62c391b6ced2741c284e53}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Integración del transporte privado en la política de energías renovables: la estrategia de creación de redes inteligentes de recarga para vehículos eléctricos}
+      \field{year}{2020}
+      \true{nocite}
+    \endentry
+    \entry{Shafiei2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=80f4bea1511dead4ce6b20f63df43441}{%
+           family={Shafiei},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=18dbb4ef20a9bfb9104334677723ff3f}{%
+           family={Ghasemi-Marzbali},
+           familyi={G\bibinithyphendelim M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{2911386f11c3182093702c33a57c1a7e}
+      \strng{fullhash}{2911386f11c3182093702c33a57c1a7e}
+      \strng{fullhashraw}{2911386f11c3182093702c33a57c1a7e}
+      \strng{bibnamehash}{2911386f11c3182093702c33a57c1a7e}
+      \strng{authorbibnamehash}{2911386f11c3182093702c33a57c1a7e}
+      \strng{authornamehash}{2911386f11c3182093702c33a57c1a7e}
+      \strng{authorfullhash}{2911386f11c3182093702c33a57c1a7e}
+      \strng{authorfullhashraw}{2911386f11c3182093702c33a57c1a7e}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Estación de carga rápida para vehículos eléctricos, desafíos y problemas: Una revisión exhaustiva}
+      \field{year}{2022}
+      \true{nocite}
+    \endentry
+    \entry{los40}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=e1e8df1e1efb31bfb8f157bbe8ede576}{%
+           family={{Los 40 Colombia}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{e1e8df1e1efb31bfb8f157bbe8ede576}
+      \strng{fullhash}{e1e8df1e1efb31bfb8f157bbe8ede576}
+      \strng{fullhashraw}{e1e8df1e1efb31bfb8f157bbe8ede576}
+      \strng{bibnamehash}{e1e8df1e1efb31bfb8f157bbe8ede576}
+      \strng{authorbibnamehash}{e1e8df1e1efb31bfb8f157bbe8ede576}
+      \strng{authornamehash}{e1e8df1e1efb31bfb8f157bbe8ede576}
+      \strng{authorfullhash}{e1e8df1e1efb31bfb8f157bbe8ede576}
+      \strng{authorfullhashraw}{e1e8df1e1efb31bfb8f157bbe8ede576}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{Nuevos programas y 1500 cupos más en la Universidad Distrital}
+      \field{year}{2024}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://los40.com.co/2024/12/17/nuevos-programas-y-1500-cupos-mas-en-la-universidad-distrital-francisco-jose-de-caldas/
+      \endverb
+      \verb{url}
+      \verb https://los40.com.co/2024/12/17/nuevos-programas-y-1500-cupos-mas-en-la-universidad-distrital-francisco-jose-de-caldas/
+      \endverb
+    \endentry
+    \entry{autosolar}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=5d06cfee6c033b7383b37b341e8a50a8}{%
+           family={AutoSolar},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{5d06cfee6c033b7383b37b341e8a50a8}
+      \strng{fullhash}{5d06cfee6c033b7383b37b341e8a50a8}
+      \strng{fullhashraw}{5d06cfee6c033b7383b37b341e8a50a8}
+      \strng{bibnamehash}{5d06cfee6c033b7383b37b341e8a50a8}
+      \strng{authorbibnamehash}{5d06cfee6c033b7383b37b341e8a50a8}
+      \strng{authornamehash}{5d06cfee6c033b7383b37b341e8a50a8}
+      \strng{authorfullhash}{5d06cfee6c033b7383b37b341e8a50a8}
+      \strng{authorfullhashraw}{5d06cfee6c033b7383b37b341e8a50a8}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{AutoSolar Colombia - Baterías Solares}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://autosolar.co/baterias
+      \endverb
+      \verb{url}
+      \verb https://autosolar.co/baterias
+      \endverb
+    \endentry
+    \entry{acre}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=3994c721b98df5e6db131deb193d41c4}{%
+           family={Acre},
+           familyi={A\bibinitperiod},
+           given={Grupo},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{3994c721b98df5e6db131deb193d41c4}
+      \strng{fullhash}{3994c721b98df5e6db131deb193d41c4}
+      \strng{fullhashraw}{3994c721b98df5e6db131deb193d41c4}
+      \strng{bibnamehash}{3994c721b98df5e6db131deb193d41c4}
+      \strng{authorbibnamehash}{3994c721b98df5e6db131deb193d41c4}
+      \strng{authornamehash}{3994c721b98df5e6db131deb193d41c4}
+      \strng{authorfullhash}{3994c721b98df5e6db131deb193d41c4}
+      \strng{authorfullhashraw}{3994c721b98df5e6db131deb193d41c4}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{Grupo Acre - Cargadores y Baterías}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://grupoacre.co/catalogo-categoria/cargadores-y-baterias
+      \endverb
+      \verb{url}
+      \verb https://grupoacre.co/catalogo-categoria/cargadores-y-baterias
+      \endverb
+    \endentry
+    \entry{netion}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=9980cb421c12b55917d63f22783f7167}{%
+           family={Soluciones},
+           familyi={S\bibinitperiod},
+           given={Equipos},
+           giveni={E\bibinitperiod},
+           prefix={y},
+           prefixi={y\bibinitperiod}}}%
+      }
+      \strng{namehash}{9980cb421c12b55917d63f22783f7167}
+      \strng{fullhash}{9980cb421c12b55917d63f22783f7167}
+      \strng{fullhashraw}{9980cb421c12b55917d63f22783f7167}
+      \strng{bibnamehash}{9980cb421c12b55917d63f22783f7167}
+      \strng{authorbibnamehash}{9980cb421c12b55917d63f22783f7167}
+      \strng{authornamehash}{9980cb421c12b55917d63f22783f7167}
+      \strng{authorfullhash}{9980cb421c12b55917d63f22783f7167}
+      \strng{authorfullhashraw}{9980cb421c12b55917d63f22783f7167}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 18 de mayo de 2025}
+      \field{title}{Netion – Proveedores de Baterías Industriales}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://equiposysoluciones.com/categoria-productos-servicios/acondicionamiento-electrico-energia/proveedor-acondicionamiento-electrico
+      \endverb
+      \verb{url}
+      \verb https://equiposysoluciones.com/categoria-productos-servicios/acondicionamiento-electrico-energia/proveedor-acondicionamiento-electrico
+      \endverb
+    \endentry
+    \entry{udistrital_estadisticas_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=633009df1afdf22e510f392fa83bfc99}{%
+           family={{Comité Institucional de Currículo y Calidad}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{633009df1afdf22e510f392fa83bfc99}
+      \strng{fullhash}{633009df1afdf22e510f392fa83bfc99}
+      \strng{fullhashraw}{633009df1afdf22e510f392fa83bfc99}
+      \strng{bibnamehash}{633009df1afdf22e510f392fa83bfc99}
+      \strng{authorbibnamehash}{633009df1afdf22e510f392fa83bfc99}
+      \strng{authornamehash}{633009df1afdf22e510f392fa83bfc99}
+      \strng{authorfullhash}{633009df1afdf22e510f392fa83bfc99}
+      \strng{authorfullhashraw}{633009df1afdf22e510f392fa83bfc99}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado el 25 de mayo de 2025}
+      \field{title}{Estadísticas 2024-1}
+      \field{year}{2024}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://autoevaluacionyacreditacion.udistrital.edu.co/dependencia/estadisticas
+      \endverb
+      \verb{url}
+      \verb https://autoevaluacionyacreditacion.udistrital.edu.co/dependencia/estadisticas
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

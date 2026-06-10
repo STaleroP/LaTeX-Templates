@@ -1,0 +1,47 @@
+\documentclass[10pt,stdletter,dateno,sigright,orderdatefromto,dateleft,addrfromleft,addrtoright]{newlfm}
+\usepackage[spanish]{babel}
+\usepackage{charter}
+\usepackage{etoolbox}
+
+\graphicspath{{images/}}
+
+\newsavebox{\Luiuc}\sbox{\Luiuc}{\parbox[b]{1.75in}{\vspace{0.5in}}}
+\makeletterhead{Uiuc}{\Lheader{\usebox{\Luiuc}}}
+\newlfmP{headermarginskip=0.5pt}
+\newlfmP{sigsize=5pt}
+\newlfmP{dateskipafter=20pt}
+
+\lthUiuc
+
+\namefrom{\hspace{30pt}{\includegraphics[width=0.45\linewidth]{sign1.pdf}}\\
+Santiago Talero Parra\\
+C.C. 1000589589\\
+Bogotá D.C.}
+
+\addrfrom{
+16 de enero de 2015\\[12pt]
+Bogotá, Colombia\\
+\textbf{Asunto:} Renuncia al cargo de Agente Bilingüe - Rebel US}
+
+\addrto{
+\textbf{Señores:}\\
+Teleperformance\\
+Departamento de Recursos Humanos\\
+Bogotá D.C.
+}
+
+\greetto{Estimados,}
+\closeline{Con sinceridad}
+
+\begin{document}
+\begin{newlfm}
+Por medio de la presente, me permito informarles mi decisión de presentar mi renuncia al cargo de Agente Bilingüe - Rebel US que actualmente desempeño en esta empresa. Mi último día de trabajo será el día 16 de enero del presente año.
+
+Agradezco profundamente la oportunidad que me brindaron de hacer parte del equipo de Teleperformance, más en específico la campaña Rebel, así como el aprendizaje y experiencias adquiridas durante mi tiempo en la compañía. Me llevo valiosos conocimientos que me serán de utilidad en mi desarrollo profesional y personal.
+
+Me pongo a disposición para colaborar en el proceso de transición y asegurar una entrega adecuada de mis responsabilidades.
+
+Quedo atento a cualquier inquietud y al proceso para la liquidación de mis prestaciones sociales. Sin otro asunto en particular.
+
+\end{newlfm}
+\end{document}

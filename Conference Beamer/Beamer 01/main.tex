@@ -1,0 +1,383 @@
+% Hola, esta es una plantilla para las ponencias del XXX Congreso Nacional de Física.
+% No es una plantilla oficial, sin embargo, estás en uso libre de utilizar o no,
+% la cual está especialmente adaptada al estilo de imagen que se ha podido ver de
+% la semana y usa particularmente los colores de la Facultad.
+
+% Plantilla editada de: https://www.overleaf.com/latex/templates/university-of-udine-unofficial-beamer-theme/zndkgxrjsdzt
+
+% Para modificar los colores, diríjase a beamercolorthemesemana.sty
+
+% Si está en Overleaf, debe compilar con TeX Live 2021 (Legacy), se dirige a la
+% parte superior izquierda donde dice "Menu", de ahí en "TeX Live version"
+% selecciona 2021 (Legacy), tal como puede ver en este documento de lectura.
+
+\documentclass[usenames,dvipsnames]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{verbatim}
+\usepackage{multirow}
+\usetheme{semana}
+
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\usepackage[style=ieee, backend=biber, natbib]{biblatex}
+\addbibresource{biblio.bib}
+\renewcommand*{\bibfont}{\scriptsize}
+\usepackage{csquotes} 
+
+\usepackage{ragged2e}
+\usepackage{caption}
+\captionsetup{font=scriptsize}
+
+\usepackage{multicol}
+\usepackage{mathrsfs}
+\usepackage{colortbl}
+
+\usetikzlibrary{calc,patterns,positioning,backgrounds}
+
+% numerar captions
+\setbeamertemplate{caption}[numbered]
+
+\usepackage{etoolbox}
+\patchcmd{\theorem}{Theorem}{Teorema}{}{}
+\patchcmd{\corollary}{Corollary}{Corolario}{}{}
+\patchcmd{\lemma}{Lemma}{Lema}{}{}
+\patchcmd{\proposition}{Proposition}{Proposición}{}{}
+\patchcmd{\axiom}{Axiom}{Axioma}{}{}
+\patchcmd{\example}{Example}{Ejemplo}{}{}
+\patchcmd{\definition}{Definition}{Definición}{}{}
+
+%%% Algunos comando útiles
+% Crea una nueva línea, amigable con los textos que son links
+\newcommand{\pdfnewline}{\texorpdfstring{\newline}{ }} 
+% Llena la diapositiva para que el texto esté en el fondo
+\newcommand{\framefill}{\vskip0pt plus 1filll}
+
+% Formato de escritura: \title[número y/o código de la charla]{tú título}
+\title[\texttt{stalerop@udistrital.edu.co}]{\huge Método de Diferencias Finitas en el Dominio del Tiempo
+Implementación paralela en CPU y GPU.}
+% Formato de escritura: \title[fecha corta]{fecha}
+\date[Octubre 10, 2025]{Octubre 10, 2025}
+% Formato de escritura: \title[nombre o nombres cortos]{nombres completos con correos}
+\author[Santiago Talero Parra]{
+  Santiago Talero, Sebastián Manrique, Issabela Ortiz
+  \pdfnewline % Usar este comando en vez de \\ para una nueva línea
+  {\small \texttt{stalerop@udistrital.edu.co\\
+  jsmanriquem@udistrital.edu.co\\
+  idelpinaro@udistrital.edu.co}}
+}
+% Institución
+\institute{Universidad Nacional de Colombia - Sede Manizales}
+% Programa: indique el nombre del programa así: biologia,fisica,matematicas,quimica
+% sin tildes y todo en minúscula
+\programa{fisica}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Contenidos}
+  \tableofcontents
+\end{frame}
+
+% Las secciones salen en la tabla de contenidos, al igual que las subsecciones
+
+\section{Las ecuaciones de Maxwell}
+
+\begin{frame}{Las ecuaciones de Maxwell}
+  \framesubtitle{Expresiones Matemáticas}
+  \centering
+    \footnotesize
+    Las ecuaciones de Maxwell en el vacío, en su forma diferencial, son:
+    \begin{align*}
+      \nabla \cdot \mathbf{E} = 0 &\implies \frac{\partial E_x(z, t)}{\partial x} = 0, \\
+      \nabla \cdot \mathbf{H} = 0 &\implies \frac{\partial H_y(z, t)}{\partial y} = 0, \\
+      \onslide<2->{\frac{\partial \mathbf{E}}{\partial t} = +\frac{1}{\epsilon_0} \nabla \times \mathbf{H} &\implies \frac{\partial E_x}{\partial t} = -\frac{1}{\epsilon_0} \frac{\partial H_y(z, t)}{\partial z}, \\
+      \frac{\partial \mathbf{H}}{\partial t} = -\frac{1}{\mu_0} \nabla \times \mathbf{E} &\implies \frac{\partial H_y}{\partial t} = -\frac{1}{\mu_0} \frac{\partial E_x(z, t)}{\partial z}.}
+    \end{align*}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Las ecuaciones de Maxwell}
+  \framesubtitle{Discretización}
+  \centering
+    \footnotesize
+    Usando el método de diferencias finitas en el dominio del tiempo (FDTD), las ecuaciones de Maxwell se discretizan como:
+    \begin{align*}
+      E_x^{n+1}(k) = E_x^{n}(k) - \frac{\Delta t}{\epsilon_0 \Delta z} \left[ H_y^{n+\frac{1}{2}}(k+\frac{1}{2}) - H_y^{n+\frac{1}{2}}(k-\frac{1}{2}) \right], \\
+      H_y^{n+\frac{1}{2}}(k+\frac{1}{2}) = H_y^{n-\frac{1}{2}}(k+\frac{1}{2}) - \frac{\Delta t}{\mu_0 \Delta z} \left[ E_x^{n}(k+1) - E_x^{n}(k) \right].
+    \end{align*}
+\end{frame}
+
+\begin{frame}{Las ecuaciones de Maxwell}
+  \framesubtitle{Planteamiento del problema}
+  \centering
+    \footnotesize
+    Tenemos en una región del espacio los campos $\mathrm{\textbf{E}}$ y $\mathrm{\textbf{H}}$ que conforman una onda electromagnética (EMW) con los siguientes pulsos iniciales para una y dos dimensiones, respectivamente:
+    \pdfnewline
+    \begin{table}[h]
+    \centering
+      \begin{tabular}{|c|c|c|}
+        \hline
+        \textbf{Tipo de pulso} & \textbf{Ecuación usada} & \textbf{Aplicado a los campos} \\
+        \hline
+        \textbf{Gaussiano} & $f(x,y) = \exp \left( -\frac{(x-x_0)^2 + (y-y_0)^2}{2\sigma^2} \right)$ & $E_x, E_y, H_z$ \\
+        \hline
+        \textbf{Senoidal} & $f(i,j) = 0.1 \cdot \sin \left( \frac{2\pi i}{50} \right) \cdot \sin \left( \frac{2\pi j}{50} \right)$ & $E_x, E_y, H_z$ \\
+        \hline
+      \end{tabular}
+      \caption{Tipos de pulso, ecuación usada y campos aplicados.}
+      \label{tab:pulso1}
+    \end{table}
+\end{frame}
+
+\section{Método de Yee}
+
+\begin{frame}{Método de Yee}
+  \begin{figure}[H]
+    \centering
+    % Texto a la izquierda, figura a la derecha
+    \begin{minipage}[c]{0.53\textwidth}
+      \footnotesize
+      El método de Yee, propuesto por Kane S. Yee en 1966, es un esquema numérico utilizado para resolver las ecuaciones de Maxwell en el dominio del tiempo mediante diferencias finitas.
+    \end{minipage}
+    \hfill
+    \begin{minipage}[c]{0.45\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/02.png}}
+      \caption{\centering Esquema del método de Yee}
+    \end{minipage}
+  \end{figure}
+\end{frame}
+
+\begin{frame}{Método de Yee}
+  \begin{figure}[H]
+    \centering
+    % Texto a la izquierda, figura a la derecha
+    \begin{minipage}[c]{0.53\textwidth}
+      \footnotesize
+      Los campos eléctricos ($\mathbf{E}$) y magnéticos ($\mathbf{H}$) se calculan en puntos espaciales y temporales desplazados
+      \begin{equation*}
+        E_x(z,t) \to E_x(k\Delta z, n\Delta t) \to E_x^{k,n}
+      \end{equation*}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[c]{0.45\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/02.png}}
+      \caption{\centering Esquema del método de Yee}
+    \end{minipage}
+  \end{figure}
+\end{frame}
+
+\begin{frame}{Método FDTD: Algoritmo de Yee}
+  \textbf{Fórmulas de Actualización Acopladas:}
+  \begin{gather*}
+        \frac{E_x^{k, n+1/2} - E_x^{k, n-1/2}}{\Delta t} = -\frac{H_y^{k+1/2, n} - H_y^{k-1/2, n}}{\epsilon_0 \Delta z} \quad \text{(Ampère-Maxwell)} \\
+        \frac{H_y^{k+1/2, n+1} - H_y^{k+1/2, n}}{\Delta t} = -\frac{E_x^{k+1, n+1/2} - E_x^{k, n+1/2}}{\mu_0 \Delta z} \quad \text{(Faraday)}
+  \end{gather*}
+
+  \vspace{-0.2cm}
+  \begin{itemize}
+    \item Se utiliza el valor conocido de $\mathbf{H}$ (en el tiempo $n$) para \textbf{actualizar} $\mathbf{E}$ (al tiempo $n+1/2$).
+    \item Se utiliza el nuevo $\mathbf{E}$ (en $n+1/2$) para \textbf{actualizar} $\mathbf{H}$ (al tiempo $n+1$).
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Método de Yee}
+  \framesubtitle{Condición de estabilidad de Courant}
+  \justifying
+  La condición de estabilidad de Courant, también conocida como condición CFL (Courant-Friedrichs-Lewy), establece una relación entre el tamaño del paso temporal ($\Delta t$) y el tamaño del paso espacial ($\Delta z$) para garantizar la estabilidad numérica del método.
+  \pdfnewline
+  \begin{align*}
+    \Delta t \leq \frac{\Delta z}{c},
+  \end{align*}
+  donde $c$ es la velocidad de la luz en el medio considerado.
+\end{frame}
+
+\section{Implementación en CPU y GPU}
+
+\begin{frame}{Implementación en CPU y GPU}
+  \framesubtitle{Estructura del algoritmo}
+  \justifying
+  \begin{itemize}
+    \item Inicialización de parámetros y condiciones iniciales.
+    \item Bucle temporal:
+      \begin{itemize}
+        \pause\item Actualización de los campos eléctricos ($\mathbf{E}$) utilizando los valores actuales de los campos magnéticos ($\mathbf{H}$).
+        \pause\item Aplicación de condiciones de frontera.
+        \pause\item Actualización de los campos magnéticos ($\mathbf{H}$) utilizando los nuevos valores de los campos eléctricos ($\mathbf{E}$).
+        \pause\item Aplicación de condiciones de frontera.
+      \end{itemize}
+    \item Almacenamiento y visualización de resultados.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Implementación en CPU y GPU}
+  \framesubtitle{Paralelización con OpenMP}
+  \begin{figure}[H]
+    \centering
+    % Texto a la izquierda, figura a la derecha
+    \begin{minipage}[c]{0.53\textwidth}
+      \footnotesize
+      Utiliza directivas de compilador para paralelizar bucles for, permitiendo que múltiples hilos ejecuten iteraciones simultáneamente.
+    \end{minipage}
+    \hfill
+    \begin{minipage}[c]{0.45\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/03.png}}
+      \caption{\centering Arquitectura de memoria compartida en OpenMP}
+    \end{minipage}
+  \end{figure}
+\end{frame}
+
+\begin{frame}{Implementación en CPU y GPU}
+  \framesubtitle{Paralelización con OpenMP}
+  \begin{figure}[H]
+    \centering
+    % Texto a la izquierda, figura a la derecha
+    \begin{minipage}[c]{0.4\textwidth}
+      \footnotesize
+      Ejemplo de paralelización de la actualización del campo eléctrico ($\mathbf{E}$) y del campo magnético ($\mathbf{H}$) usando OpenMP.
+    \end{minipage}
+    \hfill
+    \begin{minipage}[c]{0.55\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/04.png}}
+      \caption{\centering Código de paralelización con OpenMP}
+    \end{minipage}
+  \end{figure}
+\end{frame}
+
+\section{Resultados}
+
+\begin{frame}{Resultados}
+  \framesubtitle{Tiempos de ejecución}
+  \justifying
+  Se realizaron pruebas de tiempo de ejecución para diferentes tamaños de malla y configuraciones de pulso, tanto en modo serial como paralelo (8 hilos) en CPU.
+  \pdfnewline
+  \begin{table}[H]
+    \centering
+    \footnotesize
+    \begin{tabular}{|c|c|cc|cc|}
+        \hline
+        \textbf{Malla} & \textbf{Config.} & \multicolumn{2}{c|}{\textbf{Tiempo (ms)}} & \multicolumn{2}{c|}{\textbf{Aceleración}} \\
+        \cline{3-6}
+        ($N_z$) & & \textbf{Gausiano} & \textbf{Senoidal} & \textbf{Gausiano} & \textbf{Senoidal} \\
+        \hline
+        \multirow{2}{*}{1000} & Serial & 3588 & 3514 & - & - \\
+        & Paralela & 1520 & 1555 & 2.36$\times$ & 2.26$\times$ \\
+        \hline
+        \multirow{2}{*}{10000} & Serial & 27659 & 46912 & - & - \\
+        & Paralela & 2369 & 2186 & 11.67$\times$ & 21.46$\times$ \\
+        \hline
+        \multirow{2}{*}{100000} & Serial & 293988 & 462593 & - & - \\
+        & Paralela & 11986 & 15029 & 24.53$\times$ & 30.78$\times$ \\
+        \hline
+    \end{tabular}
+    \caption{Tiempos de Ejecución FDTD Unidimensional (1D) - Comparación Serial vs. Paralela (8 hilos)}
+\end{table}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Resultados}
+  \framesubtitle{Tiempos de ejecución}
+  \justifying
+  \begin{table}[H]
+    \centering
+    \footnotesize
+    \begin{tabular}{|c|c|cc|cc|}
+        \hline
+        \textbf{Malla} & \textbf{Config.} & \multicolumn{2}{c|}{\textbf{Tiempo (s)}} & \multicolumn{2}{c|}{\textbf{Aceleración}} \\
+        \cline{3-6}
+        ($N_x \times N_y$) & & \textbf{Gausiano} & \textbf{Senoidal} & \textbf{Gausiano} & \textbf{Senoidal} \\
+        \hline
+        \multirow{2}{*}{$100 \times 100$} & Serial & 1.6 & 2.5 & - & - \\
+        & Paralela & 2.4 & 2.5 & 0.67$\times$ & 1.00$\times$ \\
+        \hline
+        \multirow{2}{*}{$250 \times 250$} & Serial & 10.2 & 9.8 & - & - \\
+        & Paralela & 11.2 & 10.6 & 0.91$\times$ & 0.92$\times$ \\
+        \hline
+        \multirow{2}{*}{$500 \times 500$} & Serial & 36.5 & 50.8 & - & - \\
+        & Paralela & 34.1 & 54.7 & 1.07$\times$ & 0.93$\times$ \\
+        \hline
+    \end{tabular}
+    \caption{Tiempos de Ejecución FDTD Bidimensional (2D) - Comparación Serial vs. Paralela (8 hilos)}
+\end{table}
+\end{frame}
+
+\begin{frame}{Resultados}
+  \framesubtitle{Pulso senosoidal unidimensional}
+  \begin{figure}[H]
+    \centering
+    % Texto a la izquierda, figura a la derecha
+    \begin{minipage}[c]{0.49\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/S1DS-F5.png}}
+      \caption{\centering Pulso senosoidal unidimensional en serie}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[c]{0.49\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/S1DP-F5.png}}
+      \caption{\centering Pulso senosoidal unidimensional en paralelo}
+    \end{minipage}
+  \end{figure}
+\end{frame}
+
+\begin{frame}{Resultados}
+  \framesubtitle{Pulso senosoidal bidimensional}
+  \begin{figure}[H]
+    \centering
+    % Texto a la izquierda, figura a la derecha
+    \begin{minipage}[c]{0.49\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/S2DP-F1.png}}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[c]{0.49\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/S2DP-F3.png}}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[c]{0.49\textwidth}
+      \centering
+      \resizebox{\linewidth}{!}{\includegraphics{Pictures/S2DP-F5.png}}
+    \end{minipage}
+  \end{figure}
+\end{frame}
+
+\section{Conclusiones}
+
+\begin{frame}
+  \frametitle{Conclusiones}
+  \framesubtitle{Análisis de Resultados}
+  \justifying
+  \begin{itemize}
+    \item \textbf{Eficiencia Extrema en 1D (Escalabilidad):} La paralelización (OpenMP, 8 hilos) es sumamente efectiva en la simulación unidimensional (1D), logrando una \textbf{aceleración de hasta $30.78\times$} en la malla más grande ($100,000$). Esto demuestra una excelente escalabilidad y un bajo overhead de paralelización para cargas de trabajo grandes en 1D.
+
+    \item \textbf{Alto Overhead en 2D (Falta de Aceleración):} La implementación paralela en 2D no es efectiva en las mallas pequeñas y medianas, ya que el overhead de OpenMP (gestión de hilos/sincronización) anula los beneficios. La aceleración es casi nula (cercana o menor a $1.0\times$), con una \textbf{degradación del rendimiento} observada en la mayoría de los casos.
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Conclusiones}
+  \framesubtitle{Análisis de Resultados}
+  \justifying
+  \begin{itemize}
+    \item \textbf{Diferencia de Costo por Pulso en Ejecución Serial:} Existe una diferencia de rendimiento notable entre los pulsos Gausiano y Senoidal en la ejecución serial. En 1D, el pulso Senoidal resultó ser significativamente más lento (hasta un 57\% más tiempo en la malla $100,000$), sugiriendo un \textbf{mayor costo computacional inherente} o de inicialización/frontera para este tipo de fuente.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Referencias}
+  \footnotesize
+  \justifying
+  \nocite{*}
+  \printbibliography[heading=none]
+\end{frame}
+
+\end{document}

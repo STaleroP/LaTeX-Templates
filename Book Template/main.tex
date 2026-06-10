@@ -1,0 +1,69 @@
+% Carauma book template by @jndgomes
+% 2024 (c) Janderson Gomes
+% See more <artientista.blogspot.com> or <carauman.blogspot.com>
+
+% paper size is in preamble.sty
+\documentclass[12pt,openany]{book} 
+
+% Definindo proporção áurea
+\newcommand{\goldenratio}{1.618}
+
+% Codificação de entrada e saída
+\usepackage[T1]{fontenc}
+\usepackage[backend=biber,style=ieee]{biblatex}
+\addbibresource{biblio.bib}
+
+\usepackage{pgfplots}
+\usepackage{pgfplotstable}
+\pgfplotsset{compat=1.18}
+
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+
+% Informações do livro
+\newcommand{\authorname}{John Kevin Ruiz Cortes\\Juan Sebastian Manrique Moreno\\Santiago Talero Parra}
+\newcommand{\booktitle}{Reciclaje y reutilización de baterías en Bogotá}
+\newcommand{\subtitle}{Gestión Tecnológica y Compromiso Social}
+\newcommand{\publisher}{Universidad Distrital Francisco José de Caldas}
+\newcommand{\editionyear}{2024}
+\newcommand{\isbn}{}
+\title{\booktitle}
+\author{\authorname}
+
+% Pacotes adicionais
+\usepackage{misc/options}
+
+\usepackage{enumitem}
+
+\begin{document}
+
+% Front matter
+\frontmatter
+\input{frontmatter/titlepage}      % Página de título
+% \input{frontmatter/copyrightpage}  % Página de direitos autorais
+% \input{frontmatter/preface}        % Prefácio
+\input{frontmatter/tocpage}        % Sumário
+
+% Main matter
+\mainmatter
+\pagestyle{fancy}                  % Estilo de página fancy para o conteúdo principal
+
+% Conteúdo dos capítulos
+\input{content/1problematica}
+\input{content/2justificacion}
+\input{content/3marcos}
+\input{content/4objetivos}
+\input{content/5metodologia}
+\input{content/6estudiodemercado}
+\input{content/7estudiotecnico}
+\input{content/8estudiofinanciero}
+
+\nocite{*}
+\printbibliography
+
+% Back matter
+\backmatter
+\input{frontmatter/backpage}       % Página final (contracapa)
+
+\end{document}

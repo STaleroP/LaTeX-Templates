@@ -1,0 +1,35 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{\numberline {I}Problemática}{1}{}%
+\contentsline {chapter}{\numberline {II}Justificación}{4}{}%
+\contentsline {chapter}{\numberline {III}Marcos}{6}{}%
+\contentsline {section}{\numberline {III.1}Marco legal}{6}{}%
+\contentsline {section}{\numberline {III.2}Marco teórico}{7}{}%
+\contentsline {section}{\numberline {III.3}Marco conceptual}{10}{}%
+\contentsline {chapter}{\numberline {IV}Objetivos}{12}{}%
+\contentsline {chapter}{\numberline {V}Metodología}{14}{}%
+\contentsline {chapter}{\numberline {VI}Estudio de Mercado}{16}{}%
+\contentsline {section}{\numberline {VI.1}Demanda: usuarios beneficiados}{16}{}%
+\contentsline {section}{\numberline {VI.2}Oferta: Estaciones de Carga y Ubicaciones}{20}{}%
+\contentsline {section}{\numberline {VI.3}Insumos y Proveedores}{21}{}%
+\contentsline {subsection}{\numberline {VI.3.1}Insumos tecnológicos}{21}{}%
+\contentsline {subsection}{\numberline {VI.3.2}Talento humano}{23}{}%
+\contentsline {subsection}{\numberline {VI.3.3}Insumos financieros}{25}{}%
+\contentsline {section}{\numberline {VI.4}Estrategia de Difusión}{26}{}%
+\contentsline {chapter}{\numberline {VII}Estudio Tecnico}{27}{}%
+\contentsline {section}{\numberline {VII.1}tamaño del proyecto}{27}{}%
+\contentsline {section}{\numberline {VII.2}Capacidad del sistema (proyecto piloto)}{27}{}%
+\contentsline {section}{\numberline {VII.3}localización}{27}{}%
+\contentsline {section}{\numberline {VII.4}proceso de poreduccion}{29}{}%
+\contentsline {section}{\numberline {VII.5}insumos y precios}{29}{}%
+\contentsline {chapter}{\numberline {VIII}Estudio Financiero}{32}{}%
+\contentsline {section}{\numberline {VIII.1}Inversión Inicial y Estructura Financiera}{32}{}%
+\contentsline {section}{\numberline {VIII.2}Recurso Humano}{33}{}%
+\contentsline {section}{\numberline {VIII.3}Insumos del Proyecto}{34}{}%
+\contentsline {section}{\numberline {VIII.4}Maquinaria y Equipos Técnicos}{34}{}%
+\contentsline {section}{\numberline {VIII.5}Costos de Producción}{34}{}%
+\contentsline {subsubsection}{Costos Fijos}{35}{}%
+\contentsline {subsubsection}{Costos Variables}{35}{}%
+\contentsline {section}{\numberline {VIII.6}Estado de Pérdidas y Ganancias Proyectado}{35}{}%
+\contentsline {section}{\numberline {VIII.7}Crédito y Amortización}{36}{}%
+\contentsline {section}{\numberline {VIII.8}Proyección de Flujo Neto}{37}{}%
+\contentsline {section}{\numberline {VIII.9}Tasa Interna de Retorno (TIR)}{37}{}%

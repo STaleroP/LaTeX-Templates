@@ -1,0 +1,20 @@
+\frametitle{Otros comandos adicionales}
+
+  Proporcionamos otros dos comandos adicionales:
+  \begin{description}
+    \item[\texttt{pdfnewline}] Puedes usar \texttt{\textbackslash pdfnewline} para evitar las advertencias molestas relacionadas con \texttt{hyperref} al usar saltos de línea en el título del documento, autor, etc. Por ejemplo, en esta presentación, el autor se define como:
+      \begin{verbatim}
+\author[Sebastian Manrique]{
+  Juan Sebastian Manrique Moreno
+  \pdfnewline
+  \texttt{jsmanriquem@udistrital.edu.co}
+}
+      \end{verbatim}
+    \item[\texttt{marker}] Puedes usar \texttt{\textbackslash marker} para resaltar texto. El color predeterminado es el \marker{amarillo de la facultad}, pero también puedes \marker[dorado]{usar otro color}. Por ejemplo:
+      \begin{verbatim}
+\marker{Color predeterminado}
+\marker[dorado]{Color personalizado}
+      \end{verbatim}
+    \item[\texttt{framefill}] Puedes usar \texttt{\textbackslash framefill} para colocar el texto en la parte inferior de una diapositiva llenando todo el espacio vertical.
+  \end{description}
+

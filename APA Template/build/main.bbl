@@ -1,0 +1,25 @@
+\begin{thebibliography}{}
+
+\bibitem [\protect \citeauthoryear {%
+Stewart%
+}{%
+Stewart%
+}{%
+{\protect \APACyear {2012}}%
+}]{%
+stewart12}
+\APACinsertmetastar {%
+stewart12}%
+\begin{APACrefauthors}%
+Stewart, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2012}.
+\newblock
+\APACrefbtitle {Calculus : early transcendentals} {Calculus : early transcendentals}.
+\newblock
+\APACaddressPublisher{Belmont, Cal.}{Brooks/Cole, Cengage Learning}.
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}

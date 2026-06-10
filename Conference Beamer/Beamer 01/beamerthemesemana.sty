@@ -1,0 +1,79 @@
+\mode<presentation>
+
+% Paquetes requeridos
+\RequirePackage{xcolor}	% Manejo de colores
+\RequirePackage{tikz}	% Manejo de gráficos 
+\RequirePackage{soul} 	% Subrayar texto
+\RequirePackage{lmodern}   % La letra bonita de LaTeX
+\RequirePackage[absolute,overlay]{textpos}   % Posicionado de texto
+
+% Configuraciones
+\useinnertheme{semana}
+\useoutertheme{semana}
+\usecolortheme{semana}
+\usefonttheme{semana}
+
+% Eliminar los botones de navegación
+\setbeamertemplate{navigation symbols}{}
+% Hacer los bloques cuadrados
+\setbeamertemplate{blocks}[rounded=false]
+
+% Table of contents (outline) styling
+\setbeamertemplate{section in toc}[ball numbered]
+\setbeamertemplate{subsection in toc}[subsections numbered]
+
+% Color de los programas
+\newcommand{\colorprograma}{facultad}
+\newcommand{\programa}[1]{\global\def\colorprograma{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%										%%%%%
+%%%%%			~BONUS COMMANDS~			%%%%%
+%%%%%										%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% See the provided main.tex template for a tutorial
+% on how to use \framecard and \framepic.
+
+%%%%%										%%%%%
+%%%%%	~Frame with huge centered text~		%%%%%
+%%%%%										%%%%%
+\newcommand{\framecard}[2][facultad]{
+  \begin{frame}[plain]
+    \tikz[remember picture,overlay] \fill[#1] (current page.north west) rectangle (current page.south east);
+    \vfill
+    \begin{center}
+      \color{black}\Huge\textbf{#2}
+    \end{center}
+    \vfill
+  \end{frame}
+}
+
+%%%%%										%%%%%
+%%%%%	~Frame with background image~		%%%%%
+%%%%%										%%%%%
+\newcommand{\framepic}[3][1]{
+  \begin{frame}[plain]
+    \tikz[remember picture,overlay] \node[opacity=#1] at (current page.center) {
+      \includegraphics[height=\paperheight,keepaspectratio]{#2}
+    };
+    \centering
+    \huge{#3}
+    \vfill
+  \end{frame}
+}
+
+%%%%%										%%%%%
+%%%%%	~Marker for text highlighting ~		%%%%%
+%%%%%										%%%%%
+
+% beamer/soul compatibility fix
+\makeatletter
+\newcommand\SoulColor{%
+  \let\set@color\beamerorig@set@color
+  \let\reset@color\beamerorig@reset@color}
+\makeatother
+
+\newcommand{\marker}[2][facultad]{{\SoulColor\sethlcolor{#1}\hl{#2}}}
+
+\mode<all>

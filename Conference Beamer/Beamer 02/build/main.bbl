@@ -1,0 +1,532 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{Aggarwal2023}{book}{}
+      \name{author}{1}{}{%
+        {{hash=86d11a07b1bfeac58dc68f7a419b3039}{%
+           family={Aggarwal},
+           familyi={A\bibinitperiod},
+           given={Charu\bibnamedelima C.},
+           giveni={C\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing AG}%
+      }
+      \strng{namehash}{86d11a07b1bfeac58dc68f7a419b3039}
+      \strng{fullhash}{86d11a07b1bfeac58dc68f7a419b3039}
+      \strng{bibnamehash}{86d11a07b1bfeac58dc68f7a419b3039}
+      \strng{authorbibnamehash}{86d11a07b1bfeac58dc68f7a419b3039}
+      \strng{authornamehash}{86d11a07b1bfeac58dc68f7a419b3039}
+      \strng{authorfullhash}{86d11a07b1bfeac58dc68f7a419b3039}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Second Edition}
+      \field{isbn}{9783031296413}
+      \field{pagetotal}{529}
+      \field{subtitle}{A textbook}
+      \field{title}{Neural networks and deep learning}
+      \field{year}{2023}
+      \true{nocite}
+      \verb{file}
+      \verb :Redes neuronales/Book - Aggarwal2023 - Neural networks deep.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Bagley1983}{article}{}
+      \name{author}{2}{}{%
+        {{hash=089076886c64c070decfef0fb2ca885e}{%
+           family={Bagley},
+           familyi={B\bibinitperiod},
+           given={R.\bibnamedelimi L.},
+           giveni={R\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=511124708a275d292a9de4657c11e5dc}{%
+           family={Torvik},
+           familyi={T\bibinitperiod},
+           given={P.\bibnamedelimi J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Society of Rheology}%
+      }
+      \strng{namehash}{35eea2cea3a8c8154c84ad72242e9816}
+      \strng{fullhash}{35eea2cea3a8c8154c84ad72242e9816}
+      \strng{bibnamehash}{35eea2cea3a8c8154c84ad72242e9816}
+      \strng{authorbibnamehash}{35eea2cea3a8c8154c84ad72242e9816}
+      \strng{authornamehash}{35eea2cea3a8c8154c84ad72242e9816}
+      \strng{authorfullhash}{35eea2cea3a8c8154c84ad72242e9816}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1520-8516}
+      \field{journaltitle}{Journal of Rheology}
+      \field{month}{6}
+      \field{number}{3}
+      \field{title}{A Theoretical Basis for the Application of Fractional Calculus to Viscoelasticity}
+      \field{volume}{27}
+      \field{year}{1983}
+      \true{nocite}
+      \field{pages}{201\bibrangedash 210}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1122/1.549724
+      \endverb
+      \verb{file}
+      \verb :Cálculo fraccionario/Article - Bagley1983 - Theoretical Basis Application.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Chihara2011}{book}{}
+      \name{author}{1}{}{%
+        {{hash=16ac80349d2cef416f3d66bea3e3fcc4}{%
+           family={Chihara},
+           familyi={C\bibinitperiod},
+           given={Theodore\bibnamedelima S.},
+           giveni={T\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Dover Publications, Incorporated}%
+      }
+      \strng{namehash}{16ac80349d2cef416f3d66bea3e3fcc4}
+      \strng{fullhash}{16ac80349d2cef416f3d66bea3e3fcc4}
+      \strng{bibnamehash}{16ac80349d2cef416f3d66bea3e3fcc4}
+      \strng{authorbibnamehash}{16ac80349d2cef416f3d66bea3e3fcc4}
+      \strng{authornamehash}{16ac80349d2cef416f3d66bea3e3fcc4}
+      \strng{authorfullhash}{16ac80349d2cef416f3d66bea3e3fcc4}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780486141411}
+      \field{title}{Introduction to Orthogonal Polynomials}
+      \field{year}{2011}
+      \true{nocite}
+      \verb{file}
+      \verb :Fundamentos/Book - Chihara2011 - Introduction Orthogonal Polynomials.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Nocedal2006}{book}{}
+      \name{author}{1}{}{%
+        {{hash=88a342d927bf795b0d92af8a5613da31}{%
+           family={Nocedal},
+           familyi={N\bibinitperiod},
+           given={Jorge},
+           giveni={J\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=c49efb16d3fa7eef002cc3620d42ab8a}{%
+           family={Wright},
+           familyi={W\bibinitperiod},
+           given={Stephen\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York, NY}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{88a342d927bf795b0d92af8a5613da31}
+      \strng{fullhash}{88a342d927bf795b0d92af8a5613da31}
+      \strng{bibnamehash}{88a342d927bf795b0d92af8a5613da31}
+      \strng{authorbibnamehash}{88a342d927bf795b0d92af8a5613da31}
+      \strng{authornamehash}{88a342d927bf795b0d92af8a5613da31}
+      \strng{authorfullhash}{88a342d927bf795b0d92af8a5613da31}
+      \strng{editorbibnamehash}{c49efb16d3fa7eef002cc3620d42ab8a}
+      \strng{editornamehash}{c49efb16d3fa7eef002cc3620d42ab8a}
+      \strng{editorfullhash}{c49efb16d3fa7eef002cc3620d42ab8a}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Second edition}
+      \field{isbn}{9780387400655}
+      \field{pagetotal}{1664}
+      \field{series}{Springer series in operations research and financial engineering}
+      \field{title}{Numerical optimization}
+      \field{year}{2006}
+      \true{nocite}
+      \verb{file}
+      \verb :Redes neuronales/Book - Nocedal2006 - Numerical optimization.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Podlubny1999}{book}{}
+      \name{author}{1}{}{%
+        {{hash=321a40a9f440032a1894de39786f4a13}{%
+           family={Podlubny},
+           familyi={P\bibinitperiod},
+           given={Igor},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {San Diego}%
+      }
+      \list{publisher}{1}{%
+        {Academic Press}%
+      }
+      \strng{namehash}{321a40a9f440032a1894de39786f4a13}
+      \strng{fullhash}{321a40a9f440032a1894de39786f4a13}
+      \strng{bibnamehash}{321a40a9f440032a1894de39786f4a13}
+      \strng{authorbibnamehash}{321a40a9f440032a1894de39786f4a13}
+      \strng{authornamehash}{321a40a9f440032a1894de39786f4a13}
+      \strng{authorfullhash}{321a40a9f440032a1894de39786f4a13}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780080531984}
+      \field{note}{Includes bibliographical references (p. 313-335) and index.}
+      \field{number}{v. 198}
+      \field{pagetotal}{340}
+      \field{series}{Mathematics in science and engineering}
+      \field{subtitle}{An introduction to fractional derivatives, fractional differential equations, to methods of their solution and some of their applications}
+      \field{title}{Fractional differential equations}
+      \field{year}{1999}
+      \true{nocite}
+      \verb{file}
+      \verb :Cálculo fraccionario/Book - Podlubny1999 - Fractional differential equations.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Torvik1984}{article}{}
+      \name{author}{2}{}{%
+        {{hash=511124708a275d292a9de4657c11e5dc}{%
+           family={Torvik},
+           familyi={T\bibinitperiod},
+           given={P.\bibnamedelimi J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=089076886c64c070decfef0fb2ca885e}{%
+           family={Bagley},
+           familyi={B\bibinitperiod},
+           given={R.\bibnamedelimi L.},
+           giveni={R\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {ASME International}%
+      }
+      \strng{namehash}{23cd50f9e4d10f181bf571a218c2865f}
+      \strng{fullhash}{23cd50f9e4d10f181bf571a218c2865f}
+      \strng{bibnamehash}{23cd50f9e4d10f181bf571a218c2865f}
+      \strng{authorbibnamehash}{23cd50f9e4d10f181bf571a218c2865f}
+      \strng{authornamehash}{23cd50f9e4d10f181bf571a218c2865f}
+      \strng{authorfullhash}{23cd50f9e4d10f181bf571a218c2865f}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1528-9036}
+      \field{journaltitle}{Journal of Applied Mechanics}
+      \field{month}{6}
+      \field{number}{2}
+      \field{title}{On the Appearance of the Fractional Derivative in the Behavior of Real Materials}
+      \field{volume}{51}
+      \field{year}{1984}
+      \true{nocite}
+      \field{pages}{294\bibrangedash 298}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1115/1.3167615
+      \endverb
+      \verb{file}
+      \verb :Bagley-Torvik/Article - Torvik1984 - Appearance Fractional Derivative.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Verma2020}{article}{}
+      \name{author}{2}{}{%
+        {{hash=33bb0057ddc8baba7d79aac8a0f6f226}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Akanksha},
+           giveni={A\bibinitperiod}}}%
+        {{hash=939a07ef95f263a77489acec648a3070}{%
+           family={Kumar},
+           familyi={K\bibinitperiod},
+           given={Manoj},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media LLC}%
+      }
+      \strng{namehash}{8825d49026a93b7017d4bbda0539f8fe}
+      \strng{fullhash}{8825d49026a93b7017d4bbda0539f8fe}
+      \strng{bibnamehash}{8825d49026a93b7017d4bbda0539f8fe}
+      \strng{authorbibnamehash}{8825d49026a93b7017d4bbda0539f8fe}
+      \strng{authornamehash}{8825d49026a93b7017d4bbda0539f8fe}
+      \strng{authorfullhash}{8825d49026a93b7017d4bbda0539f8fe}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1864-5917}
+      \field{journaltitle}{Evolutionary Intelligence}
+      \field{month}{9}
+      \field{number}{4}
+      \field{title}{Numerical solution of Bagley–Torvik equations using Legendre artificial neural network method}
+      \field{volume}{14}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{2027\bibrangedash 2037}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1007/s12065-020-00481-x
+      \endverb
+      \verb{file}
+      \verb :ONN/Article - Verma2020 - Numerical solution Bagley–Torvik.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Vinodbhai2023}{article}{}
+      \name{author}{2}{}{%
+        {{hash=5f3015c861efe026fc30a39fb338bb7f}{%
+           family={Vinodbhai},
+           familyi={V\bibinitperiod},
+           given={Chavda\bibnamedelima Divyesh},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=901cbe69c7510b7ec48778f3f03c98b6}{%
+           family={Dubey},
+           familyi={D\bibinitperiod},
+           given={Shruti},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media LLC}%
+      }
+      \strng{namehash}{eac0ca3eb5d3e2a70248613c8ed7a10b}
+      \strng{fullhash}{eac0ca3eb5d3e2a70248613c8ed7a10b}
+      \strng{bibnamehash}{eac0ca3eb5d3e2a70248613c8ed7a10b}
+      \strng{authorbibnamehash}{eac0ca3eb5d3e2a70248613c8ed7a10b}
+      \strng{authornamehash}{eac0ca3eb5d3e2a70248613c8ed7a10b}
+      \strng{authorfullhash}{eac0ca3eb5d3e2a70248613c8ed7a10b}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2045-2322}
+      \field{journaltitle}{Scientific Reports}
+      \field{month}{2}
+      \field{number}{1}
+      \field{title}{Numerical solution of neutral delay differential equations using orthogonal neural network}
+      \field{volume}{13}
+      \field{year}{2023}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1038/s41598-023-30127-8
+      \endverb
+      \verb{file}
+      \verb :Redes neuronales/Article - Vinodbhai2023 - Numerical solution neutral.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Wang2021}{article}{}
+      \name{author}{4}{}{%
+        {{hash=c33641e67eeaefc87b7821dc9b51ff90}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jian},
+           giveni={J\bibinitperiod}}}%
+        {{hash=27db1337fa63952f24fedca38d466d52}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Siyuan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=6a48d29b4ba1a93ae8fe79d747ad1a0b}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shui-Hua},
+           giveni={S\bibinithyphendelim H\bibinitperiod}}}%
+        {{hash=68f321547d2803d19c0497952e160c63}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Yu-Dong},
+           giveni={Y\bibinithyphendelim D\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media LLC}%
+      }
+      \strng{namehash}{06720b944b4875e888488a2701545c5c}
+      \strng{fullhash}{58b99d099bd70e25fc430e0529783ed0}
+      \strng{bibnamehash}{58b99d099bd70e25fc430e0529783ed0}
+      \strng{authorbibnamehash}{58b99d099bd70e25fc430e0529783ed0}
+      \strng{authornamehash}{06720b944b4875e888488a2701545c5c}
+      \strng{authorfullhash}{58b99d099bd70e25fc430e0529783ed0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1573-7721}
+      \field{journaltitle}{Multimedia Tools and Applications}
+      \field{month}{5}
+      \field{number}{29}
+      \field{title}{A review on extreme learning machine}
+      \field{volume}{81}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{41611\bibrangedash 41660}
+      \range{pages}{50}
+      \verb{doi}
+      \verb 10.1007/s11042-021-11007-7
+      \endverb
+      \verb{file}
+      \verb :Redes neuronales/Article - Wang2021 - review extreme learning.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Xue2024}{book}{}
+      \name{author}{1}{}{%
+        {{hash=d173337a7940bd002ef13e3a235da46f}{%
+           family={Xue},
+           familyi={X\bibinitperiod},
+           given={Dingyü.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=aae746328c8ba1574a36be2c133659f2}{%
+           family={Bai},
+           familyi={B\bibinitperiod},
+           given={Lu},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Singapore}%
+      }
+      \list{publisher}{1}{%
+        {Imprint: Springer}%
+      }
+      \strng{namehash}{d173337a7940bd002ef13e3a235da46f}
+      \strng{fullhash}{d173337a7940bd002ef13e3a235da46f}
+      \strng{bibnamehash}{d173337a7940bd002ef13e3a235da46f}
+      \strng{authorbibnamehash}{d173337a7940bd002ef13e3a235da46f}
+      \strng{authornamehash}{d173337a7940bd002ef13e3a235da46f}
+      \strng{authorfullhash}{d173337a7940bd002ef13e3a235da46f}
+      \strng{editorbibnamehash}{aae746328c8ba1574a36be2c133659f2}
+      \strng{editornamehash}{aae746328c8ba1574a36be2c133659f2}
+      \strng{editorfullhash}{aae746328c8ba1574a36be2c133659f2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{1st ed. 2024.}
+      \field{isbn}{9789819920709}
+      \field{pagetotal}{1409169164}
+      \field{subtitle}{High-Precision Algorithms and Numerical Implementations}
+      \field{title}{Fractional Calculus}
+      \field{year}{2024}
+      \true{nocite}
+      \verb{file}
+      \verb :Cálculo fraccionario/Book - Xue2024 - Fractional Calculus.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Yang1996}{article}{}
+      \name{author}{2}{}{%
+        {{hash=969e201a575ffc1befd3389035833945}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Shiow-Shung},
+           giveni={S\bibinithyphendelim S\bibinitperiod}}}%
+        {{hash=95ab744ccb4a8b1c27ca65321d9b6e8f}{%
+           family={Tseng},
+           familyi={T\bibinitperiod},
+           given={Ching-Shiow},
+           giveni={C\bibinithyphendelim S\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Institute of Electrical}%
+        {Electronics Engineers (IEEE)}%
+      }
+      \strng{namehash}{8b74ee8d23b5096a582c45015bbfea3c}
+      \strng{fullhash}{8b74ee8d23b5096a582c45015bbfea3c}
+      \strng{bibnamehash}{8b74ee8d23b5096a582c45015bbfea3c}
+      \strng{authorbibnamehash}{8b74ee8d23b5096a582c45015bbfea3c}
+      \strng{authornamehash}{8b74ee8d23b5096a582c45015bbfea3c}
+      \strng{authorfullhash}{8b74ee8d23b5096a582c45015bbfea3c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1083-4419}
+      \field{journaltitle}{IEEE Transactions on Systems, Man and Cybernetics, Part B (Cybernetics)}
+      \field{number}{5}
+      \field{title}{An orthogonal neural network for function approximation}
+      \field{volume}{26}
+      \field{year}{1996}
+      \true{nocite}
+      \field{pages}{779\bibrangedash 785}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/3477.537319
+      \endverb
+      \verb{file}
+      \verb :ONN/Article - Yang1996 - orthogonal neural network.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Yang2018}{article}{}
+      \name{author}{3}{}{%
+        {{hash=0c85127c9bc17ffe10eaf14dd8a7c1e6}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Yunlei},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=60867dcf398a7e71d6948109970bfa29}{%
+           family={Hou},
+           familyi={H\bibinitperiod},
+           given={Muzhou},
+           giveni={M\bibinitperiod}}}%
+        {{hash=5bae691609d9e0be885337c5a9dafcd0}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={Jianshu},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media LLC}%
+      }
+      \strng{namehash}{2e94a4b515ba2217d36d25686ac348b6}
+      \strng{fullhash}{2e94a4b515ba2217d36d25686ac348b6}
+      \strng{bibnamehash}{2e94a4b515ba2217d36d25686ac348b6}
+      \strng{authorbibnamehash}{2e94a4b515ba2217d36d25686ac348b6}
+      \strng{authornamehash}{2e94a4b515ba2217d36d25686ac348b6}
+      \strng{authorfullhash}{2e94a4b515ba2217d36d25686ac348b6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1687-1847}
+      \field{journaltitle}{Advances in Difference Equations}
+      \field{month}{12}
+      \field{number}{1}
+      \field{title}{A novel improved extreme learning machine algorithm in solving ordinary differential equations by Legendre neural network methods}
+      \field{volume}{2018}
+      \field{year}{2018}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1186/s13662-018-1927-x
+      \endverb
+      \verb{file}
+      \verb :Redes neuronales/Article - Yang2018 - novel improved extreme.pdf:PDF
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

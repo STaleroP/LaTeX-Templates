@@ -1,0 +1,67 @@
+% ============================
+% Tema y configuración base
+% ============================
+
+\usetheme{Warsaw}
+
+% ============================
+% Definición de colores
+% ============================
+
+\definecolor{crema1}{RGB}{210, 200, 180}   % Más oscuro (para íconos)
+\definecolor{crema2}{RGB}{225, 218, 198}   % Intermedio
+\definecolor{crema3}{RGB}{240, 235, 220}   % Más claro (fondo, relleno)
+\definecolor{vino1}{RGB}{80, 10, 20}       % Más oscuro (textos intensos)
+\definecolor{vino2}{RGB}{120, 30, 40}      % Intermedio (elementos UI)
+\definecolor{vino3}{RGB}{160, 50, 60}      % Más claro (decorativo)
+
+
+% ============================
+% Definición de comandos
+% ============================
+
+\def\email#1{{\tt#1}}
+\def\fnmsep{\unskip$^,$}
+\def\inst#1{\unskip$^{#1}$}
+\def\orcidID#1{\unskip$^{[#1]}$}
+
+\newcommand{\imageref}[1]{%
+  \vfill
+  \tiny Fuente: #1%
+}
+
+% ============================
+% Configuración visual Beamer
+% ============================
+
+\captionsetup[figure]{labelfont={color=vino1, scriptsize}}
+
+\setbeamercolor{block title}{bg=crema2, fg=vino1}
+\setbeamercolor{footline}{bg=crema2}
+\setbeamercolor{frametitle}{bg=crema3, fg=vino1}
+\setbeamercolor{item projected}{fg=black}
+\setbeamercolor{section in head/foot}{fg=white, bg=vino2}
+\setbeamercolor{section in toc}{fg=vino1}
+\setbeamercolor{structure}{fg=crema1}
+\setbeamercolor{subsection in head/foot}{fg=vino2}
+\setbeamercolor{subsection in toc}{fg=vino2}
+\setbeamercolor{title}{bg=crema3, fg=vino1}
+
+% ============================
+% Plantillas Beamer
+% ============================
+
+\setbeamertemplate{background}{
+  \includegraphics[scale=0.45]{shields/shield-bg.pdf}
+}
+\setbeamertemplate{bibliography item}[text]
+\setbeamertemplate{blocks}[rounded][shadow]
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{section in toc}[ball unnumbered]
+\setbeamertemplate{subsection in toc}[ball unnumbered]
+
+% ============================
+% Fuentes y tamaños
+% ============================
+
+\setbeamerfont{frametitle}{size=\large}

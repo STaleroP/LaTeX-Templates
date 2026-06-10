@@ -1,0 +1,71 @@
+% ============================
+% Tema y configuración base
+% ============================
+
+\usetheme{Berlin}
+
+% ============================
+% Definición de colores
+% ============================
+
+\definecolor{fondo1}{RGB}{149, 213, 178}  % Light mint
+\definecolor{fondo2}{RGB}{183, 228, 199}  % Lighter mint
+\definecolor{fondo3}{RGB}{216, 243, 220}  % Even lighter mint
+\definecolor{pri1}{RGB}{8, 28, 21}        % Dark green
+\definecolor{pri2}{RGB}{27, 67, 50}       % Medium dark green
+\definecolor{pri3}{RGB}{45, 106, 79}      % Less dark green
+
+% ============================
+% Definición de comandos
+% ============================
+
+\def\email#1{{\tt#1}}
+\def\fnmsep{\unskip$^,$}
+\def\inst#1{\unskip$^{#1}$}
+\def\orcidID#1{\unskip$^{[#1]}$}
+
+\newcommand{\imageref}[1]{%
+  \vfill
+  \tiny Fuente: #1%
+}
+
+% ============================
+% Configuración visual Beamer
+% ============================
+
+\setbeamercolor{block title}{bg=fondo2, fg=pri1}
+\setbeamercolor*{block title example}{use={normal text,example text}, bg=fondo1, fg=pri1}
+\setbeamercolor{fine separation line}{}
+\setbeamercolor{item projected}{fg=white}
+\setbeamercolor{palette primary}{use=structure, fg=pri1, bg=fondo3}
+\setbeamercolor{palette quaternary}{fg=pri1, bg=fondo2}
+\setbeamercolor{palette secondary}{use=structure, fg=pri1, bg=fondo2}
+\setbeamercolor{palette sidebar primary}{use=normal text, fg=normal text.fg}
+\setbeamercolor{palette sidebar quaternary}{fg=pri2}
+\setbeamercolor{palette sidebar secondary}{use=structure, fg=structure.fg}
+\setbeamercolor{palette sidebar tertiary}{use=normal text, fg=normal text.fg}
+\setbeamercolor{palette tertiary}{use=structure, fg=pri1, bg=fondo1}
+\setbeamercolor{section in head/foot}{fg=white, bg=pri2}
+\setbeamercolor{sidebar}{bg=fondo2, fg=pri1}
+\setbeamercolor{structure}{fg=pri2}
+\setbeamercolor{subsection in head/foot}{fg=pri2}
+\setbeamercolor{titlelike}{parent=palette primary}
+
+% ============================
+% Plantillas Beamer
+% ============================
+
+\setbeamertemplate{background}{
+  \includegraphics[scale=0.45]{shields/shield-bg.pdf}
+}
+\setbeamertemplate{bibliography item}[text]
+\setbeamertemplate{blocks}[rounded][shadow]
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{section in toc}[ball unnumbered]
+\setbeamertemplate{subsection in toc}[ball unnumbered]
+
+% ============================
+% Fuentes y tamaños
+% ============================
+
+\setbeamerfont{frametitle}{size=\large}

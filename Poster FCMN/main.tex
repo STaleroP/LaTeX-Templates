@@ -1,0 +1,121 @@
+\documentclass{poster}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{enumitem}
+\usepackage[scr]{rsfso}
+
+\numero{PF-01}
+\titulo{Deducción Analítica de la Ecuación Diferencial Fraccionaria de Bagley-Torvik}
+\autores{Manrique Moreno, J. S.}
+\vinculacion{Universidad Distrital Francisco José de Caldas}
+\correos{jsmanriquem@udistrital.edu.co}
+
+\begin{document}
+\begin{resumen}
+El cálculo fraccionario extiende las derivadas a órdenes no enteros, dónde una de sus aplicaciones está en los sistemas con propiedades viscoelásticas. En este trabajo, se deduce analíticamente la ecuación de Bagley-Torvik a partir de la relación de estrés cortante de un fluido newtoniano, integrando un resorte en una frontera móvil y usando la definición de derivada fraccionaria de Riemann-Liouville junto a la transformada de Laplace, se muestra una extensión de los sistemas masa-resorte-amortiguador.
+\end{resumen}
+
+\begin{poster}
+\section{La derivada de Riemann-Liouville}
+
+Podlubny [1] en su libro define diferentes derivadas fraccionarias, que para este caso, se tomará la definición de la derivada de Riemann-Liouville. Suponga $\alpha > 0$ tal que $n = [\alpha] + 1$ donde $[\alpha]$ es la parte entera de $\alpha$ y una función $f(t)$ que tiene $n$ derivadas continuas dentro del intervalo $[0,T]$, $\forall T > 0$. Así, la derivada fraccionaria de Riemann-Liouville se define [2] \\
+\begin{align}
+    \mathrm{D}^{\alpha}_{t} f(t) = \dfrac{1}{\Gamma\left(n - \alpha\right)} \left(\dfrac{\mathrm{d}}{\mathrm{d}t}\right)^{n} \int_{0}^{t} \dfrac{f(\tau)}{\left(t - \tau\right)^{\alpha + 1 - n}} \, \mathrm{d}\tau, \label{eq:1}
+\end{align}
+
+que para el caso en que $0 < \alpha < 1$, la expresión (\ref{eq:1}) se reduce a [4] \\
+\begin{align}
+    \mathrm{D}^{\alpha}_{t} f(t) = \dfrac{1}{\Gamma\left(1 - \alpha\right)} \dfrac{\mathrm{d}}{\mathrm{d}t} \int_{0}^{t} \dfrac{f(\tau)}{\left(t - \tau\right)^{\alpha}} \, \mathrm{d}\tau. \label{eq:2}
+\end{align}
+
+\section{Un pozo semiinfinito}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.45\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{pozo.pdf}
+        \caption*{\fontsize{28}{34}\selectfont (a) Pozo semiinfinito}
+        \label{fig:sub1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.45\linewidth}
+        \centering
+        \includegraphics[width=0.74\linewidth]{bagleytorvik.pdf}
+        \caption*{\fontsize{28}{34}\selectfont (b) Sistema viscoelástico}
+        \label{fig:sub2}
+    \end{subfigure}
+    \caption{Diagramas para el modelo del sistema. Ilustraciones propias inspiradas en [1, 4]}
+    \label{fig:main}
+\end{figure}
+
+Suponga un pozo semiinfinito que contiene un fluido newtoniano en su interior, con una frontera superior que se mueve en dirección $x$ a una velocidad $v_{p}(t)$ (véase Figura 1a). Para analizar el comportamiento de la velocidad del fluido $v(z,t)$ se usa su ecuación de difusión asociada \\
+\begin{align}
+    \rho \dfrac{\partial v(z,t)}{\partial t} = \mu \dfrac{\partial^{2} v(z,t)}{\partial t^{2}}, \label{eq:4}
+\end{align}
+
+donde $\rho$ es la densidad del fluido y $\mu$ su constante de viscocidad. Usando la transformada de Laplace en ambos miembros y mediante la \textit{regla de Leibniz}, se reducen las dependencias temporales, permitiendo reescribir (\ref{eq:4}) como \\
+\begin{align}
+    \rho \left[s \tilde{v}(z,s) - v(z,0)\right] = \mu \dfrac{\mathrm{d}^{2} \tilde{v}(z,s)}{\mathrm{d}z^{2}}, \label{eq:5}
+\end{align}
+
+que para la condición inicial $v(z,0) = 0$ se obtiene una ecuación diferencial ordinaria de segundo orden. Al obtener su solución se aplican las condiciones en frontera $\lim_{z \to 0} v(z,t) = v_{p}(t)$ y $\lim_{z \to -\infty} v(z,t) = 0$, de esta manera, la forma funcional de la transformada de Laplace de la velocidad es \\
+\begin{align}
+    \tilde{v}(z,s) = \tilde{v}_{p}(s) \mathrm{e}^{\sqrt{\frac{\rho}{\mu}s}z}. \label{eq:6}
+\end{align}
+
+Usando la relación de estrés cortante para un fluido newtoniano $\sigma(z,t)$ que tomando su transformada de Laplace $\tilde{\sigma}(z,s)$, derivando (\ref{eq:6}) \\
+\begin{align}
+    \tilde{\sigma}(z,s) = \sqrt{\mu \rho} \, \dfrac{1}{\sqrt{s}} s \tilde{v}(z,s), \label{eq:7}
+\end{align}
+
+y aplicando la transformada inversa de Laplace en (\ref{eq:7}) recordando que la transformada del producto es la convolución de las transformadas, se obtiene \\
+\begin{align}
+    \sigma(z,t) = \sqrt{\mu \rho} \, \mathscr{L}^{-1} \left\{\dfrac{1}{s^{1/2}}\right\} \ast \mathscr{L}^{-1} \left\{s\tilde{v}(z,s)\right\},
+\end{align}
+
+donde la primera transformada inversa es la transformada de $t^{-1/2}$ usando la generalización del factorial de la función Gamma; y para la segunda, se toma directamente (\ref{eq:6}) siendo la transformada de la derivada temporal, así \\
+\begin{align}
+    \sigma(z,t) = \sqrt{\mu \rho} \left(\dfrac{1}{\Gamma(1/2)} \dfrac{\mathrm{d}}{\mathrm{d}t} \int_{0}^{t} \dfrac{v(z,\tau)}{\left(t - \tau\right)^{1/2}} \, \mathrm{d}\tau \right),
+\end{align}
+
+donde la expresión del paréntesis es acorde con la definición de derivada fraccionaria de Riemann-Liouville (\ref{eq:2}), resultando finalmente \\
+\begin{align}
+    \sigma(z,t) = \sqrt{\mu \rho} \, \mathrm{D}^{1/2}_{t} \left(v(z,t)\right).
+\end{align}
+
+\section{Ecuación diferencial de Bagley-Torvik}
+
+Ahora, al modelo anterior se inserta un resorte acoplado a la frontera (véase Figura 1b). Al estudiar el comportamiento dinámico esta presenta una fricción dada por el estrés cortante $\sigma(0,t)$ del fluido con su área transversal $A$ y una fuerza elástica dada por el resorte. Tomando un forzamiento $f(t)$ sobre la frontera de masa $m$, se obtiene \\
+\begin{align}
+    m \dfrac{\mathrm{d}^{2} x(t)}{\mathrm{d}t^{2}} + 2A \sqrt{\mu \rho} \, \mathrm{D}^{3/2}_{t} \left(x(t)\right) + kx(t) = f(t),
+\end{align}
+
+donde por construcción $v(0,t)$ es la primera derivada de la posición $x(t)$ y $k$ la constante de rigidez del resorte. Se deduce analíticamente la \textbf{ecuación diferencial fraccionaria de Bagley-Torvik} [1, 3, 4].
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{grafica.pdf}
+    \caption{Representación gráfica de la solución de (10) $x(t)$ para $f(t) = 8$ en $0 < t < 1$ y $f(t) = 0$ en otro caso. Gráfica tomada directamente de [2]}
+    \label{fig:enter-label}
+\end{figure}
+
+\fontsize{28}{34}\selectfont
+\subsubsection{Agradecimientos}
+Extiendo un agradecimiento primeramente a Dios, a mí familia y a mis docentes Deccy Trejos y Carlos Peña quiénes me han apoyado y guiado en todo este proceso de descubrir lo que me apasiona. A ustedes, \textit{gracias}.
+
+\fontsize{20}{24}\selectfont
+\subsubsection{Referencias}
+\begin{enumerate}[label={[\arabic*]}]
+    \item Igor Podlubny. (1998). \textit{Fractional differential equations: an introduction to fractional derivatives, fractional differential equations, to methods of their solution and some of their applications} (1st ed., Vol. 198, pp. 1–119, 225–231). ACADEMIC PRESS.
+    \item Mashali-Firouzi, M., \& Maleki, M. (2019). A multiple-step adaptive pseudospectral method for solving multi-order fractional differential equations. \textit{Nonlinear Engineering}, 8(1), 702–718. https://doi.org/10.1515/nleng-2018-0079
+    \item Saha Ray, S., \& Bera, R. K. (2005). Analytical solution of the Bagley Torvik equation by Adomian decomposition method. \textit{Applied Mathematics and Computation}, 168(1), 398–410. https://doi.org/10.1016/j.amc.2004.09.006
+    \item Torvik, P. J., \& Bagley, R. L. (1984). On the Appearance of the Fractional Derivative in the Behavior of Real Materials. \textit{Journal of Applied Mechanics}, 51(2), 294–298. https://doi.org/10.1115/1.3167615
+\end{enumerate}
+\end{poster}
+
+\print
+
+\end{document}

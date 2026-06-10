@@ -1,0 +1,128 @@
+\documentclass[article]{beamer}
+\usefonttheme{serif}
+
+\input{libraries/packages}
+\input{libraries/seed}
+
+\thispagestyle{empty}
+\title{Title}
+\author{Santiago Talero Parra}
+\institute{Subject\\
+    \vspace{0.3cm}
+    Programa Académico de Física\\
+    \vspace{0.3cm}
+    Facultad de Ciencias Matemáticas y Naturales}
+\date{\vfill\scriptsize{\textit{\today}}}
+
+\begin{document}
+\maketitle
+\begin{frame}
+    \frametitle{Tabla de Contenidos}
+    \tableofcontents
+\end{frame}
+
+\section{Section I}
+\begin{frame}
+    \thispagestyle{empty}
+    \centering{\huge \textcolor{vino1}{Section I}}
+\end{frame}
+
+\begin{frame}{Statistical Mechanics}
+    \begin{quote}
+        “This opens a broad perspective, if we do not only think of mechanical objects. Let’s consider applying this method to the statistics of living beings, society, sociology and so forth.”
+    \end{quote}
+    \begin{flushright}
+        (Boltzmann, 2006).
+    \end{flushright}
+\end{frame}
+
+\begin{frame}{Aplicaciones de \textit{MCMs}}
+    Los métodos de Montecarlo, enunciados en breve, tienen una particular aplicación en resolver potenciales de distintas representaciones en coordenadas favoreciendose de los \textit{números pseudoaleatorios}.\vspace{3mm}\\
+    \textcolor{vino3}{\textbf{Métodos de Montecarlo de paso aleatorio:}}
+    \pause\begin{itemize}
+        \item \textcolor{vino3}{Fijo}
+        \item Sin inversión
+        \item Autoevitante
+        \item Flotante
+        \item Flotante de radio fijo
+        \item \textcolor{vino3}{Éxodo}
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Image}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\linewidth]{shields/phisica.pdf}
+        \caption{Test image}
+        \label{fig00}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Conservación}
+\begin{equation*}
+    \frac{d\vec{L}}{dt} = \frac{d\vec{r}}{dt} \times \vec{p} + \vec{r} \times \frac{d\vec{p}}{dt} = \vec{v} \times \vec{p} + \vec{r} \times \vec{F} = \vec{r} \times \vec{F}
+\end{equation*}
+\begin{center}
+    \textbf{En general, si sobre la partícula actuase más de una fuerza:}
+\end{center}
+\begin{equation*}
+    \sum \vec{\tau} = \frac{d\vec{L}}{dt}
+\end{equation*}
+\begin{center}
+    \textbf{Ecuación análoga para las rotaciones de la segunda ley de Newton para las traslaciones}
+\end{center}
+\end{frame}
+
+\begin{frame}{Analogía lineal y rotacional}
+\begin{columns}
+    \begin{column}{0.48\textwidth}
+        \centering
+        \textbf{Traslaciones}
+        \vspace{0.5em}
+        \[
+        \sum \vec{F} = \frac{d\vec{p}}{dt}
+        \]
+        \vspace{0.5em}
+        Una fuerza neta sobre una partícula produce un cambio en el momento lineal de la misma.
+    \end{column}
+    \begin{column}{0.48\textwidth}
+        \centering
+        \textbf{Rotaciones}
+        \vspace{0.5em}
+        \[
+        \sum \vec{\tau} = \frac{d\vec{L}}{dt}
+        \]
+        \vspace{0.5em}
+        Un torque neto sobre una partícula produce un cambio en el momento angular de la misma.
+    \end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}
+Ecuaciones de Maxwell
+\centering{
+\begin{columns}
+    \column{.45\textwidth}
+        \begin{align}
+            \begin{gathered} \nabla \cdot \mathbf{D}=\rho_v \\ \nabla \cdot \mathbf{B}=0 \\ \nabla \times \mathbf{E}=-\frac{\partial \mathbf{B}}{\partial t} \\ \nabla \times \mathbf{H}=\mathbf{J}+\frac{\partial \mathbf{D}}{\partial t} \end{gathered}
+        \end{align}
+    \column{.6\textwidth}
+        \begin{align}
+            \begin{gathered} \oint_S \mathbf{D} \cdot d S=\oint_v \rho_v d v \\ \oint_S \mathbf{B} \cdot d S=0 \\ \oint_L \mathbf{E} \cdot d \boldsymbol{l}=-\int_S \frac{\partial \mathbf{B}}{\partial t} \cdot d S \\ \oint_L \mathbf{H} \cdot d \boldsymbol{l}=\int_S\left(J+\frac{\partial \mathbf{D}}{\partial t}\right) \cdot d S \end{gathered}
+        \end{align}
+\end{columns}}
+\end{frame}
+
+\begin{frame}{Bloque}
+    \begin{block}{Title}
+        Content
+    \end{block}
+\end{frame}
+
+%\section{Referencias}
+%\begin{frame}{Referencias}
+ %   \bibliography{bibliography}
+  %  \tiny\bibliographystyle{ieeetr}
+%\end{frame}
+
+\end{document}

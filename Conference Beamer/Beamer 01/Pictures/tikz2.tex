@@ -1,0 +1,66 @@
+
+
+% Pattern Info
+
+\tikzset{
+    pattern size/.store in=\mcSize,
+    pattern size = 5pt,
+    pattern thickness/.store in=\mcThickness,
+    pattern thickness = 0.3pt,
+    pattern radius/.store in=\mcRadius,
+    pattern radius = 1pt}
+\makeatletter
+\pgfutil@ifundefined{pgf@pattern@name@_abtsct94w}{
+    \pgfdeclarepatternformonly[\mcThickness,\mcSize]{_abtsct94w}
+    {\pgfqpoint{0pt}{0pt}}
+    {\pgfpoint{\mcSize+\mcThickness}{\mcSize+\mcThickness}}
+    {\pgfpoint{\mcSize}{\mcSize}}
+    {
+        \pgfsetcolor{\tikz@pattern@color}
+        \pgfsetlinewidth{\mcThickness}
+        \pgfpathmoveto{\pgfqpoint{0pt}{0pt}}
+        \pgfpathlineto{\pgfpoint{\mcSize+\mcThickness}{\mcSize+\mcThickness}}
+        \pgfusepath{stroke}
+    }}
+\makeatother
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt        
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+    %uncomment if require: \path (0,318); %set diagram left start at 0, and has height of 318
+
+    %Shape: Rectangle [id:dp3706787151298794] 
+    \draw  [draw opacity=0][pattern=_abtsct94w,pattern size=5.9625pt,pattern thickness=0.75pt,pattern radius=0pt, pattern color={rgb, 255:red, 0; green, 0; blue, 0}] (69.23,1) -- (169.2,1) -- (169.2,8.75) -- (69.23,8.75) -- cycle ;
+    %Shape: Rectangle [id:dp7160609239674458] 
+    \draw  [color={rgb, 255:red, 0; green, 0; blue, 0 }  ,draw opacity=1 ][fill={rgb, 255:red, 233; green, 233; blue, 233 }  ,fill opacity=1 ] (1,104.76) -- (240.2,104.76) -- (240.2,294.53) -- (1,294.53) -- cycle ;
+    %Straight Lines [id:da05814062398202058] 
+    \draw [line width=2.25]    (1,104.76) -- (240.2,104.76) ;
+    %Straight Lines [id:da7508242696563991] 
+    \draw    (119.16,229.57) -- (119.16,262.77) ;
+    \draw [shift={(119.16,264.77)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+    %Shape: Rectangle [id:dp27230209642170733] 
+    \draw  [fill={rgb, 255:red, 189; green, 188; blue, 188 }  ,fill opacity=1 ] (109.56,121.21) -- (128.92,121.21) -- (128.92,229.17) -- (109.56,229.17) -- cycle ;
+    %Shape: Spring [id:dp9122051503611027] 
+    \draw   (118.49,20.19) .. controls (123.66,20.94) and (128.82,23.69) .. (128.82,29.19) .. controls (128.82,40.19) and (108.17,40.19) .. (108.17,35.19) .. controls (108.17,30.19) and (128.82,30.19) .. (128.82,41.19) .. controls (128.82,52.19) and (108.17,52.19) .. (108.17,47.19) .. controls (108.17,42.19) and (128.82,42.19) .. (128.82,53.19) .. controls (128.82,64.19) and (108.17,64.19) .. (108.17,59.19) .. controls (108.17,54.19) and (128.82,54.19) .. (128.82,65.19) .. controls (128.82,76.19) and (108.17,76.19) .. (108.17,71.19) .. controls (108.17,66.19) and (128.82,66.19) .. (128.82,77.19) .. controls (128.82,88.19) and (108.17,88.19) .. (108.17,83.19) .. controls (108.17,78.19) and (128.82,78.19) .. (128.82,89.19) .. controls (128.82,94.29) and (124.39,97.02) .. (119.64,97.99) ;
+    %Straight Lines [id:da8291375005826261] 
+    \draw    (119.27,97.45) -- (119.27,120.98) ;
+    %Straight Lines [id:da41554240493313666] 
+    \draw    (118.9,20.78) -- (118.9,9.28) ;
+    %Straight Lines [id:da9442110432231188] 
+    \draw [line width=2.25]    (69.23,8.75) -- (169.23,8.75) ;
+
+    % Text Node
+    \draw (50.37,142.53) node [align=left] {\begin{minipage}[lt]{54.9pt}\setlength\topsep{0pt}
+            \begin{center}
+                Fluido\\newtoniano
+            \end{center}
+
+        \end{minipage}};
+    % Text Node
+    \draw (119.41,179.93) node    {$m$};
+    % Text Node
+    \draw (119.41,278.33) node    {$f( t)$};
+    % Text Node
+    \draw (141.41,53.45) node    {$\kappa $};
+
+
+\end{tikzpicture}

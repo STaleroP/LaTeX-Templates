@@ -1,0 +1,477 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.2.8)  6 MAY 2026 18:20
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"/home/byob/Documents/Templates/Letter Template/main.tex"
+(/home/byob/Documents/Templates/Letter Template/main.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/newlfm/newlfm.cls
+Document Class: newlfm 2009/04/10 v9.4 Letter-Fax-Memo LaTeX Document Class
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+) (/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+) (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)) (/usr/share/texlive/texmf-dist/tex/latex/newlfm/setdim.sty
+Package: setdim 2009/04/10 v9.4 Address macros
+) (/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+\f@nch@headwidth=\skip49
+\f@nch@offset@elh=\skip50
+\f@nch@offset@erh=\skip51
+\f@nch@offset@olh=\skip52
+\f@nch@offset@orh=\skip53
+\f@nch@offset@elf=\skip54
+\f@nch@offset@erf=\skip55
+\f@nch@offset@olf=\skip56
+\f@nch@offset@orf=\skip57
+\f@nch@height=\skip58
+\f@nch@footalignment=\skip59
+\f@nch@widthL=\skip60
+\f@nch@widthC=\skip61
+\f@nch@widthR=\skip62
+\@temptokenb=\toks18
+) (/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+Package: eso-pic 2023/05/03 v3.0c eso-pic (RN)
+\ESO@tempdima=\dimen141
+\ESO@tempdimb=\dimen142
+ (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)) (/usr/share/texlive/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+) (/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpage.sty
+Package: lastpage 2025/01/27 v2.1e lastpage: 2.09 or 2e? (HMM)
+ (/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpage2e.sty
+Package: lastpage2e 2025/01/27 v2.1e Decide which 2e lastpage version to use (HMM)
+ (/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpagemodern.sty
+Package: lastpagemodern 2025-01-27 v2.1e Refers to last page's name (HMM; JPG)
+\c@lastpagecount=\count196
+) 
+)) (/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2023/07/08 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count197
+\calc@Bcount=\count198
+\calc@Adimen=\dimen143
+\calc@Bdimen=\dimen144
+\calc@Askip=\skip63
+\calc@Bskip=\skip64
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count199
+\calc@Cskip=\skip65
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen145
+\Gin@req@width=\dimen146
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/rotating.sty
+Package: rotating 2016/08/11 v2.16d rotated objects in LaTeX
+\c@r@tfl@t=\count266
+\rotFPtop=\skip66
+\rotFPbot=\skip67
+\rot@float@box=\box52
+\rot@mess@toks=\toks19
+)
+\@addr@fr@sk@b=\skip68
+\@addr@fr@sk@a=\skip69
+\@addr@to@sk@b=\skip70
+\@addr@to@sk@a=\skip71
+\@blka@b=\skip72
+\@blka@a=\skip73
+\@blkb@b=\skip74
+\@blkb@a=\skip75
+\@blkc@b=\skip76
+\@blkc@a=\skip77
+\@caption@skip@above=\skip78
+\@caption@skip@below=\skip79
+\@cello@h=\skip80
+\@cello@w=\skip81
+\@cello@d=\skip82
+\@cello@l=\skip83
+\@dt@sk@b=\skip84
+\@dt@sk@a=\skip85
+\@Dth@H@L=\skip86
+\@Dth@H@C=\skip87
+\@Dth@H@R=\skip88
+\@Dth@F@L=\skip89
+\@Dth@F@C=\skip90
+\@Dth@F@R=\skip91
+\@Dth@h@l=\skip92
+\@Dth@h@c=\skip93
+\@Dth@h@r=\skip94
+\@Dth@f@l=\skip95
+\@Dth@f@c=\skip96
+\@Dth@f@r=\skip97
+\@greet@to@sk@b=\skip98
+\@greet@to@sk@a=\skip99
+\@Hgt@Head=\skip100
+\@Hrw=\skip101
+\@hrw=\skip102
+\@extr@hor=\skip103
+\@Frw=\skip104
+\@frw=\skip105
+\@Hgt@Foot=\skip106
+\@Hgt@head=\skip107
+\@Hgt@foot=\skip108
+\@Hgt@H@L=\skip109
+\@Hgt@H@C=\skip110
+\@Hgt@H@R=\skip111
+\@Hgt@F@L=\skip112
+\@Hgt@F@C=\skip113
+\@Hgt@F@R=\skip114
+\@Hgt@h@l=\skip115
+\@Hgt@h@c=\skip116
+\@Hgt@h@r=\skip117
+\@Hgt@f@l=\skip118
+\@Hgt@f@c=\skip119
+\@Hgt@f@r=\skip120
+\@lab@bl=\skip121
+\@lab@pl=\skip122
+\@lab@pw=\skip123
+\@lab@bh=\skip124
+\@lab@bw=\skip125
+\@lab@th=\skip126
+\@lab@lm=\skip127
+\@marg@lt=\skip128
+\@marg@rt=\skip129
+\@marg@tp=\skip130
+\@marg@bt=\skip131
+\@marg@tp@a=\skip132
+\@marg@bt@a=\skip133
+\@marg@bt@b=\skip134
+\@marg@tp@b=\skip135
+\@marg@tp@s=\skip136
+\@marg@lt@r=\skip137
+\@marg@lt@l=\skip138
+\@marg@rt@r=\skip139
+\@marg@rt@l=\skip140
+\@marg@lt@tp@d=\skip141
+\@marg@rt@tp@d=\skip142
+\@Min@Hgt@Head=\skip143
+\@Min@Hgt@head=\skip144
+\@Min@Hgt@Foot=\skip145
+\@Min@Hgt@foot=\skip146
+\@Min@Hgt@Right=\skip147
+\@Min@Hgt@right=\skip148
+\@Min@Hgt@Left=\skip149
+\@Min@Hgt@left=\skip150
+\@Plg=\skip151
+\@Pwd=\skip152
+\@plg=\skip153
+\@pwd=\skip154
+\@post@sig@sp@a=\skip155
+\@post@sig@sp@b=\skip156
+\@pre@memo@sp=\skip157
+\@post@memo@sp=\skip158
+\@sig@sp=\skip159
+\@text@width=\skip160
+\@sig@sk@a=\skip161
+\@sig@sk@b=\skip162
+\@sig@sk@c=\skip163
+\@sig@sk@r=\skip164
+\@cls@sk@a=\skip165
+\@cls@sk@b=\skip166
+\@text@height=\skip167
+\@unpr@tp=\skip168
+\@unpr@bm=\skip169
+\@unpr@rt=\skip170
+\@unpr@lt=\skip171
+\@util=\skip172
+\@utila=\skip173
+\@utilb=\skip174
+\@utilc=\skip175
+\@utild=\skip176
+\@utile=\skip177
+\@utilf=\skip178
+\@utilg=\skip179
+\@utilh=\skip180
+\@utili=\skip181
+\@utilj=\skip182
+\@utilk=\skip183
+\@utill=\skip184
+\@xda=\skip185
+\@xdb=\skip186
+\@xdc=\skip187
+\@xdd=\skip188
+\@xde=\skip189
+\@xdf=\skip190
+\@xdg=\skip191
+\@xdh=\skip192
+\@xdi=\skip193
+\@sig@box@a=\box53
+\b@addr@fr=\box54
+\b@addr@to=\box55
+\@x@c=\box56
+\@x@l=\box57
+\@x@r=\box58
+\fba=\box59
+\adrfr=\box60
+\adrto=\box61
+\@sig@box@b=\box62
+\@sig@box@c=\box63
+\@sig@box@d=\box64
+\@sig@box@e=\box65
+\@sig@box@f=\box66
+\@sig@box@g=\box67
+\@sig@box@h=\box68
+\@sig@box@i=\box69
+\@sig@box@j=\box70
+\@rest@ltr=\box71
+\@resta@ltr=\box72
+\@restb@ltr=\box73
+\@restc@ltr=\box74
+\@restd@ltr=\box75
+\@reste@ltr=\box76
+\c@@c@pos=\count267
+\c@figure=\count268
+\c@table=\count269
+\c@@sig@tot=\count270
+\c@@lab@tot@row=\count271
+\c@@lab@tot@col=\count272
+\c@@lab@cnt@row=\count273
+\c@@lab@cnt@col=\count274
+\@nlfm@addr=\count275
+\@nlfm@util=\count276
+\@nlfm@uta=\count277
+\@nlfm@utb=\count278
+
+All language information must be in newlfm.cls
+(/usr/share/texlive/texmf-dist/tex/latex/base/letter.cls
+Document Class: letter 2024/08/12 v1.3c Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+)
+\longindentation=\dimen147
+\indentedwidth=\dimen148
+\labelcount=\count279
+) (/usr/share/texlive/texmf-dist/tex/latex/newlfm/addrset.sty
+Package: addrset 2009/04/10 v9.4 Address macros
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/afterpage.sty
+Package: afterpage 2023/07/04 v1.08 After-Page Package (DPC)
+\AP@output=\toks20
+\AP@partial=\box77
+\AP@footins=\box78
+) (/usr/share/texlive/texmf-dist/tex/latex/envlab/envlab.sty
+Package: envlab 1997/07/16 v1.2 Envelopes and Labels
+Package envlab Info: Envelopes & Labels package: found makelabels...
+(envlab)             Seems everything is OK. Good luck. on input line 58.
+\@envelopeposition=\count280
+\PSEnvelopeTray=\toks21
+\EnvelopeWidth=\skip194
+\EnvelopeHeight=\skip195
+\EnvelopeTopMargin=\skip196
+\EnvelopeLeftMargin=\skip197
+\LabelWidth=\skip198
+\LabelHeight=\skip199
+\LabelTopMargin=\skip256
+\LabelLeftMargin=\skip257
+\LabelRightMargin=\skip258
+\c@LabelMaxCol=\count281
+\c@LabelMaxRow=\count282
+\FromAddressTopMargin=\skip259
+\FromAddressLeftMargin=\skip260
+\FromAddressHeight=\skip261
+\FromAddressWidth=\skip262
+\ToAddressTopMargin=\skip263
+\ToAddressLeftMargin=\skip264
+\ToAddressWidth=\skip265
+
+Loading configuration file envlab.cfg
+(/usr/share/texlive/texmf-dist/tex/latex/envlab/envlab.cfg
+File: envlab.cfg 1997/07/16 v1.2 Envelopes and Labels
+)
+\c@LabelCountCol=\count283
+\c@LabelCountRow=\count284
+\c@LabelOffsetCol=\count285
+\c@LabelOffsetRow=\count286
+\@numreturnlabels=\count287
+\@zipcode=\toks22
+\@zipcodesum=\count288
+\@barcodewidth=\skip266
+\@barcodeLheight=\skip267
+\@barcodeSheight=\skip268
+\@barcodeskip=\skip269
+\@addr@cap=\toks23
+)
+The default definition for memosec is used. File memosec.tex doesn't exist.
+Press release definitions stored in newlfm.cls
+faxpage definitions stored in newlfm.cls
+letrinfo.tex\ not found. All letter definitions must be in newlfm.cls
+LaTeX Info: Redefining \@texttop on input line 1884.
+\@rep@th=\dimen149
+\@rep@tw=\dimen150
+\@rep@om=\dimen151
+\@rep@em=\dimen152
+\@rep@cs=\dimen153
+\@rep@tm=\dimen154
+\@rep@hh=\dimen155
+\@rep@hs=\dimen156
+\@rep@fs=\dimen157
+) (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2025/02/14 v25.4 The multilingual framework for pdfLaTeX, LuaLaTeX and XeLaTeX
+\babel@savecnt=\count289
+\U@D=\dimen158
+\l@unhyphenated=\language90
+ (/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count290
+ (/usr/share/texlive/texmf-dist/tex/generic/babel-spanish/spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks24
+\es@quotdepth=\count291
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making . an active character on input line 675.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+)) (/usr/share/texlive/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 11.
+) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/charter.sty
+Package: charter 2020/03/25 PSNFSS-v9.3 (P.Dyballa) 
+) (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count292
+)
+\Luiuc=\box79
+LaTeX Font Info:    Trying to load font information for OT1+bch on input line 36.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1bch.fd
+File: ot1bch.fd 2004/10/18 font definitions for OT1/bch.
+) (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count293
+\l__pdf_internal_box=\box80
+) (build/main.aux
+LaTeX Info: Redefining \. on input line 8.
+LaTeX Info: Redefining \% on input line 8.
+)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+ (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count294
+\scratchdimen=\dimen159
+\scratchbox=\box81
+\nofMPsegments=\count295
+\nofMParguments=\count296
+\everyMPshowfont=\toks25
+\MPscratchCnt=\count297
+\MPscratchDim=\dimen160
+\MPnumerator=\count298
+\makeMPintoPDFobject=\count299
+\everyMPtoPDFconversion=\toks26
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+LaTeX Info: Redefining \. on input line 36.
+LaTeX Info: Redefining \% on input line 36.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 37.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 37.
+<sign1.pdf, id=1, 1157.18848pt x 1062.32797pt>
+File: sign1.pdf Graphic file (type pdf)
+<use sign1.pdf>
+Package pdftex.def Info: sign1.pdf  used on input line 37.
+(pdftex.def)             Requested size: 65.04254pt x 59.70068pt.
+
+Underfull \hbox (badness 1748) in paragraph at lines 37--37
+[]\OT1/bch/m/n/10 Santiago Ta-le-ro
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+[]\OT1/bch/m/n/10 C.C.
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 37
+         
+ []
+
+File: sign1.pdf Graphic file (type pdf)
+<use sign1.pdf>
+Package pdftex.def Info: sign1.pdf  used on input line 46.
+(pdftex.def)             Requested size: 211.6313pt x 194.27443pt.
+File: sign1.pdf Graphic file (type pdf)
+<use sign1.pdf>
+Package pdftex.def Info: sign1.pdf  used on input line 46.
+(pdftex.def)             Requested size: 108.73335pt x 99.81993pt.
+
+
+[1
+
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc} <./sign1.pdf>] 
+enddocument/afterlastpage (AED): lastpage setting LastPage.
+(build/main.aux
+LaTeX Info: Redefining \. on input line 8.
+LaTeX Info: Redefining \% on input line 8.
+)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 6404 strings out of 473197
+ 98128 string characters out of 5718606
+ 531663 words of memory out of 5000000
+ 29601 multiletter control sequences out of 15000+600000
+ 563687 words of font info for 42 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 83i,15n,79p,405b,656s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/bitstrea/charter/bchb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/bitstrea/charter/bchr8a.pfb>
+Output written on build/main.pdf (1 page, 40469 bytes).
+PDF statistics:
+ 22 PDF objects out of 1000 (max. 8388607)
+ 13 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 6 words of extra memory for PDF output out of 10000 (max. 10000000)
+

@@ -1,0 +1,312 @@
+% Hola, esta es una plantilla para las ponencias de la II Semana de las Ciencias.
+% No es una plantilla oficial, sin embargo, estás en uso libre de utilizar o no,
+% la cual está especialmente adaptada al estilo de imagen que se ha podido ver de
+% la semana y usa particularmente los colores de la Facultad.
+
+% Plantilla editada de: https://www.overleaf.com/latex/templates/university-of-udine-unofficial-beamer-theme/zndkgxrjsdzt
+
+% Para modificar los colores, diríjase a beamercolorthemesemana.sty
+
+% Si está en Overleaf, debe compilar con TeX Live 2021 (Legacy), se dirige a la
+% parte superior izquierda donde dice "Menu", de ahí en "TeX Live version"
+% selecciona 2021 (Legacy), tal como puede ver en este documento de lectura.
+
+\documentclass[usenames,dvipsnames]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{verbatim}
+\usetheme{semana}
+
+\usepackage{etoolbox}
+\patchcmd{\theorem}{Theorem}{Teorema}{}{}
+\patchcmd{\corollary}{Corollary}{Corolario}{}{}
+\patchcmd{\lemma}{Lemma}{Lema}{}{}
+\patchcmd{\proposition}{Proposition}{Proposición}{}{}
+\patchcmd{\axiom}{Axiom}{Axioma}{}{}
+\patchcmd{\example}{Example}{Ejemplo}{}{}
+\patchcmd{\definition}{Definition}{Definición}{}{}
+
+%%% Algunos comando útiles
+% Crea una nueva línea, amigable con los textos que son links
+\newcommand{\pdfnewline}{\texorpdfstring{\newline}{ }} 
+% Llena la diapositiva para que el texto esté en el fondo
+\newcommand{\framefill}{\vskip0pt plus 1filll}
+
+% Formato de escritura: \title[número y/o código de la charla]{tú título}
+\title[CM-03]{¿Se puede \textit{medio derivar}? \pdfnewline \huge Una introducción al Cálculo Fraccionario}
+% Formato de escritura: \title[fecha corta]{fecha}
+\date[Octubre 2024]{Octubre 7, 2024}
+% Formato de escritura: \title[nombre o nombres cortos]{nombres completos con correos}
+\author[Sebastian Manrique]{
+  Juan Sebastian Manrique Moreno
+  \pdfnewline % Usar este comando en vez de \\ para una nueva línea
+  \texttt{jsmanriquem@udistrital.edu.co}
+}
+% Institución
+\institute{Facultad de Ciencias Matemáticas y Naturales}
+% Programa: indique el nombre del programa así: biologia,fisica,matematicas,quimica
+% sin tildes y todo en minúscula
+\programa{matematicas}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Contenidos}
+  \tableofcontents
+\end{frame}
+
+% Las secciones salen en la tabla de contenidos, al igual que las subsecciones
+
+\section{Colores}
+
+\begin{frame}{Colores}
+
+  Para esta plantilla, hemos definido cuatro colores, siguiendo los colores de los programas de la facultad:
+
+  \begin{itemize}
+    \item \textcolor{white}{\marker[biologia]{\texttt{biologia}}}
+    \item \textcolor{white}{\marker[fisica]{\texttt{fisica}}}
+    \item \textcolor{white}{\marker[matematicas]{\texttt{matematicas}}}
+    \item \textcolor{white}{\marker[quimica]{\texttt{quimica}}}
+  \end{itemize}
+
+  junto al de la \textcolor{black}{\marker[facultad]{\texttt{facultad}}} y un color \textcolor{black}{\marker[dorado]{\texttt{dorado}}}.
+
+  Puedes usar estos colores como desees en tu presentación. Por ejemplo, puedes \textbf{\textcolor{dorado}{colorear el texto en dorado}} escribiendo \texttt{\textbackslash\{dorado\}\{mi texto dorado\}}.
+
+  También redefinimos muchos de los comandos más comunes de \LaTeX{} y Beamer, como \texttt{itemize}, \texttt{block}, etc. Verás ejemplos de estos comandos en las siguientes diapositivas.
+\end{frame}
+
+\section{Bloques}
+
+\begin{frame}
+  \frametitle{Página con título y subtítulo}
+  \framesubtitle{Como se ven los bloques}
+  \begin{block}{Objetivo de la misión}
+    Disparar en el puerto de escape de la Estrella de la Muerte y destruirla antes de que pueda disparar contra la base rebelde.
+  \end{block}
+  \begin{alertblock}{¡Cuidado!}
+    Los cazas TIE pueden perseguirte mientras te acercas al objetivo.
+  \end{alertblock}
+  \begin{exampleblock}{Usa la fuerza, debes}
+    Recuerda tu entrenamiento con Obi-Wan, y usa la Fuerza para hacer el disparo perfecto.
+  \end{exampleblock}
+\end{frame}
+
+\section{Enumerados, listas e ítems descriptivos}
+
+\subsection{Enumerados y listas}
+
+\begin{frame}{Enumerados y listas}
+
+  Este es un ejemplo de \texttt{itemize}.
+  \begin{itemize}
+    \item Hace mucho tiempo, en una galaxia muy, muy lejana...
+  \end{itemize}
+  Y este es un ejemplo de \texttt{enumerate}.
+
+  \begin{enumerate}
+    \item Ve a la Estrella de la Muerte.
+    \item Encuentra el puerto de escape.
+    \item Haz el disparo perfecto.
+    \item Conviértete en un héroe.
+  \end{enumerate}
+\end{frame}
+
+\subsection{Descripción}
+
+\begin{frame}[fragile]
+  \frametitle{Descripción}
+  Este es un ejemplo de \texttt{description}.
+
+  \begin{description}
+    \item<2->[Vader] \emph{Yo soy} tu padre.
+    \item<1->[Luke] No. ¡No! ¡Eso no es verdad! \textbf{¡Es imposible!}
+  \end{description}
+
+  \begin{uncoverenv}<3>
+    \vskip 0.5cm
+    Y ya que estamos aquí, echemos un vistazo a \texttt{verbatim} también, para ver cómo hicimos que los ítems aparezcan en orden arbitrario:
+    \vskip 0.5cm
+    \begin{verbatim}
+\begin{description}
+  \item<2->[Este es el primer ítem] uno
+  \item<1->[Este es el segundo ítem] dos
+\end{description}
+    \end{verbatim}
+  \end{uncoverenv}
+
+\end{frame}
+
+\section{Matemáticas}
+
+\begin{frame}{Matemáticas}
+  Una fórmula se verá así:
+  \begin{center}
+    $x^2 + y^2 = z^2$
+  \end{center}
+
+  También puedes numerar las ecuaciones:
+  \begin{equation}
+    1+1=2
+  \end{equation}
+
+  \begin{equation}
+    1+1=2 \tag{¡etiqueta personalizada!}
+  \end{equation}
+
+  \vskip 0.5cm
+
+  Si deseas usar las fuentes matemáticas predeterminadas de \LaTeX{}, solo ve a \texttt{beamerfontthemesemana.sty} y descomenta la línea que contiene `\texttt{\textbackslash usefonttheme[onlymath]\{serif\}}'.
+
+\end{frame}
+
+\begin{frame}{Teoremas}
+
+  Los bloques usuales \texttt{theorem}, \texttt{corollary}, \texttt{definition}, \texttt{fact}, \texttt{example}, etc., también están disponibles.
+
+  \begin{theorem}
+    Existe un conjunto infinito.
+  \end{theorem}
+  \begin{proof}
+    Esto se deduce del axioma del infinito.
+  \end{proof}
+  \begin{example}[Números Naturales]
+    El conjunto de los números naturales es infinito.
+  \end{example}
+
+\end{frame}
+
+\section{Otros bloques}
+
+\begin{frame}{Otros bloques}
+
+  Aquí mostramos ejemplos de \texttt{abstract}, \texttt{verse}, \texttt{quotation} y \texttt{quote}.
+
+  \vskip 0.5cm
+
+  \begin{abstract}
+    Esto es un resumen.
+  \end{abstract}
+  \begin{verse}
+    Esto es un verso.
+  \end{verse}
+  \begin{quotation}
+    Esto es una cita.
+
+    \raggedleft -Han Solo
+  \end{quotation}
+  \begin{quote}
+    Esto es otra cita.
+
+    \raggedleft -Yoda
+  \end{quote}
+
+\end{frame}
+
+\section{Comandos adicionales}
+
+\begin{frame}[fragile]
+  \frametitle{Framecard}
+  Puedes mostrar una diapositiva con un fondo de color y un texto grande en el centro usando el comando \texttt{\textbackslash framecard}.
+  Por ejemplo, puedes escribir:
+  \begin{verbatim}
+\framecard{TÍTULO DE\\UNA SECCIÓN}
+\end{verbatim}
+
+  Esto mostrará una diapositiva con un fondo naranja y la frase "TÍTULO DE UNA SECCIÓN" en el centro. También puedes usar un color personalizado con \texttt{\textbackslash framecard}:
+  \begin{verbatim}
+\framecard{TÍTULO DE\\UNA SECCIÓN}
+\framecard[fisica]{TÍTULO DE UNA SECCIÓN\\
+CON UN COLOR PERSONALIZADO}
+  \end{verbatim}
+  Puedes ver los resultados de los comandos anteriores en las siguientes diapositivas.
+
+\end{frame}
+
+\framecard{TÍTULO DE\\UNA SECCIÓN}
+\framecard[fisica]{\color{white}TÍTULO DE UNA SECCIÓN CON UN COLOR PERSONALIZADO}
+
+\begin{frame}[fragile]
+  \frametitle{Framepic}
+
+  Puedes mostrar una diapositiva con una imagen de fondo usando el comando \texttt{\textbackslash framepic}. La imagen se \textbf{ajustará verticalmente} para adaptarse a la diapositiva.
+
+  Por ejemplo, puedes escribir:
+  \begin{verbatim}
+\framepic{graphics/darth}{
+	\framefill
+    \textcolor{white}{Luke,\\yo soy tu supervisor}
+    \vskip 0.5cm
+}
+  \end{verbatim}
+
+  Alternativamente, para hacer el fondo 50\% transparente, puedes escribir \texttt{\textbackslash framepic[0.5]\{graphics/darth\}...}
+
+  Puedes ver los resultados de los comandos anteriores en las siguientes diapositivas.
+
+\end{frame}
+
+\framepic{graphics/darth}{
+  \framefill
+  \textcolor{white}{Luke,\\yo soy tu supervisor}
+  \vskip 0.5cm
+}
+
+\framepic[0.5]{graphics/darth}{
+  \vfill
+  \begin{flushright}
+    \textcolor{red}{\textbf{Texto alineado a la derecha con\\fondo semi-transparente}}
+  \end{flushright}
+}
+
+\begin{frame}[t,fragile,allowframebreaks]
+  \frametitle{Otros comandos adicionales}
+
+  Proporcionamos otros dos comandos adicionales:
+  \begin{description}
+    \item[\texttt{pdfnewline}] Puedes usar \texttt{\textbackslash pdfnewline} para evitar las advertencias molestas relacionadas con \texttt{hyperref} al usar saltos de línea en el título del documento, autor, etc. Por ejemplo, en esta presentación, el autor se define como:
+      \begin{verbatim}
+\author[Sebastian Manrique]{
+  Juan Sebastian Manrique Moreno
+  \pdfnewline
+  \texttt{jsmanriquem@udistrital.edu.co}
+}
+      \end{verbatim}
+    \item[\texttt{marker}] Puedes usar \texttt{\textbackslash marker} para resaltar texto. El color predeterminado es el \marker{amarillo de la facultad}, pero también puedes \marker[dorado]{usar otro color}. Por ejemplo:
+      \begin{verbatim}
+\marker{Color predeterminado}
+\marker[dorado]{Color personalizado}
+      \end{verbatim}
+    \item[\texttt{framefill}] Puedes usar \texttt{\textbackslash framefill} para colocar el texto en la parte inferior de una diapositiva llenando todo el espacio vertical.
+  \end{description}
+
+\end{frame}
+
+\begin{frame}{Prueba imagen}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.5\linewidth]{graphics/darth.jpg}
+        \caption{Caption}
+        \label{fig:enter-label}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Prueba teorema, prueba, etc}
+
+\begin{theorem}
+    Esto es un teorema
+\end{theorem}
+    
+\end{frame}
+
+\framepic{graphics/gracias.pdf}{
+  \vfill
+  \vspace{30pt}
+  \Huge ¡Gracias!
+}
+
+\end{document}

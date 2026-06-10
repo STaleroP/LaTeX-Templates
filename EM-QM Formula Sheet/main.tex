@@ -1,0 +1,338 @@
+\documentclass[mono,12pt]{UDarticle}
+
+%-------------------------------------------------------------
+\geometry{top=1cm,bottom=1cm,right=1cm,left=1cm,footskip=5pt}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={EM \& QM Formula Sheet}
+    }
+\setlength{\parskip}{2.5ex}
+\setlength{\columnsep}{15pt}
+%\graphicspath{images/}
+
+% Colors
+\definecolor{headerbg}{RGB}{220,220,220}   % light grey background
+ 
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.25}
+ 
+% Header cell: grey background + bold blue text
+\newcommand{\hdr}[1]{%
+  \cellcolor{headerbg}{\textbf{\scriptsize #1}}%
+}
+\newcommand{\fml}[1]{\footnotesize $#1$}
+%-------------------------------------------------------------
+\subject{Physics}
+\title{Electromagnetism \& Quantum Mechanics: Formula Sheet}
+\author{Santigo Talero Parra}
+\date{2026}
+
+\begin{document}
+\appendtomaketitle{
+\noindent\hrulefill
+}
+\maketitle
+\thispagestyle{empty}
+
+% ===================== ROW 1 =====================
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\hdr{GAUSS' LAW} & \hdr{ELECTRIC POTENTIAL} & \hdr{CAPACITORS} & \hdr{CURRENT \& RESISTANCE} & \hdr{DC CIRCUITS} \\
+\hline
+\makecell[l]{
+  \fml{\Phi_E = \oint \vec{E}\cdot d\vec{A} = \dfrac{Q_{int}}{\varepsilon_0}} \\[6pt]
+  \fml{D = \varepsilon \cdot E} \\[6pt]
+  \fml{\Phi_D = \oint \vec{D}\cdot d\vec{A} = Q_{free}}
+}
+&
+\makecell[l]{
+  \fml{\vec{E} = -\nabla V} \\[4pt]
+  \fml{V(B)-V(A) = -\int_A^B \vec{E}\cdot d\vec{\ell}} \\[4pt]
+  \fml{V = \dfrac{1}{4\pi\varepsilon_0}\dfrac{Q}{r}}
+}
+&
+\makecell[l]{
+  \fml{C = \dfrac{Q}{\Delta V}} \\[4pt]
+  \fml{C_{plates} = \dfrac{\varepsilon A}{d}} \\[4pt]
+  \fml{U = \dfrac{1}{2}CV^2} \\[4pt]
+  \fml{u = \dfrac{1}{2}\varepsilon E^2}
+}
+&
+\makecell[l]{
+  \fml{I = \dfrac{dq}{dt}} \\[4pt]
+  \fml{J = \dfrac{I}{A} = \sigma E} \\[4pt]
+  \fml{R = \rho\dfrac{L}{A}} \\[4pt]
+  \fml{P = I^2R = \dfrac{V^2}{R} = IV}
+}
+&
+\makecell[l]{
+  \small\textbf{Serie:} $R_{eq}=R_1+R_2+\ldots$ \\[2pt]
+  \small\textbf{Parallel:} $\dfrac{1}{R_{eq}}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\ldots$ \\[4pt]
+  \small\textbf{Ohm's Law:} $V=IR$ \\[2pt]
+  \small\textbf{Kirchhoff's Laws:} \\[1pt]
+  \fml{\sum I_{in} = \sum I_{out}} \\[2pt]
+  \fml{\sum \Delta V = 0 \text{ (loop)}}
+}
+\\
+\hline
+\end{tabular}
+}
+ 
+\vspace{1pt}
+ 
+% ===================== ROW 2 =====================
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\hdr{MAGNETIC FIELD} & \hdr{AMPÈRE'S LAW} & \hdr{FORCE BETWEEN CURRENTS} & \hdr{INDUCTANCE} & \hdr{RL, RC, RLC CIRCUITS} \\
+\hline
+\makecell[l]{
+  \small Force: $\vec{F}=q\vec{v}\times\vec{B}$ \\[2pt]
+  \fml{F = |q|\,vB\sin\theta} \\[4pt]
+  \fml{\vec{B}_{wire} = \dfrac{\mu_0 I}{2\pi r}\,\hat{\phi}} \\[4pt]
+  \fml{\vec{B}_{loop} = \dfrac{\mu_0 I}{2R}\,\hat{z}} \\[4pt]
+  \fml{\vec{B}_{sol} = \mu_0 n I\,\hat{z}}
+}
+&
+\makecell[l]{
+  \fml{\oint \vec{B}\cdot d\vec{\ell} = \mu_0 I_{enc}} \\[6pt]
+  \small (general: $\oint \vec{H}\cdot d\vec{\ell} = I_{free}$)
+}
+&
+\makecell[l]{
+  \fml{\dfrac{F}{L} = \dfrac{\mu_0 I_1 I_2}{2\pi d}} \\[6pt]
+  \small (attractive if parallel currents \\
+  flow in the same direction)
+}
+&
+\makecell[l]{
+  \fml{\varepsilon_L = -L\dfrac{dI}{dt}} \\[4pt]
+  \fml{U_B = \dfrac{1}{2}LI^2} \\[4pt]
+  \small Long solenoid: \\[2pt]
+  \fml{L = \mu\dfrac{N^2 A}{\ell}}
+}
+&
+\makecell[l]{
+  \small RL: $I(t)=I_0\!\left(1-e^{-t/\tau_L}\right)$ \\[2pt]
+  \fml{\qquad \quad \tau_L = \dfrac{L}{R}} \\[4pt]
+  \small RC: $Q(t)=Q_0 e^{-t/\tau_R}$ \\[2pt]
+  \fml{\qquad \quad \tau_R = RC} \\[4pt]
+  \small RLC series: \\[1pt]
+  \fml{\dfrac{d^2q}{dt^2}+\dfrac{R}{L}\dfrac{dq}{dt}+\dfrac{1}{LC}q=\dfrac{\varepsilon(t)}{L}}
+}
+\\
+\hline
+\end{tabular}
+}
+
+
+\vspace{1pt}
+ 
+% ===================== ROW 3 =====================
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\hdr{FARADAY'S LAW} & \hdr{MAGNETIC FLUX} & \hdr{MUTUAL INDUCTANCE} & \hdr{AC CIRCUITS (SINUSOIDAL)} & \hdr{IMPEDANCE} \\
+\hline
+\makecell[l]{
+  \fml{\varepsilon = -\dfrac{d\Phi_B}{dt}} \\[6pt]
+  \fml{\varepsilon = -N\dfrac{d\Phi_B}{dt}}
+}
+&
+\makecell[l]{
+  \fml{\Phi_B = \int \vec{B}\cdot d\vec{A}} \\[6pt]
+  \small (uniform field: \\
+  $\Phi_B = BA\cos\theta$)
+}
+&
+\makecell[l]{
+  \fml{\varepsilon_2 = -M\dfrac{dI_1}{dt}} \\[6pt]
+  \fml{M = \dfrac{N_2\Phi_{21}}{I_1}}
+}
+&
+\makecell[l]{
+  \fml{I(t)=I_m\cos(\omega t+\phi_I)} \\[2pt]
+  \fml{V(t)=V_m\cos(\omega t+\phi_V)} \\[2pt]
+  \fml{\omega = 2\pi f} \\[4pt]
+  \fml{V_{rms}=\dfrac{V_m}{\sqrt{2}}\quad I_{rms}=\dfrac{I_m}{\sqrt{2}}}
+}
+&
+\makecell[l]{
+  \fml{Z_R = R} \\[2pt]
+  \fml{Z_L = j\omega L} \\[2pt]
+  \fml{Z_C = \dfrac{1}{j\omega C}} \\[4pt]
+  \fml{Z_{RL} = \sqrt{R^2+(\omega L)^2}} \\[4pt]
+  \fml{Z_{RC} = \sqrt{R^2+\!\left(\dfrac{1}{\omega C}\right)^{\!2}}}
+}
+\\
+\hline
+\end{tabular}
+}
+
+\vspace{1pt}
+ 
+% ===================== ROW 4 =====================
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\hdr{POLARIZATION} & \hdr{REFLECTION \& REFRACTION} & \hdr{THIN LENSES} & \hdr{SPHERICAL MIRRORS} & \hdr{INDEX OF REFRACTION} \\
+\hline
+\makecell[l]{
+  \small Malus: $I = I_0\cos^2\theta$ \\[4pt]
+  \small Crossed polarizers: \\[1pt]
+  \fml{I = I_0\cos^2\theta}
+}
+&
+\makecell[l]{
+  \small Law of reflection: $\theta_i = \theta_r$ \\[4pt]
+  \small Snell's Law: \\[1pt]
+  \fml{n_1\sin\theta_1 = n_2\sin\theta_2}
+}
+&
+\makecell[l]{
+  \fml{\dfrac{1}{f} = \dfrac{1}{d_o}+\dfrac{1}{d_i}} \\[6pt]
+  \fml{m = -\dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}}
+}
+&
+\makecell[l]{
+  \fml{\dfrac{1}{f} = \dfrac{1}{d_o}+\dfrac{1}{d_i}} \\[4pt]
+  \fml{f = \dfrac{R}{2}} \\[4pt]
+  \fml{m = -\dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}}
+}
+&
+\makecell[l]{
+  \fml{n = \dfrac{c}{v} = \sqrt{\varepsilon_r\mu_r}} \\[6pt]
+  \small (non-magnetic: $n\approx\sqrt{\varepsilon_r}$)
+}
+\\
+\hline
+\end{tabular}
+}
+ 
+\vspace{1pt}
+ 
+% ===================== ROW 5 =====================
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\hdr{$1^{st}$ LAW OF THERMODYNAMICS} & \hdr{IDEAL GAS} & \hdr{PROCESSES} & \hdr{ENTROPY} & \hdr{CARNOT CYCLE} \\
+\hline
+\makecell[l]{
+  \fml{\Delta U = Q - W} \\[4pt]
+  \small ($Q > 0$ absorbed by system)
+}
+&
+\makecell[l]{
+  \fml{PV = nRT} \\[2pt]
+  \fml{U = \dfrac{3}{2}nRT} \small (monatomic) \\[4pt]
+  \fml{C_V = \dfrac{3}{2}R \quad C_P = \dfrac{5}{2}R} \\[4pt]
+  \fml{\gamma = \dfrac{C_P}{C_V}}
+}
+&
+\makecell[l]{
+  \small Isothermal: $\Delta U=0,\;PV=\text{const}$ \\[2pt]
+  \small Isobaric: $W=P\Delta V$ \\[2pt]
+  \small Isochoric: $W=0$ \\[2pt]
+  \small Adiabatic: $Q=0,\;PV^\gamma=\text{const}$
+}
+&
+\makecell[l]{
+  \fml{dS = \dfrac{\delta Q_{rev}}{T}} \\[4pt]
+  \fml{\Delta S = nC_V\ln\dfrac{T_2}{T_1}+nR\ln\dfrac{V_2}{V_1}} \\[4pt]
+  \small $2^nd$ Law: $\Delta S_{univ}\geq 0$
+}
+&
+\makecell[l]{
+  \fml{\eta = 1 - \dfrac{T_C}{T_H}} \\[6pt]
+  \small (maximum efficiency)
+}
+\\
+\hline
+\end{tabular}
+}
+
+\vspace{1pt}
+ 
+% ===================== ROW 6 =====================
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\hdr{WAVE EQUATION} & \hdr{PLANE WAVES} & \hdr{SUPERPOSITION} & \hdr{INTERFERENCE} & \hdr{DIFFRACTION \textit{(single slit)}} \\
+\hline
+\makecell[l]{
+  \fml{\nabla^2\psi = \dfrac{1}{v^2}\dfrac{\partial^2\psi}{\partial t^2}} \\[6pt]
+  \small (1D): $\dfrac{\partial^2\psi}{\partial x^2}=\dfrac{1}{v^2}\dfrac{\partial^2\psi}{\partial t^2}$
+}
+&
+\makecell[l]{
+  \fml{\psi(x,t)=A\cos(kx-\omega t+\phi)} \\[4pt]
+  \fml{k=\dfrac{2\pi}{\lambda}\qquad \omega=2\pi f} \\[4pt]
+  \fml{v = f\lambda = \dfrac{\omega}{k}}
+}
+&
+\makecell[l]{
+  \fml{\psi_{result} = \sum_i \psi_i}
+}
+&
+\makecell[l]{
+  \small Condition for maxima: \\[1pt]
+  \fml{\Delta L = m\lambda} \\[4pt]
+  \small Condition for minima: \\[1pt]
+  \fml{\Delta L = \left(m+\dfrac{1}{2}\right)\lambda}
+}
+&
+\makecell[l]{
+  \small minima: $a\sin\theta = m\lambda$ \\[4pt]
+  \small maxima (approx.): \\[1pt]
+  \fml{a\sin\theta = \left(m+\dfrac{1}{2}\right)\lambda}
+}
+\\
+\hline
+\end{tabular}
+}
+ 
+\vspace{1pt}
+ 
+% ===================== ROW 7 =====================
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\hdr{SCHRÖDINGER EQUATION} & \hdr{PARTICLE IN A BOX (1D)} & \hdr{OPERATORS} & \hdr{UNCERTAINTY PRINCIPLE} & \hdr{WAVE-PARTICLE DUALITY} \\
+\hline
+\makecell[l]{
+  \fml{i\hbar\dfrac{\partial\psi}{\partial t} = -\dfrac{\hbar^2}{2m}\nabla^2\psi + V\psi} \\[4pt]
+  \small Time-independent: \\[1pt]
+  \fml{-\dfrac{\hbar^2}{2m}\nabla^2\psi + V\psi = E\psi}
+}
+&
+\makecell[l]{
+  \fml{E_n = \dfrac{n^2\pi^2\hbar^2}{8mL^2}} \\[6pt]
+  \fml{\psi_n(x) = \sqrt{\dfrac{2}{L}}\sin\!\left(\dfrac{n\pi x}{L}\right)} \\[4pt]
+  \fml{n = 1,2,3,\ldots}
+}
+&
+\makecell[l]{
+  \fml{\hat{p} = -i\hbar\nabla} \\[4pt]
+  \fml{\hat{E} = i\hbar\dfrac{\partial}{\partial t}} \\[4pt]
+  \fml{[\hat{x},\hat{p}_x] = i\hbar}
+}
+&
+\makecell[l]{
+  \fml{\Delta x\,\Delta p_x \geq \dfrac{\hbar}{2}} \\[6pt]
+  \fml{\Delta E\,\Delta t \geq \dfrac{\hbar}{2}}
+}
+&
+\makecell[l]{
+  \fml{\lambda_{dB} = \dfrac{h}{p} = \dfrac{h}{mv}} \\[6pt]
+  \fml{E = hf = \hbar\omega \quad p = \hbar k}
+}
+\\
+\hline
+\end{tabular}
+} 
+
+\end{document}

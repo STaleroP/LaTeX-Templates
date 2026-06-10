@@ -1,0 +1,6 @@
+\babel@toc {spanish}{}\relax 
+\beamer@sectionintoc {1}{Las ecuaciones de Maxwell}{3}{0}{1}
+\beamer@sectionintoc {2}{Método de Yee}{7}{0}{2}
+\beamer@sectionintoc {3}{Implementación en CPU y GPU}{11}{0}{3}
+\beamer@sectionintoc {4}{Resultados}{18}{0}{4}
+\beamer@sectionintoc {5}{Conclusiones}{22}{0}{5}

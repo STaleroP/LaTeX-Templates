@@ -1,0 +1,16 @@
+[0] Config.pm:308> INFO - This is Biber 2.20
+[0] Config.pm:311> INFO - Logfile is 'build/main.blg'
+[167] biber:340> INFO - === Wed May  6, 2026, 17:51:02
+[207] Biber.pm:420> INFO - Reading 'build/main.bcf'
+[320] Biber.pm:991> INFO - Using all citekeys in bib section 0
+[360] Biber.pm:4463> INFO - Processing section 0
+[385] Biber.pm:4654> INFO - Looking for bibtex file 'biblio.bib' for section 0
+[388] bibtex.pm:1713> INFO - LaTeX decoding ...
+[422] bibtex.pm:1519> INFO - Found BibTeX data source 'biblio.bib'
+[795] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[795] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[795] Biber.pm:4283> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'es-ES'
+[837] bbl.pm:676> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
+[871] bbl.pm:779> INFO - Output to build/main.bbl
+[871] Biber.pm:131> WARN - legacy month field 'August' in entry 'Cantu2022' is not an integer - this will probably not sort properly.
+[872] Biber.pm:133> INFO - WARNINGS: 1

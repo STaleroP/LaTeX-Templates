@@ -1,0 +1,521 @@
+\documentclass[mono,12pt]{UDarticle}
+
+%-------------------------------------------------------------
+\usetikzlibrary{calc}
+\geometry{top=1.5cm,bottom=1.5cm,right=1.5cm,left=1.5cm,footskip=10pt}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Calculus and Trigonometry Sheet}
+    }
+\setlength{\parskip}{2.5ex}
+\setlength{\columnsep}{15pt}
+%\graphicspath{images/}
+ 
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.25}
+
+\newcommand{\fml}[1]{\scriptsize $#1$}
+%-------------------------------------------------------------
+\subject{Calculus}
+\title{Calculus and Trigonometry Sheet}
+\author{Santigo Talero Parra}
+\date{2026}
+
+\begin{document}
+\appendtomaketitle{
+\noindent\hrulefill
+}
+\maketitle
+\thispagestyle{empty}
+
+% ===================== LIMITS =====================
+
+\textbf{Definition of Limit (Epsilon-Delta)} \\[4pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|}
+\hline
+$\lim\limits_{x \to a} f(x) = L \iff \forall\, \varepsilon > 0,\ \exists\, \delta > 0 \text{ s.t. } 0 < |x - a| < \delta \implies |f(x) - L| < \varepsilon$ \\[6pt]
+\hline
+\end{tabular}
+}
+
+\textbf{One-Sided Limits} \\[4pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|}
+\hline
+\scriptsize Right-hand: $\lim\limits_{x \to a^+} f(x) = L \iff \forall\, \varepsilon > 0,\ \exists\, \delta > 0 \text{ s.t. } 0 < x - a < \delta \implies |f(x) - L| < \varepsilon$ \\[6pt]
+\hline
+\scriptsize Left-hand: $\lim\limits_{x \to a^-} f(x) = L \iff \forall\, \varepsilon > 0,\ \exists\, \delta > 0 \text{ s.t. } 0 < a - x < \delta \implies |f(x) - L| < \varepsilon$ \\[6pt]
+\hline
+\scriptsize $\lim\limits_{x \to a} f(x) = L \iff \lim\limits_{x \to a^+} f(x) = L \text{ and } \lim\limits_{x \to a^-} f(x) = L$ \\[6pt]
+\hline
+\end{tabular}
+}
+
+\textbf{Limits at Infinity} \\[4pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|}
+\hline
+\scriptsize $\lim\limits_{x \to \infty} f(x) = L \iff \forall\,\varepsilon > 0,\ \exists\, N \gg 1,\ N \in \mathbb{R} \text{ s.t. } |x| > N \implies |f(x) - L| < \varepsilon$ \\[6pt]
+\hline
+\scriptsize $\lim\limits_{x \to +\infty} f(x) = L \iff \forall\,\varepsilon > 0,\ \exists\, N \in \mathbb{R} \text{ s.t. } x > N \implies |f(x) - L| < \varepsilon$ \\[6pt]
+\hline
+\scriptsize $\lim\limits_{x \to -\infty} f(x) = L \iff \forall\,\varepsilon > 0,\ \exists\, N \in \mathbb{R} \text{ s.t. } x < -N \implies |f(x) - L| < \varepsilon$ \\[6pt]
+\hline
+\end{tabular}
+}
+
+\textbf{Infinite Limits} \\[4pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|}
+\hline
+\scriptsize $\lim\limits_{x \to a} f(x) = +\infty \iff \forall\, M > 0,\ \exists\, \delta > 0 \text{ s.t. } 0 < |x - a| < \delta \implies f(x) > M$ \\[6pt]
+\hline
+\scriptsize $\lim\limits_{x \to a} f(x) = -\infty \iff \forall\, M > 0,\ \exists\, \delta > 0 \text{ s.t. } 0 < |x - a| < \delta \implies f(x) < -M$ \\[6pt]
+\hline
+\end{tabular}
+}
+
+% ===================== INTEGRALS ROW 1 =====================
+\textbf{Integral definition (Riemann integral):} \\[4pt]
+\begin{equation*}
+    \boxed{\int_a^b f(x)\,\mathrm{dx} = \lim\limits_{n \to \infty} \sum_{i=1}^n f(x_i^*) \Delta x = F(b) - F(a), \text{ where } F'(x) = f(x)}
+\end{equation*}
+
+
+% ===================== INTEGRALS ROW 2 =====================
+\textbf{Indefinite integrals:} \\[6pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|}
+\hline
+\fml{\int x^n \,\mathrm{du} = \dfrac{x^{n+1}}{n+1} + C}, where \fml{n \neq -1} & \fml{\int k\,\mathrm{du} = ku + C} \\[4pt]
+\hline
+\fml{\int [f(u) \pm g(u)]\,\mathrm{du} = \int f(u)\,\mathrm{du} \pm \int g(u)\,\mathrm{du}} & \fml{\int cf(u)\,\mathrm{du} = c\int f(u)\,\mathrm{du}}\\[4pt]
+\hline
+\scriptsize Integration by parts: $\int u\,\mathrm{dv} = uv - \int v\,\mathrm{du}$ & \scriptsize Substitution: $\int f(g(x))g'(x)\,\mathrm{dx} = \int f(u)\,\mathrm{du}$ \\[4pt]
+\hline
+\fml{\int \cos{x}\,\mathrm{dx} = \sin{x} + C} & \fml{\int \sin{x}\,\mathrm{dx} = -\cos{x} + C} \\[4pt]
+\hline
+\fml{\int \cos{(ax +b)}\,\mathrm{dx} = \dfrac{1}{a}\sin{(ax +b)} + C} & \fml{\int \sin{(ax +b)}\,\mathrm{dx} = -\dfrac{1}{a}\cos{(ax +b)} + C} \\[4pt]
+\hline
+\fml{\int \tan{x}\,\mathrm{dx} = -\ln|\cos{x}| + C = \ln|\sec{x}| + C} & \fml{\int \cot{x}\,\mathrm{dx} = \ln|\sin{x}| + C} \\[4pt]
+\hline
+\fml{\int \sec^2{x}\,\mathrm{dx} = \tan{x} + C} & \fml{\int \csc^2{x}\,\mathrm{dx} = -\cot{x} + C} \\[4pt]
+\hline
+\fml{\int \sec{x}\tan{x}\,\mathrm{dx} = \sec{x} + C} & \fml{\int \csc{x}\cot{x}\,\mathrm{dx} = -\csc{x} + C} \\[4pt]
+\hline
+\fml{\int \sec{x}\,\mathrm{dx} = \ln|\sec{x}\tan{x}| + C} & \fml{\int \csc{x}\,\mathrm{dx} = \ln|\csc{x} - \cot{x}| + C} \\[4pt]
+\hline
+\fml{\int e^{x} \,\mathrm{dx} = e^{x} + C} & \fml{\int e^{(ax+b)} \,\mathrm{dx} = \dfrac{1}{a}e^{(ax+b)} + C} \\[4pt]
+\hline
+\fml{\int u'(x)e^{u(x)} \,\mathrm{dx} = e^{u(x)} + C} & \fml{\int [f(x)+f'(x)] e^{x} \,\mathrm{dx} = e^x f(x) + C} \\[4pt]
+\hline
+\fml{\int a^x \,\mathrm{dx} = \dfrac{1}{\ln a}a^x + C} & \fml{\int a^{(nx+b)} \,\mathrm{dx} = \dfrac{1}{n\ln a}a^{(nx+b)} + C} \\[4pt]
+\hline
+\fml{\int \dfrac{1}{x} \,\mathrm{dx} = \ln|x| + C} & \fml{\int \ln x \,\mathrm{dx} = x\ln x - x + C} \\[4pt]
+\hline
+\fml{\int x^n \ln x \,\mathrm{dx} = \dfrac{x^{n+1}}{n+1}\ln x - \dfrac{x^{n+1}}{(n+1)^2} + C} & \fml{\int \dfrac{u'(x)}{u(x)} \,\mathrm{dx} = \ln|u(x)| + C} \\[4pt]
+\hline
+\multicolumn{2}{|c|}{\fml{\int \log_a x \,\mathrm{dx} = \dfrac{1}{\ln a}(x\ln x - x) + C = x\log_a x - \dfrac{x}{\ln a} + C}} \\[4pt]
+\hline
+\fml{\int \dfrac{\mathrm{dx}}{\sqrt{1-x^2}} = \sin^{-1}x + C} & \fml{\int \dfrac{\mathrm{dx}}{\sqrt{1-x^2}} = -\cos^{-1}x + C} \\[4pt]
+\hline
+\fml{\int \dfrac{\mathrm{dx}}{1+x^2} = \tan^{-1}x + C} & \fml{\int \dfrac{\mathrm{dx}}{1+x^2} = -\cot^{-1}x + C} \\[4pt]
+\hline
+\fml{\int \dfrac{\mathrm{dx}}{x\sqrt{x^2-1}} = \sec^{-1}x + C} & \fml{\int \dfrac{\mathrm{dx}}{x\sqrt{x^2-1}} = -\csc^{-1}x + C} \\[4pt]
+\hline
+\fml{\int \dfrac{\mathrm{dx}}{\sqrt{a^2-x^2}} = \sin^{-1}\!\left(\dfrac{x}{a}\right) + C} & \fml{\int \dfrac{\mathrm{dx}}{\sqrt{a^2-x^2}} = -\cos^{-1}\!\left(\dfrac{x}{a}\right) + C} \\[4pt]
+\hline
+\fml{\int \dfrac{\mathrm{dx}}{x\sqrt{x^2-a^2}} = \dfrac{1}{a}\sec^{-1}\!\left|\dfrac{x}{a}\right| + C} & \fml{\int \dfrac{\mathrm{dx}}{a^2+x^2} = \dfrac{1}{a}\tan^{-1}\!\left(\dfrac{x}{a}\right) + C} \\[4pt]
+\hline
+\fml{\int \cos^{-1}x\,\mathrm{dx} = x\cos^{-1}x - \sqrt{1-x^2} + C} & \fml{\int \sin^{-1}x\,\mathrm{dx} = x\sin^{-1}x + \sqrt{1-x^2} + C} \\[4pt]
+\hline
+\end{tabular}
+}
+
+\vspace{1pt}
+
+\begin{figure}
+\centering
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt        
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1.5,xscale=1.5]
+%uncomment if require: \path (0,119); %set diagram left start at 0, and has height of 119
+
+%Shape: Right Triangle [id:dp14970705789313232] 
+\draw   (120.25,30) -- (40,90.25) -- (120.25,90.25) -- cycle ;
+%Shape: Right Triangle [id:dp6883644719663392] 
+\draw   (270.25,30) -- (190,90) -- (270.25,90) -- cycle ;
+%Shape: Right Triangle [id:dp9175668969412804] 
+\draw   (420.25,30) -- (340,90) -- (420.25,90) -- cycle ;
+
+% Text Node
+\draw (54.25,78.4) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$\theta $};
+% Text Node
+\draw (204,78.15) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$\theta $};
+% Text Node
+\draw (354.25,79.15) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$\theta $};
+% Text Node
+\draw (234.25,95) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$a$};
+% Text Node
+\draw (384,95) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$a$};
+% Text Node
+\draw (74.25,48.65) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$a$};
+% Text Node
+\draw (121.25,53.15) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$x$};
+% Text Node
+\draw (271.25,52.9) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$x$};
+% Text Node
+\draw (373.5,47.4) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$x$};
+% Text Node
+\draw (58,92.65) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$\sqrt{a^{2} -x^{2}}$};
+% Text Node
+\draw (200.06,57.02) node [anchor=north west][inner sep=0.75pt]  [font=\small,rotate=-323]  {$\sqrt{a^{2} +x^{2}}$};
+% Text Node
+\draw (422.75,52.65) node [anchor=north west][inner sep=0.75pt]  [font=\small]  {$\sqrt{x^{2} -a^{2}}$};
+
+\end{tikzpicture}
+\caption{Schema for trigonometric integral substitution}
+\end{figure}
+
+% ===================== INTEGRALS ROW 3 =====================
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|}
+\hline
+\multicolumn{2}{|c|}{\fml{\int \tan^{-1}x\,\mathrm{dx} = x\tan^{-1}x - \dfrac{1}{2}\ln(1+x^2) + C}} \\[4pt]
+\hline
+\multicolumn{2}{|c|}{\fml{\int \cot^{-1}x\,\mathrm{dx} = x\cot^{-1}x + \dfrac{1}{2}\ln(1+x^2) + C}} \\[4pt]
+\hline
+\multicolumn{2}{|c|}{\fml{\int \csc^{-1}x\,\mathrm{dx} = x\csc^{-1}x + \ln\!\left(x + \sqrt{x^2-1}\right) + C}} \\[4pt]
+\hline
+\multicolumn{2}{|c|}{\fml{\int \sec^{-1}x\,\mathrm{dx} = x\sec^{-1}x - \ln\!\left(x + \sqrt{x^2-1}\right) + C}} \\[4pt]
+\hline
+\fml{\int \dfrac{\mathrm{dx}}{\sqrt{x^2+a^2}} = \ln\!\left(x+\sqrt{x^2+a^2}\right) + C} & \fml{\int \dfrac{\mathrm{dx}}{\sqrt{x^2-a^2}} = \ln\!\left(x+\sqrt{x^2-a^2}\right) + C} \\[4pt]
+\hline
+\fml{\int \dfrac{\mathrm{dx}}{a^2-x^2} = \dfrac{1}{2a}\ln\!\left|\dfrac{a+x}{a-x}\right| + C} & \fml{\int \dfrac{\mathrm{dx}}{x^2-a^2} = \dfrac{1}{2a}\ln\!\left|\dfrac{x-a}{x+a}\right| + C} \\[4pt]
+\hline
+\fml{\int \dfrac{\mathrm{dx}}{a+bx} = \dfrac{1}{b}\ln|a+bx| + C} & \fml{\int (a+bx)^n\,\mathrm{dx} = \dfrac{(a+bx)^{n+1}}{b(n+1)} + C;\; n \neq -1} \\[4pt]
+\hline
+\fml{\int \dfrac{a+x}{b+x}\,\mathrm{dx} = x + (a-b)\ln|b+x| + C} & \fml{\int \dfrac{\mathrm{dx}}{(a+x)(b+x)} = \dfrac{1}{a-b}\ln\!\left|\dfrac{b+x}{a+x}\right| + C} \\[4pt]
+\hline
+\end{tabular}
+}
+
+% ===================== INTEGRALS ROW 4 =====================
+\textbf{Definite integrals:} \\[6pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|}
+\hline
+\fml{\int_{a}^{a} f(x)\,\mathrm{dx} = 0} & \fml{\int_{a}^{b} f(x)\,\mathrm{dx} = \int_{a}^{b} f(t)\,\mathrm{dt}} \\[4pt]
+\hline
+\fml{\int_{a}^{b} f(x)\,\mathrm{dx} = -\int_{b}^{a} f(x)\,\mathrm{dx}} & \fml{\int_{a}^{b} f(x)\,\mathrm{dx} = \int_{a}^{b} f(a+b-x)\,\mathrm{dx}} \\[4pt]
+\hline
+\multicolumn{2}{|c|}{\fml{\int_{a}^{b} f(x)\,\mathrm{dx} = \int_{a}^{c} f(x)\,\mathrm{dx} + \int_{c}^{b} f(x)\,\mathrm{dx};\quad a < c < b}} \\[4pt]
+\hline
+\fml{\int_{0}^{a} f(x)\,\mathrm{dx} = \int_{0}^{a} f(a-x)\,\mathrm{dx}} & \fml{\int_{a}^{b} kf(x)\,\mathrm{dx} = k\int_{a}^{b} f(x)\,\mathrm{dx}} \\[4pt]
+\hline
+\multicolumn{2}{|c|}{\fml{\int_{a}^{b} [f(x) \pm g(x)]\,\mathrm{dx} = \int_{a}^{b} f(x)\,\mathrm{dx} \pm \int_{a}^{b} g(x)\,\mathrm{dx}}} \\[4pt]
+\hline
+\multicolumn{2}{|c|}{\fml{m(b-a) \leq \int_{a}^{b} f(x)\,\mathrm{dx} \leq M(b-a), \quad \text{where } m \leq f(x) \leq M}} \\[4pt]
+\hline
+\end{tabular}
+}
+
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|}
+\hline
+\fml{\left|\int_{a}^{b} f(x)\,\mathrm{dx}\right| \leq \int_{a}^{b} |f(x)|\,\mathrm{dx}} & \fml{\text{If } f(x) \geq g(x),\ \int_{a}^{b} f(x)\,\mathrm{dx} \geq \int_{a}^{b} g(x)\,\mathrm{dx}} \\[4pt]
+\hline
+\fml{\int_{0}^{2a} f(x)\,\mathrm{dx} = \begin{cases} 2\int_{0}^{a} f(x)\,\mathrm{dx} & \text{if } f(2a-x) = f(x) \\ 0 & \text{if } f(2a-x) = -f(x) \end{cases}} & \fml{\int_{-a}^{a} f(x)\,\mathrm{dx} = \begin{cases} 2\int_{0}^{a} f(x)\,\mathrm{dx} & \text{if } f(-x) = f(x) \\ 0 & \text{if } f(-x) = -f(x) \end{cases}} \\[4pt]
+\hline
+\end{tabular}
+}
+
+\textbf{Mean Value Theorem:} \\[4pt]
+$$
+\boxed{\int_{a}^{b} f(x)\,\mathrm{dx} = f(c)(b-a), \text{ for some } c \in (a,b)}
+$$
+
+% ===================== DIFFERENTIATION ROW 1 =====================
+\textbf{Definition of Derivative} \\[4pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|}
+\hline \\[-10pt]
+\fml{f'(x) = \lim\limits_{h \to 0} \dfrac{f(x+h) - f(x)}{h} = \lim\limits_{\Delta x \to 0} \dfrac{\Delta y}{\Delta x} = \lim\limits_{x \to a} \dfrac{f(x) - f(a)}{x - a}} \\[8pt]
+\hline \\[-10pt]
+\scriptsize Alternative notations: $f'(x) = \frac{\mathrm{d}y}{\mathrm{d}x} = \frac{\mathrm{d}f}{\mathrm{d}x} = Df(x) = D_x f(x) = \dot{y}$ \\[6pt]
+\hline
+\end{tabular}
+}
+
+% ===================== DIFFERENTIATION ROW 2 =====================
+\textbf{One-Sided Derivatives} \\[4pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|}
+\hline \\[-10pt]
+\scriptsize Right-hand: $f'_+(a) = \lim\limits_{h \to 0^+} \dfrac{f(a+h)-f(a)}{h}$ \quad Left-hand: $\displaystyle f'_-(a) = \lim\limits_{h \to 0^-} \dfrac{f(a+h)-f(a)}{h}$ \\[8pt]
+\hline \\[-10pt]
+\scriptsize $f$ is differentiable at $a \iff f'_+(a) = f'_-(a)$ \\[6pt]
+\hline
+\end{tabular}
+}
+
+% ===================== DIFFERENTIATION ROW 3 =====================
+\textbf{Rules of Differentiation:} \\[6pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|}
+\hline
+\fml{\frac{\mathrm{d}}{\mathrm{d}x}(c) = 0} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(x^n) = nx^{n-1}} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}[cf(x)] = cf'(x)} \\[4pt]
+\hline
+\multicolumn{3}{|c|}{\fml{\frac{\mathrm{d}}{\mathrm{d}x}[f(x) \pm g(x)] = f'(x) \pm g'(x)}} \\[4pt]
+\hline
+\fml{\frac{\mathrm{d}}{\mathrm{d}x}[f(x)g(x)] = f'g + fg'} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}\left[\frac{f(x)}{g(x)}\right] = \frac{f'g - fg'}{g^2}} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}f(g(x)) = f'(g(x))g'(x)} \\[4pt]
+\hline
+\end{tabular}
+}
+
+% ===================== DIFFERENTIATION ROW 4 =====================
+\textbf{Implicit Differentiation} \\[4pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|}
+\hline
+\scriptsize Given $F(x,y) = 0$, differentiate both sides with respect to $x$, treating $y$ as a function of $x$: \\[4pt]
+$\frac{\mathrm{d}y}{\mathrm{d}x} = -\dfrac{\partial F/\partial x}{\partial F/\partial y} = -\dfrac{F_x}{F_y}, \quad F_y \neq 0$ \\[8pt]
+\hline
+\scriptsize Equivalently, if $F(x,y)=0$, apply $\dfrac{\mathrm{d}}{\mathrm{d}x}$ to both sides and solve for $\dfrac{\mathrm{d}y}{\mathrm{d}x}$: \\[6pt]
+$\frac{\partial F}{\partial x} + \frac{\partial F}{\partial y}\cdot\frac{\mathrm{d}y}{\mathrm{d}x} = 0 \implies \frac{\mathrm{d}y}{\mathrm{d}x} = -\frac{F_x}{F_y}$ \\[8pt]
+\hline
+\end{tabular}
+}
+
+% ===================== DIFFERENTIATION ROW 5 =====================
+\textbf{Parametric Derivatives} \\[4pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|}
+\hline
+\scriptsize Given $x = x(t)$ and $y = y(t)$, with $\dot{x} = \dfrac{\mathrm{d}x}{\mathrm{d}t}$ and $\dot{y} = \dfrac{\mathrm{d}y}{\mathrm{d}t}$: \\[6pt]
+\hline
+\scriptsize First derivative: $\frac{\mathrm{d}y}{\mathrm{d}x} = \dfrac{\mathrm{d}y/\mathrm{d}t}{\mathrm{d}x/\mathrm{d}t} = \dfrac{\dot{y}}{\dot{x}}, \quad \dot{x} \neq 0$ \\[8pt]
+\hline
+\scriptsize Second derivative: $\frac{\mathrm{d}^2y}{\mathrm{d}x^2} = \dfrac{\mathrm{d}}{\mathrm{d}x}\!\left(\dfrac{\mathrm{d}y}{\mathrm{d}x}\right) = \dfrac{\dfrac{\mathrm{d}}{\mathrm{d}t}\!\left(\dfrac{\dot{y}}{\dot{x}}\right)}{\dot{x}} = \dfrac{\dot{x}\,\ddot{y} - \dot{y}\,\ddot{x}}{\dot{x}^{\,3}}, \quad \dot{x} \neq 0$ \\[12pt]
+\hline
+\end{tabular}
+}
+
+% ===================== DIFFERENTIATION ROW 6 =====================
+\textbf{Derivatives of Elementary Functions:} \\[6pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|c|}
+\hline
+\fml{\frac{\mathrm{d}}{\mathrm{d}x}(e^x) = e^x} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(a^x) = a^x \ln a} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\ln x) = \frac{1}{x}} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\log_a x) = \frac{1}{x \ln a}} \\[4pt]
+\hline
+\fml{\frac{\mathrm{d}}{\mathrm{d}x}(\sin x) = \cos x} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\cos x) = -\sin x} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\tan x) = \sec^2 x} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\cot x) = -\csc^2 x} \\[4pt]
+\hline
+\fml{\frac{\mathrm{d}}{\mathrm{d}x}(\sec x) = \sec x \tan x} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\csc x) = -\csc x \cot x} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\sinh x) = \cosh x} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\cosh x) = \sinh x} \\[4pt]
+\hline
+\end{tabular}
+}
+
+% ===================== DIFFERENTIATION ROW 7 =====================
+\textbf{Derivatives of Inverse Trigonometric Functions:} \\[6pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|}
+\hline
+\fml{\frac{\mathrm{d}}{\mathrm{d}x}(\arcsin x) = \frac{1}{\sqrt{1-x^2}}} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\arccos x) = -\frac{1}{\sqrt{1-x^2}}} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\arctan x) = \frac{1}{x^2+1}} \\[4pt]
+\hline
+\fml{\frac{\mathrm{d}}{\mathrm{d}x}(\text{arccot } x) = -\frac{1}{x^2+1}} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\text{arcsec } x) = \frac{1}{x^2\sqrt{1-\frac{1}{x^2}}}} & \fml{\frac{\mathrm{d}}{\mathrm{d}x}(\text{arccsc } x) = -\frac{1}{x^2\sqrt{1-\frac{1}{x^2}}}} \\[4pt]
+\hline
+\end{tabular}
+}
+
+% ===================== TAYLOR SERIES =====================
+\textbf{Taylor \& Maclaurin Series:} \\[2pt]
+
+Let $f(x)$ be a function infinitely differentiable at a point $a$. Its Taylor series about $a$ is given by:
+
+\begin{equation*}
+f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x - a)^n
+\end{equation*}
+
+The special case of the Taylor series when $a = 0$ its called the Maclaurin series:
+
+\begin{equation*}
+f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(0)}{n!} x^n
+\end{equation*}
+
+\textbf{Binomial Series:} For $|x| < 1$ and $\alpha \in \mathbb{R}$:
+
+\begin{equation*}
+(1 + x)^\alpha = \sum_{n=0}^{\infty} \binom{\alpha}{n} x^n\,; \qquad \binom{\alpha}{n} = \frac{\alpha(\alpha - 1)(\alpha - 2)\cdots(\alpha - n + 1)}{n!}
+\end{equation*}
+
+
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Function - Expansion} & \textbf{Series Expansion} & \textbf{Interval of Convergence} \\[4pt]
+\hline
+\fml{e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}} & \fml{1+x+\frac{x^2}{2}+\frac{x^3}{6}+\frac{x^4}{24}+\cdots} & \fml{(-\infty,\infty)} \\[4pt]
+\hline
+\fml{\ln x=\sum_{n=1}^{\infty}\frac{(-1)^{n+1}(x-1)^n}{n}} & \fml{(x-1)-\frac{(x-1)^2}{2}+\frac{(x-1)^3}{3}+\cdots} & \fml{(0,2]} \\[4pt]
+\hline
+\fml{\ln(1+x)=\sum_{n=1}^{\infty}\frac{(-1)^{n+1}x^n}{n}} & \fml{x-\frac{x^2}{2}+\frac{x^3}{3}-\frac{x^4}{4}+\cdots} & \fml{(-1,1]} \\[4pt]
+\hline
+\fml{\ln(1-x)=-\sum_{n=1}^{\infty}\frac{x^n}{n}} & \fml{-x-\frac{x^2}{2}-\frac{x^3}{3}-\frac{x^4}{4}+\cdots} & \fml{(-1,1]} \\[4pt]
+\hline
+\fml{\frac{1}{x}=\sum_{n=0}^{\infty}(-1)^n(x-1)^n} & \fml{1-(x-1)+(x-1)^2-(x-1)^3+\cdots} & \fml{(0,2)} \\[4pt]
+\hline
+\fml{\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n} & \fml{1+x+x^2+x^3+x^4+\cdots} & \fml{(-1,1)} \\[4pt]
+\hline
+\fml{\frac{1}{1+x}=\sum_{n=0}^{\infty}(-1)^n x^n} & \fml{1-x+x^2-x^3+x^4+\cdots} & \fml{(-1,1)} \\[4pt]
+\hline
+\fml{\sin x=\sum_{n=0}^{\infty}\frac{(-1)^n x^{2n+1}}{(2n+1)!}} & \fml{x-\frac{x^3}{6}+\frac{x^5}{120}+\cdots} & \fml{(-\infty,\infty)} \\[4pt]
+\hline
+\fml{\cos x=\sum_{n=0}^{\infty}\frac{(-1)^n x^{2n}}{(2n)!}} & \fml{1-\frac{x^2}{2}+\frac{x^4}{24}+\cdots} & \fml{(-\infty,\infty)} \\[4pt]
+\hline
+\fml{\tan x=\sum_{n=1}^{\infty}\frac{B_{2n}(-4)^n(1-4^n)}{(2n)!}x^{2n-1}} & \fml{x+\frac{x^3}{3}+\frac{2x^5}{15}+\cdots} & \fml{\left(-\frac{\pi}{2},\frac{\pi}{2}\right)} \\[4pt]
+\hline
+\fml{\sec x=\sum_{n=0}^{\infty}\frac{E_{2n}}{(2n)!}x^{2n}} & \fml{1+\frac{x^2}{2}+\frac{5x^4}{24}+\cdots} & \fml{\left(-\frac{\pi}{2},\frac{\pi}{2}\right)} \\[4pt]
+\hline
+\fml{\csc x=\sum_{n=0}^{\infty}\frac{(-1)^{n+1}2(2^{2n-1}-1)B_{2n}}{(2n)!}x^{2n-1}} & \fml{\frac{1}{x}+\frac{x}{6}+\frac{7x^3}{360}+\cdots} & \fml{(0,\pi)} \\[4pt]
+\hline
+\fml{\cot x=\sum_{n=1}^{\infty}\frac{(-1)^n2^{2n}B_{2n}}{(2n)!}x^{2n-1}} & \fml{\frac{1}{x}-\frac{x}{3}-\frac{x^3}{45}+\cdots} & \fml{(0,\pi)} \\[4pt]
+\hline
+\fml{\sinh x=\sum_{n=0}^{\infty}\frac{x^{2n+1}}{(2n+1)!}} & \fml{x+\frac{x^3}{6}+\frac{x^5}{120}+\cdots} & \fml{(-\infty,\infty)} \\[4pt]
+\hline
+\fml{\cosh x=\sum_{n=0}^{\infty}\frac{x^{2n}}{(2n)!}} & \fml{1+\frac{x^2}{2}+\frac{x^4}{24}+\cdots} & \fml{(-\infty,\infty)} \\[4pt]
+\hline
+\fml{\tanh x=\sum_{n=1}^{\infty}\frac{B_{2n}4^n(4^n-1)}{(2n)!}x^{2n-1}} & \fml{x-\frac{x^3}{3}+\frac{2x^5}{15}+\cdots} & \fml{\left(-\frac{\pi}{2},\frac{\pi}{2}\right)} \\[4pt]
+\hline
+\fml{e^{-x^2}=\sum_{n=0}^{\infty}\frac{(-1)^n x^{2n}}{n!}} & \fml{1-x^2+\frac{x^4}{2}-\frac{x^6}{6}+\cdots} & \fml{(-\infty,\infty)} \\[4pt]
+\hline
+\fml{\frac{1}{\sqrt{1-x^2}}=\sum_{n=0}^{\infty}\binom{2n}{n}\frac{x^{2n}}{4^n}} & \fml{1+\frac{x^2}{2}+\frac{3x^4}{8}+\cdots} & \fml{(-1,1)} \\[4pt]
+\hline
+\fml{e^{ix}=\sum_{n=0}^{\infty}\frac{(ix)^n}{n!}} & \fml{1+ix-\frac{x^2}{2}-\frac{ix^3}{6}+\cdots} & \fml{(-\infty,\infty)} \\[4pt]
+\hline
+\fml{\frac{1}{\sqrt{1+x}}=\sum_{n=0}^{\infty}\binom{-1/2}{n}x^n} & \fml{1-\frac{x}{2}+\frac{3x^2}{8}-\frac{5x^3}{16}+\cdots} & \fml{(-1,1)} \\[4pt]
+\hline
+\end{tabular}
+}
+
+\vspace{0.5em}
+\textbf{Note:} The coefficients $B_{2n}$ are \textit{Bernoulli numbers}, which appear in many power series expansions of trigonometric and analytic functions, as well as in number theory. The coefficients $E_{2n}$ are \textit{Euler numbers}, commonly used in the expansion of functions such as $\sec x$.
+
+% ===================== TRIGONOMETRY =====================
+\vspace{1em}
+\textbf{Sum and Difference Formulas:} \\[6pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|}
+\hline
+\fml{\sin(\alpha \pm \beta)=\sin\alpha\cos\beta \pm \cos\alpha\sin\beta} & \fml{\cos(\alpha \pm \beta)=\cos\alpha\cos\beta \mp \sin\alpha\sin\beta} \\[4pt]
+\hline
+\fml{\tan(\alpha \pm \beta)=\frac{\tan\alpha \pm \tan\beta}{1 \mp \tan\alpha\tan\beta}} & \fml{\cot(\alpha \pm \beta)=\frac{\cot\alpha\cot\beta \mp 1}{\cot\beta \pm \cot\alpha}} \\[4pt]
+\hline
+\fml{\tan\alpha \pm \tan\beta=\frac{\sin(\alpha \pm \beta)}{\cos\alpha\cos\beta}} & \\[4pt]
+\hline
+\end{tabular}
+}
+
+\textbf{Product-to-Sum and Sum-to-Product Formulas:} \\[6pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|}
+\hline
+\fml{\sin\alpha+\sin\beta=2\sin\left(\frac{\alpha+\beta}{2}\right)\cos\left(\frac{\alpha-\beta}{2}\right)} & \fml{\sin\alpha-\sin\beta=2\cos\left(\frac{\alpha+\beta}{2}\right)\sin\left(\frac{\alpha-\beta}{2}\right)} \\[4pt]
+\hline
+\fml{\cos\alpha+\cos\beta=2\cos\left(\frac{\alpha+\beta}{2}\right)\cos\left(\frac{\alpha-\beta}{2}\right)} & \fml{\cos\alpha-\cos\beta=2\sin\left(\frac{\alpha+\beta}{2}\right)\sin\left(\frac{\alpha-\beta}{2}\right)} \\[4pt]
+\hline
+\fml{\sin\alpha\sin\beta=\frac{1}{2}\big(\cos(\alpha-\beta)-\cos(\alpha+\beta)\big)} & \fml{\cos\alpha\cos\beta=\frac{1}{2}\big(\cos(\alpha+\beta)+\cos(\alpha-\beta)\big)} \\[4pt]
+\hline
+\fml{\sin\alpha\cos\beta=\frac{1}{2}\big(\sin(\alpha+\beta)+\sin(\alpha-\beta)\big)} & \fml{\cos\alpha\sin\beta=\frac{1}{2}\big(\sin(\alpha+\beta)-\sin(\alpha-\beta)\big)} \\[4pt]
+\hline
+\fml{\sin(\alpha+\beta)\sin(\alpha-\beta)=\sin^2\alpha-\sin^2\beta} & \fml{\cos(\alpha+\beta)\cos(\alpha-\beta)=\cos^2\alpha-\sin^2\beta} \\[4pt]
+\hline
+\end{tabular}
+}
+
+\textbf{Double and Triple Angle Formulas:} \\[6pt]
+\noindent\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|c|}
+\hline
+\fml{\sin(2\alpha)=2\sin\alpha\cos\alpha=\frac{2\tan\alpha}{1+\tan^2\alpha}} & \fml{\cos(2\alpha)=\cos^2\alpha-\sin^2\alpha=\frac{1-\tan^2\alpha}{1+\tan^2\alpha}} \\[4pt]
+\hline
+\fml{\tan(2\alpha)=\frac{2\tan\alpha}{1-\tan^2\alpha}} & \fml{\cot(2\alpha)=\frac{\cot^2\alpha-1}{2\cot\alpha}} \\[4pt]
+\hline
+\fml{\sin(3\alpha)=3\sin\alpha-4\sin^3\alpha} & \fml{\cos(3\alpha)=4\cos^3\alpha-3\cos\alpha} \\[4pt]
+\hline
+\fml{\tan(3\alpha)=\frac{3\tan\alpha-\tan^3\alpha}{1-3\tan^2\alpha}} & \fml{\cot(3\alpha)=\frac{3\cot\alpha-\cot^3\alpha}{1-3\cot^2\alpha}} \\[4pt]
+\hline
+\fml{\sin\left(\frac{\alpha}{2}\right)=\pm\sqrt{\frac{1-\cos\alpha}{2}}} & \fml{\cos\left(\frac{\alpha}{2}\right)=\pm\sqrt{\frac{1+\cos\alpha}{2}}} \\[4pt]
+\hline
+\fml{\tan\left(\frac{\alpha}{2}\right)=\pm\sqrt{\frac{1-\cos\alpha}{1+\cos\alpha}}=\frac{\sin\alpha}{1+\cos\alpha}=\frac{1-\cos\alpha}{\sin\alpha}} & \fml{\cot\left(\frac{\alpha}{2}\right)=\pm\sqrt{\frac{1+\cos\alpha}{1-\cos\alpha}}=\frac{\sin\alpha}{1-\cos\alpha}=\frac{1+\cos\alpha}{\sin\alpha}} \\[4pt]
+\hline
+\end{tabular}
+}
+
+\textbf{Pythagorean Identities:} \\[-13pt]
+\begin{center}
+\noindent\resizebox{0.5\textwidth}{!}{
+\begin{tabular}{|c|c|}
+\hline
+\fml{\sin^2\alpha+\cos^2\alpha=1} & \fml{1+\cos(2\alpha)=2\cos^2\alpha} \\[4pt]
+\hline
+\fml{\sec^2\alpha-\tan^2\alpha=1} & \fml{1-\cos(2\alpha)=2\sin^2\alpha} \\[4pt]
+\hline
+\fml{\csc^2\alpha-\cot^2\alpha=1} & \fml{\tan\alpha=\frac{1-\cos(2\alpha)}{\sin(2\alpha)}} \\[4pt]
+\hline
+\end{tabular}
+}
+\end{center}
+
+\textbf{Triangle and Laws:} \\[6pt]
+
+\begin{multicols}{2}
+    \begin{center}
+\begin{tikzpicture}[scale=1.2]
+% Points
+\coordinate (A) at (0,0);
+\coordinate (C) at (6,0);
+\coordinate (B) at (3,3);
+
+% Triangle
+\draw (A)--(B)--(C)--cycle;
+
+% Labels vertices
+\node[below left] at (A) {$A$};
+\node[above] at (B) {$B$};
+\node[below right] at (C) {$C$};
+
+% Side labels
+\node[left] at ($(A)!0.5!(B)$) {$c$};
+\node[right] at ($(B)!0.5!(C)$) {$a$};
+\node[below] at ($(A)!0.5!(C)$) {$b$};
+
+% Angle marks (simple arcs)
+\draw (A) ++(0.5,0) arc (0:40:0.5);
+\draw (C) ++(-0.5,0) arc (180:140:0.5);
+\draw (B) ++(-0.3,-0.3) arc (-135:-45:0.4);
+
+\end{tikzpicture}
+\end{center}
+
+\textbf{Law of Sines:}
+\begin{equation*}
+    \frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}
+\end{equation*}
+\textbf{Law of Cosines:}
+\begin{equation*}
+    c^2=a^2+b^2-2ab\cos C
+\end{equation*}
+\begin{equation*}
+    b^2=a^2+c^2-2ac\cos B
+\end{equation*}
+\begin{equation*}
+    a^2=b^2+c^2-2bc\cos A
+\end{equation*}
+
+\end{multicols}
+
+\end{document}

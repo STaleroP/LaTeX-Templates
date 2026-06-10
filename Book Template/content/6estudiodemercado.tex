@@ -1,0 +1,208 @@
+\chapter{Estudio de Mercado}
+
+\section{Demanda: usuarios beneficiados}
+La Universidad Distrital Francisco José de Caldas cuenta actualmente con una matrícula superior a los 28,000 estudiantes distribuidos en programas de pregrado y posgrado. De acuerdo con proyecciones institucionales, se prevé una ampliación de al menos 1,500 nuevos cupos hacia el año 2028, lo cual elevaría la población estudiantil total a aproximadamente 29,500 personas \parencite{caracol2024}.
+
+A partir del total de estudiantes reportados por la Universidad Distrital Francisco José de Caldas:
+
+\[
+\text{Total de estudiantes} = 28,928
+\]
+
+Se estima que el 5\% de estos corresponden a estudiantes de posgrado. Por tanto:
+
+\[
+\text{Estudiantes de posgrado} = 0.05 \times 28,928 = 1,446.4 \approx 1,446
+\]
+
+Restando los estudiantes de posgrado, obtenemos el total estimado de estudiantes de pregrado:
+
+\[
+\text{Estudiantes de pregrado} = 28,928 - 1,446 = 27,482
+\]
+
+Se conocen 46 programas de pregrado en total. Sin embargo, uno de ellos (de la Facultad de Ciencias de la Salud) no está activo, por lo que se toma un total de 45 programas activos:
+
+\[
+\text{Programas activos de pregrado} = 46 - 1 = 45
+\]
+
+Para determinar la distribución de estudiantes, primero calculamos cuántos estudiantes corresponderían por programa en promedio:
+
+\[
+\text{Estudiantes por programa} = \frac{27,482}{45} \approx 610.71
+\]
+
+Luego, multiplicamos ese promedio por el número de programas activos en cada facultad para estimar la cantidad de estudiantes. Por ejemplo, para la Facultad de Ciencias y Educación (12 programas):
+
+\[
+\text{Ciencias y Educación} = 12 \times 610.71 \approx 7,328.52 \approx 7,017 \text{ (ajustado)}
+\]
+
+El mismo cálculo se aplica a cada facultad, teniendo en cuenta el número de programas activos. En la Facultad de Ciencias de la Salud, aunque hay 1 programa, no está activo, por lo que se asignan 0 estudiantes. Tenemos entonces registrado en la tabla VI.1 los datos de distribución que calculamos.
+
+\begin{table}[h!]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|X|c|c|}
+\hline
+\textbf{Facultad} & \textbf{N.º de Programas de Pregrado} & \textbf{Estudiantes Estimados} \\
+\hline
+Facultad de Artes ASAB & 4 & 2,339 \\
+\hline
+Facultad de Ciencias de la Salud & 1 & 0 \\
+\hline
+Facultad de Ciencias Matemáticas y Naturales & 4 & 2,389 \\
+\hline
+Facultad de Ciencias y Educación & 12 & 7,017 \\
+\hline
+Facultad de Ingeniería & 5 & 2,924 \\
+\hline
+Facultad del Medio Ambiente y Recursos Naturales & 9 & 5,213 \\
+\hline
+Facultad Tecnológica & 13 & 7,601 \\
+\hline
+\end{tabularx}
+\caption{Distribución estimada de estudiantes de pregrado por facultad en la Universidad Distrital}
+\end{table}
+
+Esta población constituirá la base directa de usuarios para la implementación de un sistema de estaciones de carga destinado al uso de dispositivos móviles, computadores portátiles, tablets, audífonos inalámbricos, entre otros dispositivos tecnológicos.
+
+Para esta etapa del proyecto, el enfoque estará centrado en la sede que alberga la Facultad de Ciencias Matemáticas y Naturales, con el objetivo de evaluar el impacto, la utilidad y la viabilidad del sistema de carga en un entorno controlado. Esta sede concentra una cantidad significativa de estudiantes, cuya actividad académica depende en gran medida del uso constante de dispositivos electrónicos.
+
+En el Cuadro~\ref{tabla:estudiantes_promedio} se presentan los datos de matrícula promedio por semestre de la Facultad de Ciencias Matemáticas y Naturales, desde el periodo 2021-1 hasta el 2024-1 (graficado en la Figura~\ref{fig:estudiantes_promedio}):
+
+\begin{table}[h!]
+\centering
+\caption{Estudiantes promedio por semestre de la Facultad de Ciencias Matemáticas y Naturales}
+\label{tabla:estudiantes_promedio}
+\begin{tabular}{|c|c|}
+\hline
+\multicolumn{2}{|c|}{\textbf{Estudiantes por semestre}}                                   \\ \hline
+\textit{\textbf{Semestre}} & \textit{\textbf{Estudiantes promedio}} \\ \hline
+2021-1                     & 2603                                   \\ \hline
+2021-3                     & 2508                                   \\ \hline
+2022-1                     & 2458                                   \\ \hline
+2022-3                     & 2477                                   \\ \hline
+2023-1                     & 2436                                   \\ \hline
+2023-3                     & 2404                                   \\ \hline
+2024-1                     & 2389                                   \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.95\textwidth,  % Ajuste al ancho total
+    height=8cm,
+    grid=major,
+    xlabel={Semestre},
+    ylabel={Estudiantes promedio},
+    legend style={at={(0.5,-0.2)}, anchor=north, legend columns=2},
+    xtick={1,2,3,4,5,6,7},
+    xticklabels={2021-1,2021-3,2022-1,2022-3,2023-1,2023-3,2024-1},
+    ytick distance=100,
+    ymin=2300, ymax=2700
+]
+
+% Datos reales
+\addplot[
+    color=blue,
+    mark=*,
+    only marks
+]
+coordinates {
+    (1,2603)
+    (2,2508)
+    (3,2458)
+    (4,2477)
+    (5,2436)
+    (6,2404)
+    (7,2389)
+};
+\addlegendentry{Datos reales}
+
+% Línea de tendencia: y = -31.143x + 2592.4
+\addplot[
+    color=red,
+    domain=1:7,
+    samples=100,
+    thick
+]
+{-31.143*x + 2592.4};
+\addlegendentry{Línea de tendencia}
+
+\end{axis}
+\end{tikzpicture}
+\caption{Comportamiento de la matrícula y línea de tendencia (2021-1 a 2024-1)}
+\label{fig:estudiantes_promedio}
+\end{figure}
+
+A partir de estos datos, se realizó un análisis estadístico que arrojó como resultado una línea de tendencia de la forma $y = -31.143x + 2592.4$, lo cual indica una \textbf{tendencia decreciente} en la población estudiantil de esta facultad. Específicamente, se estima una reducción promedio de 31 estudiantes por semestre.
+
+Con base en esta tendencia y considerando el valor más reciente (2389 estudiantes en 2024-1), se proyecta que, de mantenerse esta disminución, la demanda para los próximos semestres podría seguir decreciendo paulatinamente. No obstante, para efectos de diseño e implementación del sistema de estaciones de carga, se tomará como base de referencia la cifra actual de \textbf{2389 estudiantes}, dado que representa el grupo inmediato de usuarios con los que contará el sistema una vez instalado.
+
+\section{Oferta: Estaciones de Carga y Ubicaciones}
+Con base en el decrecimiento del número de estudiantes de la facultad de Ciencias Matemáticas y Naturales de la Universidad Distrital Francisco José de Caldas, el proyecto propone iniciar con una estación de carga como oferta preliminar para determinar factores de uso y consumo por parte del estamento estudiantil en la sede de la Universidad ECCI (Edificio Crisanto Luque).
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\linewidth]{images/Estacion.png}
+    \caption{Módulo de carga empleado en el estudio comparativo de baterías de primera y segunda vida en la Universidade Federal da Santa Catarina. Tomado de \cite{Cantu2022}}
+\end{figure}
+
+Se espera implementar un módulo similar al que se presenta en la figura para que cubra con una demanda de alrededor del 3\% del total de estudiantes de  la facultad (70 estudiantes aproximadamente) y revisar los porcentajes de consumo y carga completos que pueden realizarse en un día, para así denotar la necesidad de estos módulos de carga estacionarios en espacios académicos de gran demanda energética.
+
+A partir de la  investigación elaborada por \cite{Cantu2022}, los datos que se tienen de la capacidad nominal y la capacidad útil pueden reflejar a grandes rasgos una proyección en el consumo de los módulos como muestra la tabla VI.3.
+
+\input{tablas/proyeccion1}
+
+Por ende, al tomar la muestra previa de oferta del 3\% de estudiantes, podemos cumplir con la demanda para los dispositivos electrónicos que se tengan a disposición.
+
+\input{tablas/proyeccion2}
+
+\section{Insumos y Proveedores}
+\subsection{Insumos tecnológicos}
+La implementación de estaciones de carga basadas en baterías de segunda vida exige una infraestructura tecnológica precisa que garantice la seguridad, funcionalidad y eficiencia energética del sistema. Las baterías de ion de litio recicladas, provenientes de vehículos eléctricos, son el componente central del sistema, ya que permiten almacenar y redistribuir energía de forma sostenible. No obstante, su uso requiere dispositivos especializados que aseguren su correcto manejo. En primer lugar, es indispensable un sistema de conversión de energía (PCS) que permita la interacción eficiente entre las baterías y la red eléctrica o los dispositivos a alimentar, transformando la corriente continua en alterna y viceversa. Para proteger las celdas y evitar accidentes, se necesita un sistema de gestión de baterías (BMS), encargado de monitorear en tiempo real parámetros críticos como voltaje, temperatura y estado de carga.
+
+Debido a que las baterías pueden calentarse o humedecerse con facilidad, se requiere un entorno acondicionado con aire acondicionado y deshumidificación, que mantenga niveles estables de temperatura y humedad, evitando fallos eléctricos o térmicos. Además, un sistema contra incendios especializado es esencial para minimizar el riesgo ante sobrecalentamientos o cortocircuitos. El monitoreo continuo del comportamiento del sistema es facilitado por sensores y multimedidores, que entregan datos a un datalogger o interfaz HMI para la supervisión remota. Finalmente, toda esta tecnología debe estar contenida en una estructura física adecuada, como un contenedor aislado o una sala técnica, que asegure el aislamiento eléctrico, la ventilación forzada y la facilidad de acceso para mantenimiento.
+
+\input{tablas/oferta1}
+
+\subsection{Talento humano}
+
+Detrás de la infraestructura tecnológica se encuentra el capital humano, cuya participación es fundamental para la instalación, configuración, operación y sostenimiento del proyecto. La participación de un ingeniero eléctrico resulta indispensable en la etapa de diseño e integración de los sistemas de conversión y gestión, garantizando que las soluciones implementadas sean compatibles con las condiciones técnicas y normativas locales. De igual manera, técnicos electricistas capacitados son requeridos para llevar a cabo la instalación física del sistema, incluyendo el cableado de potencia, el montaje de baterías y la configuración de equipos de control.
+
+Por su parte, la experiencia de un especialista en baterías de ion de litio es vital en la selección, prueba y agrupamiento de los módulos reutilizados, asegurando que la capacidad remanente sea adecuada y homogénea. Además, un programador o técnico en control electrónico desempeña un rol clave en la configuración del BMS y los sistemas de monitoreo, facilitando la operación segura y automatizada. También es imprescindible contar con un gestor ambiental que asegure el cumplimiento de la normativa vigente sobre residuos peligrosos, certificaciones y permisos de operación. Finalmente, una vez el sistema esté en funcionamiento, el rol del personal de mantenimiento será garantizar la continuidad del servicio, detectando posibles fallas, realizando ajustes preventivos y preservando la integridad del equipo.
+
+\input{tablas/oferta2}
+
+\subsection{Insumos financieros}
+
+La viabilidad del proyecto también depende de una planeación financiera realista que permita adquirir los insumos, contratar al personal técnico y cubrir los gastos de operación. Aunque el uso de baterías de segunda vida representa una ventaja económica frente a sistemas con baterías nuevas, su adecuación y adaptación a un sistema estacionario implica costos específicos. La compra o adquisición de baterías reacondicionadas, si bien puede realizarse mediante convenios o donaciones, debe contemplarse como un costo base del proyecto. A esto se suman inversiones importantes en el sistema de conversión de energía (PCS) y el sistema de gestión electrónica (BMS), que aseguran la operatividad y control del sistema.
+
+El acondicionamiento físico del espacio (ya sea un contenedor adaptado o un cuarto técnico) representa otro componente financiero crucial, incluyendo la climatización, protección eléctrica, infraestructura de montaje y sistemas de seguridad. Además, los costos asociados a sensores, dataloggers y dispositivos de medición resultan fundamentales para lograr un monitoreo confiable y continuo del sistema. El presupuesto debe también prever la contratación de personal especializado para la instalación y puesta en marcha, así como la capacitación del personal encargado del mantenimiento posterior. Este conjunto de insumos financieros garantiza que el sistema no solo sea instalado correctamente, sino que opere de manera eficiente, segura y sostenible a largo plazo.
+
+\input{tablas/oferta3}
+
+Se contemplan las siguientes entidades para el financiamiento del proyecto:
+
+\begin{enumerate}
+    \item \textbf{Bancóldex} – Línea para eficiencia energética \parencite{bancoldex}.
+    \item \textbf{Banco Agrario de Colombia} – Crédito Verde \parencite{bancoagrario}.
+    \item \textbf{Banco de Bogotá} – Créditos sostenibles \parencite{bdBogota}.
+    \item \textbf{Bancolombia} – Créditos Eco-Friendly \parencite{bancolombia}.
+\end{enumerate}
+
+\section{Estrategia de Difusión}
+El proyecto se dará a conocer mediante:
+
+\begin{itemize}
+    \item Campañas en redes sociales dirigidas a la comunidad estudiantil
+    \item Material gráfico impreso (afiches, panfletos)
+    \item Talleres de sensibilización sobre energías renovables
+    \item Alianzas institucionales con facultades
+    \item Difusión en medios de comunicación de la Universidad
+\end{itemize}

@@ -1,0 +1,232 @@
+\documentclass[article]{beamer}
+\usefonttheme{serif}
+
+\input{libraries/packages}
+\input{libraries/seed}
+
+\thispagestyle{empty}
+\title{Title}
+\author{Santiago Talero Parra}
+\institute{Subject\\
+    \vspace{0.3cm}
+    Programa Académico de Física\\
+    \vspace{0.3cm}
+    Facultad de Ciencias Matemáticas y Naturales}
+\date{\vfill\scriptsize{\textit{\today}}}
+
+\begin{document}
+\maketitle
+\begin{frame}
+    \frametitle{Tabla de Contenidos}
+    \tableofcontents
+\end{frame}
+
+\section{Definiciones}
+
+\begin{frame}
+    \thispagestyle{empty}
+    \centering{\huge \textcolor{pri1}{Definiciones}}
+\end{frame}
+
+\begin{frame}
+\begin{block}{Ciencia ['sjen.sja]}
+\textbf{Etimología}: del latín \textit{scientia}, y esta de \textit{sciens}, participio de \textit{scire}. "saber", a su vez de scindere, "dividir" de la raíz indoeuropea \textit{sek-}
+\begin{itemize}
+    \item Conocimiento estructurado y sistemático en algún campo del saber, en el que se emplea generalemnte el método científico (procedimiento lógico y ordenado en resolver alguna cuestión o problemas).
+\end{itemize}
+\end{block}
+\begin{block}{Física ['fi.si.ka]}
+\textbf{Etimología}: del griego antiguo $\varphi\nu\sigma\iota\kappa\eta$ "corpóreo"
+\begin{itemize}
+    \item Ciencia que estudia las propiedades e interacciones del espacio, el tiempo, la materia y la energía.
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Conceptos Previos}
+\begin{block}{Economía [e.ko.no'mi.a]}
+\textbf{Etimología}: de la-med \textit{oeconomia}, del griego antiguo \textit{$o\iota\kappa o\nu o \mu \iota\alpha$} (\textit{oiconomía}, de la gestion del hogar), de $o\iota\kappa o\c{c}$ (\textit{oicos}, casa) y $\nu o \mu o{c}$ (\textit{nómos}, distribución, usanza).
+\begin{itemize}
+    \item Referido a la administración eficiente y prudente de los bienes.
+    \item Ciencia que estudia las leyes que rigen la producción, distribución y circulación de los recursos, bienes y servicios.
+\end{itemize}
+\end{block}
+\end{frame}
+
+\section{Introducción del concepto}
+
+\begin{frame}
+    \thispagestyle{empty}
+    \centering{\huge \textcolor{pri1}{¿Cómo nació el concepto?}}
+\end{frame}
+
+\begin{frame}{Eugene Stanley}
+\begin{columns}
+\column{.4\textwidth}
+\begin{figure}
+    \centering
+    \includegraphics[scale=0.5]{images/stanley.jpeg}
+    \caption{H. Eugene Stanley (1941)}
+    \label{fig1}
+\end{figure}
+\column{.4\textwidth}
+Referido a utilizar métodos matemáticos y técnicas en física para resolver problemas en el campo de la economía. Teoría de probabilidades aplicada.\\
+\end{columns}
+\imageref{\textit{\url{https://www.bu.edu/bridge/archive/2004/03-26/stanley.html}}}
+\end{frame}
+
+\begin{frame}{Ramas de la econofísica}
+\begin{tikzpicture}
+% Primera elipse: Econofísica de los mercados financieros
+\draw (0,-0.25) ellipse (1.6cm and 1cm);
+\node at (0,0) {\tiny{Econofísica de los}};
+\node at (0,-0.5) {\tiny{mercados financieros}};
+% Segunda elipse: Econofísica observacional
+\draw (6,-0.25) ellipse (1.5cm and 1cm);
+\node at (6,-0.25) {\tiny{Econofísica observacional}};
+% Tercera elipse: Econofísica aplicada de la teoría de probabilidades
+\draw (3,-3.25) ellipse (1.7cm and 1cm);
+\node at (3,-3.25) {\tiny{\textcolor{pri3}{Econofísica de las propabilidades}}};
+\end{tikzpicture}
+\end{frame}
+
+\begin{frame}{Enfoque}
+    Desde la mecánica estadística, Yakovenko realizó el enfoque en distribuciones de dinero, riquezas y el flujo de las acciones entre agentes o intermediarios.
+    \begin{figure}
+        \centering
+        \includegraphics[scale=.4]{images/distro.png}
+    \end{figure}
+\end{frame}
+
+
+\begin{frame}{Mecánica estadística}
+Desarrollo a finales de siglo XIX.
+\centering{
+\begin{columns}
+    \column{.2\textwidth}
+    \begin{figure}
+      \centering
+      \includegraphics[scale=.2]{images/boltz.jpeg}
+      \caption{\scriptsize{Ludwig Boltzmann (1844-1906)}}
+    \end{figure}
+    \column{.2\textwidth}
+    \begin{figure}
+      \centering
+      \includegraphics[scale=.2]{images/gibbs.jpg}
+      \caption{\scriptsize{Willard Gibbs (1839-1903)}}
+    \end{figure}
+    \column{.2\textwidth}
+    \begin{figure}
+      \centering
+      \includegraphics[scale=.15]{images/james.png}
+      \caption{\scriptsize{James C. Maxwell (1831-1879)}}
+    \end{figure}
+\end{columns}
+}
+  \imageref{\tiny{\url{https://www.britannica.com/biography/James-Clerk-Maxwell}, \url{https://en.wikipedia.org/wiki/Josiah_Willard_Gibbs\#/media/File:Josiah_Willard_Gibbs_-from_MMS-.jpg}, \url{https://www.biografiasyvidas.com/biografia/b/boltzmann.htm}}}
+\end{frame}
+
+\begin{frame}{Mecánica Estadística}
+    \begin{quote}
+        “This opens a broad perspective, if we do not only think of mechanical objects. Let’s consider to apply this method to the statistics of living beings, society, sociology and so forth.”
+    \end{quote}
+    \begin{flushright}
+        (Boltzmann, 2006).
+    \end{flushright}
+\end{frame}
+
+\section{Distribución de Boltzmann-Gibbs}
+
+\begin{frame}
+    \thispagestyle{empty}
+    \centering{\huge \textcolor{pri1}{Dinero}}
+\end{frame}
+
+
+\begin{frame}{Dinero y su conservación}
+    La probabilidad de encontrar un sistema físico con cierto nivel de energía $\varepsilon$ es
+    \begin{equation*}
+        P(\varepsilon)=ce^{-\varepsilon/T}
+    \end{equation*}
+    \pause La energía se traduce a dinero $m$ en un sistema de millones de constituyentes (agentes activos)\vspace{2mm}\\
+    \pause {¿Por qué?}\vspace{2mm}\\
+    \pause \textcolor{pri3}{Es un modelo de normalización que cuantifica los cambios en la sociedad; bien sea transferencia de bienes o compra-venta de servicios.}
+\end{frame}
+
+\begin{frame}{Distribución del dinero}
+    \begin{equation}
+        P(m)=ce^{-m/T_m}
+        \label{eqn1}
+    \end{equation}
+    \pause Cuyas funciones de distribución fueron simuladas a partir de la ecuación \ref{eqn1}
+    \begin{columns}
+    \column{.4\textwidth}
+    \begin{figure}
+      \centering
+      \includegraphics[scale=.1]{images/distro1.png}
+      \caption{\scriptsize{Instante inicial}}
+    \end{figure}
+    \column{.4\textwidth}
+    \begin{figure}
+      \centering
+      \includegraphics[scale=.1]{images/distro2.png}
+      \caption{\scriptsize{Instante de estabilización}}
+    \end{figure}
+    \end{columns}
+\end{frame}
+
+
+\section{Transferencias}
+\begin{frame}{Distribución en grandes plataformas}
+    Estos son modelos preliminares a entender el comportamiento que poseen grandes entes que gestionan cantidades considerables de dinero. Un ejemplo de ello es la ecuación de Cobb-Douglas\\
+    \vspace{2mm}
+    \begin{equation}
+        F=RQ-LW-hK
+    \end{equation}
+    Donde: $hK$ es el interés asumido a un dinero prestado, $LW$ es el número de agentes que se les paga un salario determinado y $RQ$ son cierto número de productos a un precio fijo.
+\end{frame}
+
+\begin{frame}{Transferencias con débito}
+    \begin{columns}
+    \column{.4\textwidth}
+    \begin{figure}
+      \centering
+      \includegraphics[scale=.9]{images/bank.jpg}
+    \end{figure}
+    \column{.4\textwidth}
+    Los bancos funcionan como un gran \textit{reservoir} de dinero en el sistema.
+    \end{columns}
+\end{frame}
+\begin{frame}{Transferencias con débito}
+    Los bancos realizan préstamos, lo que en el agente genera una \textit{energía negativa} $m_d$. Para los agentes en el sistema, se fija la siguiente condición
+    \begin{equation*}
+        m_i\geq -m_d
+    \end{equation*}
+\end{frame}
+\begin{frame}{Transferencias con débito}
+    \begin{figure}
+        \centering
+        \includegraphics[scale=.38]{images/debt1.png}
+        \caption{\textit{Comportamiento del modelo con y sin débito}}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Modelos de datos empíricos}
+    Con base en las caracteŕisticas desarrolladas, se pueden realizar análisis de datos empíricos. ¿De dónde salen?\\
+    \vspace{2mm}
+    La función de los grandes contribuyentes es "medir" la "temperatura" de los agentes.\\
+    \vspace{2mm}
+    \pause \textcolor{pri3}{Con esto la transferencia de energía realizada entre agentes y cobtribuyentes puede tratarse de \textit{transferencia de calor}}
+\end{frame}
+
+%\section{Referencias}
+%\begin{frame}[allowframebreaks]
+    %\bibliography{bibliography}
+    %\bibliographystyle{ieeetr}
+    %\nocite{*} % used here because no citation happens in slides
+    % if there are too many try use：
+    %\tiny\bibliographystyle{ieeetr}
+%\end{frame}
+
+\end{document}
